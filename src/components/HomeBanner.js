@@ -1,0 +1,177 @@
+import React, { useState, useEffect } from 'react';
+import { FaHeadphonesSimple } from "react-icons/fa6";
+import MainBannerImage1 from '../../src/assets/images/Main Banner 3.webp';
+import MainBannerImage2 from '../../src/assets/images/Main Banner 2.webp';
+import '../../src/assets/css/style.css';
+
+const HomeBanner = () => {
+    const [currentIndex, setCurrentIndex] = useState(0);
+    const [fade, setFade] = useState(false);
+    const images = [MainBannerImage1, MainBannerImage2];
+
+    const [expertIndex, setExpertIndex] = useState(0);
+    const [expertFade, setExpertFade] = useState(false);
+    const experts = [
+        {
+            name: "Dr. John Doe",
+            title: "Nutrigenomics Expert",
+            description: "Expert in personalized nutrition and genomics.",
+            avatar: require('../../src/assets/images/doctor.png'),
+        },
+        {
+            name: "Dr. Jane Smith",
+            title: "Clinical Dietician",
+            description: "Helping clients achieve their health goals with science-backed nutrition.",
+            avatar: require('../../src/assets/images/doctor.png'),
+        },
+        {
+            name: "Dr. Sam Lee",
+            title: "Nutrition Specialist",
+            description: "Experienced in customized nutrition planning.",
+            avatar: require('../../src/assets/images/doctor.png'),
+        },
+        {
+            name: "Dr. Priya Patel",
+            title: "Health & Wellness Expert",
+            description: "Passionate about guiding individuals towards healthier lives.",
+            avatar: require('../../src/assets/images/doctor.png'),
+        },
+    ];
+
+    const nextSlide = () => {
+        setFade(true);
+        setTimeout(() => {
+            setCurrentIndex((prevIndex) => (prevIndex === images.length - 1 ? 0 : prevIndex + 1));
+            setFade(false);
+        }, 1000);
+    };
+
+    const nextExpert = () => {
+        setExpertFade(true);
+        setTimeout(() => {
+            setExpertIndex((prevIndex) => (prevIndex + 1) % experts.length);
+            setExpertFade(false);
+        }, 1000);
+    };
+
+    useEffect(() => {
+        const imageInterval = setInterval(nextSlide, 4000);
+        return () => clearInterval(imageInterval);
+    }, []);
+
+    useEffect(() => {
+        const expertInterval = setInterval(nextExpert, 4000);
+        return () => clearInterval(expertInterval);
+    }, []);
+
+    return (
+        <>
+            <section className="relative w-full custom-space">
+                <div className="relative w-full overflow-hidden">
+                    <img
+                        className={`w-full h-auto object-cover transition-all duration-500 ease-in-out transform ${fade ? 'fade' : ''}`}
+                        src={images[currentIndex]}
+                        alt="Slide"
+                    />
+                    <div className="custom-container-Text absolute bottom-1/3  text-left text-white">
+                        {currentIndex === 0 ? (
+                            <>
+                                <p className="text-purple-600 text-sm mb-2 font-lato">- Welcome to Nutrillion</p>
+                                <h1 className={`text-3xl md:text-4xl font-semibold text-black leading-tight mb-4 font-roboto ${fade ? 'fade' : ''}`}>
+                                    Discover a Nutrition Plan <br /> That’s Just Right for You
+                                </h1>
+                                <hr className="border-t-2 border-[#6DBE45] mb-4" />
+                                <p className="text-black mb-4 text-sm font-lato">
+                                    Experience a personalized nutrition plan tailored to your unique dietary needs.
+                                </p>
+                            </>
+                        ) : (
+                            <>
+                                <p className="text-purple-600 text-sm mb-2 font-lato">- Welcome to Nutrillion</p>
+                                <h1 className={`text-3xl md:text-4xl font-semibold text-black leading-tight mb-4 font-roboto ${fade ? 'fade' : ''}`}>
+                                    Your Path to Vitality <br /> Starts Here
+                                </h1>
+                                <hr className="border-t-2 border-[#6DBE45] mb-4" />
+                                <p className="text-black mb-4 font-lato">
+                                    Stay Strong, Stay Healthy - One Supplement at a Time
+                                </p>
+                            </>
+                        )}
+                        <div className="flex flex-col md:flex-row space-x-0 md:space-x-3">
+                            <button className="bg-gray-800 text-white text-xs px-6 py-3 rounded-full mb-2 md:mb-0">
+                                Read More
+                            </button>
+                            <button className="bg-[#6DBE45] text-white text-xs px-6 py-3 rounded-full">
+                                Contact Us
+                            </button>
+                        </div>
+                    </div>
+                    <div className="absolute bottom-5 left-1/2 transform -translate-x-1/2 flex space-x-1">
+                    {images.map((_, index) => (
+                        <button
+                            key={index}
+                            onClick={() => setCurrentIndex(index)}
+                            className={`w-2 h-2 rounded-full ${index === currentIndex ? 'bg-[#6DBE45]' : 'bg-gray-400'}`}
+                        />
+                    ))}
+                </div>
+                </div>
+            </section>
+            <section className="custom-container custom-space grid grid-cols-1 md:grid-cols-12 gap-4 mx-auto max-w-screen-xl">
+                <div className="md:col-span-4 bg-purple-900 text-white rounded-t-lg rounded-b-none relative overflow-hidden" style={{ height: 'auto' }}>
+                    <img
+                        src={require('../../src/assets/images/blurbg.png')}
+                        alt="Call Background"
+                        className="absolute inset-0 w-full h-full object-cover opacity-30"
+                    />
+                    <div className="relative z-10 flex flex-col items-center justify-center h-full">
+                        <div className="flex items-center mt-0">
+                            <FaHeadphonesSimple className="text-3xl mr-2" />
+                            <h3 className="text-lg font-semibold font-roboto">Give Us A Call</h3>
+                        </div>
+                        <p className="text-lg mb-0 font-lato">+91 955 743 9399</p>
+                        <p className="text-center mb-1 mt-6 font-lato">Take the first step towards a healthy life</p>
+                        <button className="bg-[#6DBE45] px-8 mt-4 py-2 rounded-full text-white text-xs">ENQUIRE TODAY</button>
+                    </div>
+                </div>
+
+                <div className="custom-container-Text md:col-span-8 bg-white rounded-lg shadow-lg flex flex-col md:flex-row items-center relative" style={{ height: '250px' }}>
+                    <div className="flex-1 top-1/3 left-0 text-left">
+                        <h3 className={`text-xl font-semibold text-gray-800 mb-2 font-roboto ${expertFade ? 'fade' : ''}`}>
+                            Meet our <span className="text-purple-500">passionate experts</span>
+                        </h3>
+                        <p className="text-gray-600 mb-2 text-sm font-lato">We strive to build a healthy you. Qualified Nutrigenomic experts & Dietician.</p>
+                        <p className="font-lato text-sm mb-4">{experts[expertIndex].description}</p>
+                        <button className="bg-[#1E88E5] text-white  text-sm px-5 py-1 rounded mt-4">Talk to Now</button>
+                    </div>
+                    <div className="flex-1 md:mt-0 md:ml-0 relative">
+                        <div className="relative">
+                            <img
+                                src={experts[expertIndex].avatar}
+                                alt={experts[expertIndex].name}
+                                className={`w-full h-64 mb-2 object-contain rounded-lg ml-32 ${expertFade ? 'fade' : ''}`}
+                            />
+                        </div>
+                    </div>
+                    <div className="absolute bottom-5 left-1/2 transform -translate-x-1/2 flex space-x-1">
+                        {experts.map((_, index) => (
+                            <button
+                                key={index}
+                                onClick={() => {
+                                    setExpertFade(true);
+                                    setTimeout(() => {
+                                        setExpertIndex(index);
+                                        setExpertFade(false);
+                                    }, 1000);
+                                }}
+                                className={`w-2 h-2 rounded-full ${index === expertIndex ? 'bg-[#6DBE45]' : 'bg-gray-400'}`}
+                            />
+                        ))}
+                    </div>
+                </div>
+            </section>
+        </>
+    );
+};
+
+export default HomeBanner;

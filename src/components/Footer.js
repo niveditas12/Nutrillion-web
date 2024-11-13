@@ -1,0 +1,141 @@
+import React from 'react';
+import { GrFacebookOption } from "react-icons/gr";
+import { FaInstagram } from "react-icons/fa";
+import { IoLogoTwitter } from "react-icons/io";
+import { FaLinkedinIn } from "react-icons/fa";
+import { FaYoutube } from "react-icons/fa";
+
+const Footer = () => {
+    return (
+        <footer className="custom-container  custom-container-text-top bg-gray-100">
+            <div className="custom-space  mx-auto grid grid-cols-2 sm:grid-cols-3 md:grid-cols-5 gap-8">
+                <div>
+                    <h5 className="font-bold text-lg mb-4 font-roboto">Know Us</h5>
+                    <ul className="space-y-2 text-gray-600 text-sm font-roboto">
+                        <li>About Us</li>
+                        <li>Contact Us</li>
+                        <li>Our Team</li>
+                        <li>Careers</li>
+                        <li>Privacy Policy</li>
+                    </ul>
+                </div>
+                <div>
+                    <h5 className="font-bold text-lg mb-4 font-roboto">Know Us</h5>
+                    <ul className="space-y-2 text-gray-600 text-sm font-roboto">
+                        <li>About Us</li>
+                        <li>Contact Us</li>
+                        <li>Our Team</li>
+                        <li>Careers</li>
+                        <li>Privacy Policy</li>
+                    </ul>
+                </div>
+                <div>
+                    <h5 className="font-bold text-lg mb-4 font-roboto">Know Us</h5>
+                    <ul className="space-y-2 text-gray-600 text-sm font-roboto">
+                        <li>About Us</li>
+                        <li>Contact Us</li>
+                        <li>Our Team</li>
+                        <li>Careers</li>
+                        <li>Privacy Policy</li>
+                    </ul>
+                </div>
+                <div>
+                    <h5 className="font-bold text-lg mb-4 font-roboto">Social Links</h5>
+                    <ul className="space-y-2 text-gray-600 text-sm font-roboto">
+                        <li className="flex space-x-3 mt-2">
+                            <a href="#" className="text-blue-600 hover:text-blue-800">
+                                <GrFacebookOption className="text-lg" />
+                            </a>
+                            <a href="#" className="text-pink-600 hover:text-pink-800">
+                                <FaInstagram className="text-lg" />
+                            </a>
+                            <a href="#" className="text-blue-400 hover:text-blue-600">
+                                <IoLogoTwitter className="text-lg" />
+                            </a>
+                            <a href="#" className="text-blue-700 hover:text-blue-900">
+                                <FaLinkedinIn className="text-lg" />
+                            </a>
+                            <a href="#" className="text-red-600 hover:text-red-800">
+                                <FaYoutube className="text-lg" />
+                            </a>
+                        </li>
+                        <p className="text-gray-600 mb-4 font-roboto">Want Daily dose of health??</p>
+                    </ul>
+                    <div className="mt-4">
+                        <button className="bg-[#7C517E] text-white py-1 px-2 rounded-lg text-sm">
+                            SIGN UP
+                        </button>
+                    </div>
+                </div>
+                <div>
+                    <h5 className="font-bold text-lg mb-4 ml-2 font-roboto">Download All</h5>
+                    <div className="flex flex-col space-y-3">
+                        <a href="#" target="_blank" rel="noopener noreferrer">
+                            <img
+                                src={require('../../src/assets/images/Google play.webp')}
+                                alt="Google Play"
+                                className="w-32 h-auto"
+                            />
+                        </a>
+                        <a href="#" target="_blank" rel="noopener noreferrer">
+                            <img
+                                src={require('../../src/assets/images/App Store.webp')}
+                                alt="App Store"
+                                className="w-32 h-auto"
+                            />
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div className=" custom-space mx-auto  grid grid-cols-1 gap-8 text-center md:grid-cols-3 md:text-left items-center">
+                <div className=" flex items-center justify-center md:justify-start space-x-4">
+                    <img
+                        src={require('../../src/assets/images/image.png')}
+                        alt="Amity Innovation Incubator"
+                        className="w-24 h-auto"
+                    />
+                    <div>
+                        <h5 className="font-bold text-lg font-roboto">Amity Innovation Incubator</h5>
+                        <p className="text-gray-600 text-xs font-lato">
+                            All products displayed are procured from verified and licensed pharmacies. All labs listed on the platform are accredited.
+                        </p>
+                    </div>
+                </div>
+                <div className="flex items-center justify-center space-x-4">
+                    <img
+                        src={require('../../src/assets/images/image-1.png')}
+                        alt="FSSAI"
+                        className="w-24 h-auto"
+                    />
+                    <div>
+                        <h5 className="font-bold text-lg font-roboto">FSSAI</h5>
+                        <p className="text-gray-600 text-xs font-lato">
+                            Nutrivision Wellness and Genetics Pvt. Ltd is licensed under the FSS Act, 2006, ensuring that all food business operations adhere to stringent safety and quality standards.
+                        </p>
+                    </div>
+                </div>
+                <div className="flex items-center justify-center md:justify-end space-x-4">
+                    <img
+                        src={require('../../src/assets/images/image-2.png')}
+                        alt="MSME"
+                        className="w-24 h-auto"
+                    />
+                    <div>
+                        <h5 className="font-bold text-lg font-roboto">MSME</h5>
+                        <p className="text-gray-600 text-xs font-lato">
+                            All products displayed on/offline are procured from verified and licensed pharmacies. All labs listed on the platform are accredited.
+                        </p>
+                    </div>
+                </div>
+            </div>
+            <hr className=" border-gray-300" />
+            <div className="bg-gray-100 text-center py-8">
+                <p className="text-gray-500 text-sm font-lato">
+                    India’s only LegitScript and ISO/IEC 27001:2022 certified online healthcare platform
+                </p>
+            </div>
+        </footer>
+    );
+};
+
+export default Footer;

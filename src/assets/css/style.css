@@ -1,0 +1,54 @@
+.custom-container {
+    width: 100%;
+    padding-left: 2rem;
+    padding-right: 2rem;
+}
+.custom-containers {
+    padding-left: 2rem;
+    padding-right: 2rem;
+}
+.custom-container1 {
+    padding-left: 7rem;
+    padding-right: 7rem;
+}
+
+.custom-container-Text{
+    padding-left: 6rem;
+    padding-right: 6rem;
+}
+.custom-container-Text1{
+    padding-left: 4rem;
+    padding-right: 4rem;
+}
+.custom-space {
+    padding-bottom: 3rem;
+}
+.custom-container-text-top{
+    padding-top: 2rem;
+
+}
+
+.font-poppins {
+    font-family: 'Poppins', sans-serif;
+}
+
+.font-lato {
+    font-family: 'Lato', sans-serif;
+}
+
+.font-prata {
+    font-family: 'Prata', serif;
+}
+
+.fade {
+    opacity: 0;
+    transition: opacity 1s ease-in-out;
+}
+
+.fade-enter-active, .fade-leave-active {
+    opacity: 1;
+}
+
+.carousel-image {
+    transition: opacity 1s ease-in-out;
+}
