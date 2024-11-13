@@ -13,22 +13,22 @@ const StatsSection = () => {
                 <div className="relative w-60 h-52 mx-auto bg-white rounded-full flex items-center justify-center transition-transform duration-200 hover:scale-105">
                     <div className="absolute inset-0 bg-green-300 opacity-50 rounded-full blur-xl"></div>
                     <div className="relative flex flex-col items-center">
-                        <p className="text-2xl font-bold text-gray-800 font-roboto">40+</p>
-                        <p className="text-gray-500 text-sm font-lato">Number of Affiliated Schools</p>
+                        <p className="text-2xl font-bold text-gray-800 font-barlow">40+</p>
+                        <p className="text-gray-500 text-sm font-barlow">Number of Affiliated Schools</p>
                     </div>
                 </div>
                 <div className="relative w-60 h-52 mx-auto bg-white rounded-full flex items-center justify-center transition-transform duration-200 hover:scale-105">
                     <div className="absolute inset-0 bg-orange-300 opacity-50 rounded-full blur-xl"></div>
                     <div className="relative flex flex-col items-center">
-                        <p className="text-2xl font-bold text-gray-800 font-roboto">250+</p>
-                        <p className="text-gray-500 text-sm font-lato">Number of Teachers Trained/Placed</p>
+                        <p className="text-2xl font-bold text-gray-800 font-barlow">250+</p>
+                        <p className="text-gray-500 text-sm font-barlow">Number of Teachers Trained/Placed</p>
                     </div>
                 </div>
                 <div className="relative w-60 h-52 mx-auto bg-white rounded-full flex items-center justify-center transition-transform duration-200 hover:scale-105">
                     <div className="absolute inset-0 bg-purple-300 opacity-50 rounded-full blur-xl"></div>
                     <div className="relative flex flex-col items-center">
-                        <p className="text-2xl font-bold text-gray-800 font-roboto">10,000+</p>
-                        <p className="text-gray-500 text-sm font-lato">Number of Students</p>
+                        <p className="text-2xl font-bold text-gray-800 font-barlow">10,000+</p>
+                        <p className="text-gray-500 text-sm font-barlow">Number of Students</p>
                     </div>
                 </div>
             </div>

@@ -12,8 +12,8 @@ const AppointmentForm = () => {
           />
         </div>
       </div>
-      <div className="flex-grow eee">
-        <h2 className="text-lg md:text-xl font-bold text-gray-800 mb-1 text-center md:text-left font-roboto">
+      <div className="flex-grow ">
+        <h2 className="text-lg md:text-xl font-bold font-lato text-gray-800 mb-1 text-center md:text-left font-roboto">
           Book An Appointment Online!
         </h2>
         <p className="text-gray-500 mb-6 text-center md:text-left font-lato">

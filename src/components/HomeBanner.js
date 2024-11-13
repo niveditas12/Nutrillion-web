@@ -77,7 +77,7 @@ const HomeBanner = () => {
                         {currentIndex === 0 ? (
                             <>
                                 <p className="text-purple-600 text-sm mb-2 font-lato">- Welcome to Nutrillion</p>
-                                <h1 className={`text-3xl md:text-4xl font-semibold text-black leading-tight mb-4 font-roboto ${fade ? 'fade' : ''}`}>
+                                <h1 className={`text-3xl md:text-4xl font-semibold text-black leading-tight mb-4 font-prata ${fade ? 'fade' : ''}`}>
                                     Discover a Nutrition Plan <br /> That’s Just Right for You
                                 </h1>
                                 <hr className="border-t-2 border-[#6DBE45] mb-4" />
@@ -88,7 +88,7 @@ const HomeBanner = () => {
                         ) : (
                             <>
                                 <p className="text-purple-600 text-sm mb-2 font-lato">- Welcome to Nutrillion</p>
-                                <h1 className={`text-3xl md:text-4xl font-semibold text-black leading-tight mb-4 font-roboto ${fade ? 'fade' : ''}`}>
+                                <h1 className={`text-3xl md:text-4xl font-semibold text-black leading-tight mb-4 font-prata ${fade ? 'fade' : ''}`}>
                                     Your Path to Vitality <br /> Starts Here
                                 </h1>
                                 <hr className="border-t-2 border-[#6DBE45] mb-4" />
@@ -98,10 +98,10 @@ const HomeBanner = () => {
                             </>
                         )}
                         <div className="flex flex-col md:flex-row space-x-0 md:space-x-3">
-                            <button className="bg-gray-800 text-white text-xs px-6 py-3 rounded-full mb-2 md:mb-0">
+                            <button className="bg-gray-800 text-white font-lato text-xs px-6 py-2 rounded-full mb-2 md:mb-0">
                                 Read More
                             </button>
-                            <button className="bg-[#6DBE45] text-white text-xs px-6 py-3 rounded-full">
+                            <button className="bg-[#6DBE45] text-white font-lato text-xs px-6 py-2 rounded-full">
                                 Contact Us
                             </button>
                         </div>
@@ -140,7 +140,7 @@ const HomeBanner = () => {
                         <h3 className={`text-xl font-semibold text-gray-800 mb-2 font-roboto ${expertFade ? 'fade' : ''}`}>
                             Meet our <span className="text-purple-500">passionate experts</span>
                         </h3>
-                        <p className="text-gray-600 mb-2 text-sm font-lato">We strive to build a healthy you. Qualified Nutrigenomic experts & Dietician.</p>
+                        <p className="text-gray-600 mb-2 text-sm font-barlow">We strive to build a healthy you <br/> Qualified Nutrigenomic experts & Dietician.</p>
                         <p className="font-lato text-sm mb-4">{experts[expertIndex].description}</p>
                         <button className="bg-[#1E88E5] text-white  text-sm px-5 py-1 rounded mt-4">Talk to Now</button>
                     </div>

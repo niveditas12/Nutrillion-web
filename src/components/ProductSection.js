@@ -22,9 +22,9 @@ const ProductSection = () => {
                 </div>
                 <button
                     style={{ backgroundColor: '#1E88E5' }}
-                    className="text-white py-1 px-4 hover:bg-blue-600 transition mt-6 font-roboto"
+                    className="text-white py-2 px-2 hover:bg-blue-600 transition mt-6 font-lato text-xs"
                 >
-                    Book Appointment
+                    BOOK APPOINTMENT
                 </button>
             </div>
 
@@ -43,12 +43,14 @@ const ProductSection = () => {
                             </div>
                         </div>
                         <div className='pt-4'>
-                            <p className="font-semibold font-sm font-roboto">{product.name}</p>
-                            <p className="text-red-500 font-bold font-roboto text-sm">
+                            <p className="font-semibold text-sm font-poppins">{product.name}</p>
+                            <p className="text-red-500 font-bold font-lato text-sm">
                                 {product.price} <span className="text-gray-400 line-through">{product.originalPrice}</span>
                             </p>
                             <div className="flex items-center justify-start ">
-                                <span className="text-yellow-500 text-sm">★★★★★</span>
+                                <span style={{ color: '#FFAD33' }} className="text-sm">
+                                    ★★★★★
+                                </span>
                                 <span className="text-gray-500 text-sm ml-2 font-lato">({product.reviews})</span>
                             </div>
                         </div>

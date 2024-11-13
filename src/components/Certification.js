@@ -11,8 +11,8 @@ function Certification() {
                 />
                 <div className="absolute inset-0 flex items-center justify-center text-center z-10 space-y-4 sm:space-y-2 ">
                     <div className="absolute top-4 left-1/2 transform -translate-x-1/2">
-                        <h3 className="text-red-500 text-xl font-lato">LOVED BY 200,000 STUDENTS</h3>
-                        <p className="text-black text-xl font-bold">Community Feedback</p>
+                        <h3 className="text-red-500 text-lg font-lato">LOVED BY 200,000 STUDENTS</h3>
+                        <p className="text-black text-lg font-bold font-roboto">Community Feedback</p>
                     </div>
                 </div>
                 <div className="absolute inset-0 flex flex-col sm:flex-row justify-center items-center space-y-8 sm:space-y-0 sm:space-x-8 z-10">

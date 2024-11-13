@@ -1,5 +1,6 @@
 import React, { useState } from 'react';
 import { RiArrowDropDownLine, RiSearchLine, RiShoppingCartLine } from "react-icons/ri";
+import { Link } from 'react-router-dom'; 
 
 const Navbar = () => {
   const [activeLink, setActiveLink] = useState('home');
@@ -12,95 +13,95 @@ const Navbar = () => {
     <nav className="bg-white py-2 border-b shadow-sm px-5 md:px-10 lg:px-20">
       <div className="container mx-auto flex flex-col md:flex-row justify-between items-center">
         <div className="flex flex-wrap justify-center space-x-0 md:space-x-8 flex-grow items-center">
-          <a
-            href="#"
+          <Link
+            to="/"
             className={`font-lato text-sm ${activeLink === 'home' ? 'text-[#6DBE45]' : 'text-gray-700'} font-semibold flex items-center`}
             onClick={() => handleLinkClick('home')}
           >
             Home
-          </a>
+          </Link>
 
           <div className="relative group">
-            <a
-              href="#"
+            <Link
+              to="page"
               className={`font-lato text-sm hover:text-[#6DBE45] ${activeLink === 'pages' ? 'text-[#6DBE45]' : 'text-gray-700'} font-semibold flex items-center`}
               onClick={() => handleLinkClick('pages')}
             >
               Pages <RiArrowDropDownLine className="inline" />
-            </a>
+            </Link>
             <div className="absolute left-0 hidden group-hover:block bg-white shadow-lg mt-2 py-2 rounded">
-              <a href="#" className="block px-4 py-2 text-gray-700 hover:bg-gray-100">Subpage 1</a>
-              <a href="#" className="block px-4 py-2 text-gray-700 hover:bg-gray-100">Subpage 2</a>
+              <Link to="#" className="block px-4 py-2 text-gray-700 hover:bg-gray-100">Subpage 1</Link>
+              <Link to="#" className="block px-4 py-2 text-gray-700 hover:bg-gray-100">Subpage 2</Link>
             </div>
           </div>
 
           <div className="relative group">
-            <a
-              href="#"
+            <Link
+              to="/service"  
               className={`font-lato text-sm hover:text-[#6DBE45] ${activeLink === 'services' ? 'text-[#6DBE45]' : 'text-gray-700'} font-semibold flex items-center`}
               onClick={() => handleLinkClick('services')}
             >
               Services <RiArrowDropDownLine className="inline" />
-            </a>
+            </Link>
             <div className="absolute left-0 hidden group-hover:block bg-white shadow-lg mt-2 py-2 rounded">
-              <a href="#" className="block px-4 py-2 text-gray-700 hover:bg-gray-100">Service 1</a>
-              <a href="#" className="block px-4 py-2 text-gray-700 hover:bg-gray-100">Service 2</a>
+              <Link to="/service" className="block px-4 py-2 text-gray-700 hover:bg-gray-100">Service 1</Link>
+              <Link to="/service" className="block px-4 py-2 text-gray-700 hover:bg-gray-100">Service 2</Link>
             </div>
           </div>
 
           <div className="relative group">
-            <a
-              href="#"
+            <Link
+              to="/portfolio"  
               className={`font-lato text-sm hover:text-[#6DBE45] ${activeLink === 'portfolio' ? 'text-[#6DBE45]' : 'text-gray-700'} font-semibold flex items-center`}
               onClick={() => handleLinkClick('portfolio')}
             >
               Portfolio <RiArrowDropDownLine className="inline" />
-            </a>
+            </Link>
             <div className="absolute left-0 hidden group-hover:block bg-white shadow-lg mt-2 py-2 rounded">
-              <a href="#" className="block px-4 py-2 text-gray-700 hover:bg-gray-100">Project 1</a>
-              <a href="#" className="block px-4 py-2 text-gray-700 hover:bg-gray-100">Project 2</a>
+              <Link to="/portfolio" className="block px-4 py-2 text-gray-700 hover:bg-gray-100">Project 1</Link>
+              <Link to="/portfolio" className="block px-4 py-2 text-gray-700 hover:bg-gray-100">Project 2</Link>
             </div>
           </div>
 
           <div className="relative group">
-            <a
-              href="#"
+            <Link
+              to="/blog"  
               className={`font-lato text-sm hover:text-[#6DBE45] ${activeLink === 'blog' ? 'text-[#6DBE45]' : 'text-gray-700'} font-semibold flex items-center`}
               onClick={() => handleLinkClick('blog')}
             >
               Blog <RiArrowDropDownLine className="inline" />
-            </a>
+            </Link>
             <div className="absolute left-0 hidden group-hover:block bg-white shadow-lg mt-2 py-2 rounded">
-              <a href="#" className="block px-4 py-2 text-gray-700 hover:bg-gray-100">Blog Post 1</a>
-              <a href="#" className="block px-4 py-2 text-gray-700 hover:bg-gray-100">Blog Post 2</a>
+              <Link to="/blog" className="block px-4 py-2 text-gray-700 hover:bg-gray-100">Blog Post 1</Link>
+              <Link to="/blog" className="block px-4 py-2 text-gray-700 hover:bg-gray-100">Blog Post 2</Link>
             </div>
           </div>
 
           <div className="relative group">
-            <a
-              href="#"
+            <Link
+              to="/shop"  
               className={`font-lato text-sm hover:text-[#6DBE45] ${activeLink === 'shop' ? 'text-[#6DBE45]' : 'text-gray-700'} font-semibold flex items-center`}
               onClick={() => handleLinkClick('shop')}
             >
               Shop <RiArrowDropDownLine className="inline" />
-            </a>
+            </Link>
             <div className="absolute left-0 hidden group-hover:block bg-white shadow-lg mt-2 py-2 rounded">
-              <a href="#" className="block px-4 py-2 text-gray-700 hover:bg-gray-100">Product 1</a>
-              <a href="#" className="block px-4 py-2 text-gray-700 hover:bg-gray-100">Product 2</a>
+              <Link to="/shop" className="block px-4 py-2 text-gray-700 hover:bg-gray-100">Product 1</Link>
+              <Link to="/shop" className="block px-4 py-2 text-gray-700 hover:bg-gray-100">Product 2</Link>
             </div>
           </div>
         </div>
 
         <div className="flex items-center space-x-2 mt-4 md:mt-0">
-        <div className="flex items-center justify-center bg-gray-100 rounded-full w-8 h-8">
-        <a href="#" className="text-gray-700 hover:text-[#6DBE45]">
+          <div className="flex items-center justify-center bg-gray-100 rounded-full w-8 h-8">
+            <Link to="#" className="text-gray-700 hover:text-[#6DBE45]">
               <RiSearchLine className="text-lg" />
-            </a>
+            </Link>
           </div>
           <div className="flex items-center justify-center bg-gray-100 rounded-full w-8 h-8">
-            <a href="#" className="text-gray-700 hover:text-[#6DBE45]">
+            <Link to="#" className="text-gray-700 hover:text-[#6DBE45]">
               <RiShoppingCartLine className="text-lg" />
-            </a>
+            </Link>
           </div>
         </div>
       </div>

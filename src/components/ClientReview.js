@@ -56,23 +56,25 @@ const ClientReview = () => {
                 />
                 <div
                     className="absolute inset-0"
-                    style={{ backgroundColor: '#9DCA00', opacity: 0.6 }}
+                    style={{ backgroundColor: '#9DCA00', opacity: 0.9 }}
                 />
                 <div className="relative z-10 w-full lg:flex">
-                    <div className="w-full lg:w-4/12 flex items-center justify-center pl-8">
+                    <div className="w-full lg:w-4/12 flex items-center justify-end pl-16 relative">
+                        <div className="absolute inset-0 bg-[#9DCA00] bg-opacity-30 rounded-lg"></div>
                         <img
                             src={require('../../src/assets/images/single-img-three.webp')}
                             alt="Client"
-                            className="w-full h-auto"
+                            className="w-full z-0"
                         />
                     </div>
                     <div className="custom-container-Text custom-container-text-top w-full lg:w-8/12 text-white rounded-lg">
-                        <p className="uppercase text-sm font-semibold mb-2 tracking-wide font-roboto">- Client Testimonials</p>
-                        <h2 className="text-3xl font-bold mb-2 font-roboto">What Our Clients Say!</h2>
+                        <p className="uppercase text-sm font-semibold mb-2 tracking-wide font-lato">- Client Testimonials</p>
+                        <h2 className="text-3xl font-bold mb-2 font-prata">What Our Clients Say!</h2>
                         <div className="bg-green-900 bg-opacity-30 p-4 shadow-md">
-                            <p className="text-lg mb-4 leading-relaxed font-lato text-sm">
+                            <p className="text-lg mb-4 leading-relaxed font-lato italic text-sm">
                                 {reviews[currentIndex].quote}
                             </p>
+
                             <div className="flex items-center">
                                 <img
                                     src={reviews[currentIndex].avatar}
@@ -80,8 +82,8 @@ const ClientReview = () => {
                                     className="w-14 h-14 rounded-full"
                                 />
                                 <div>
-                                    <p className="font-semibold text-lg font-roboto">{reviews[currentIndex].name}</p>
-                                    <p className="text-sm font-lato">{reviews[currentIndex].location}</p>
+                                    <p className="font-semibold text-sm font-lato">{reviews[currentIndex].name}</p>
+                                    <p className="text-xs font-lato">{reviews[currentIndex].location}</p>
                                 </div>
                             </div>
                         </div>
@@ -91,18 +93,18 @@ const ClientReview = () => {
                                 <button
                                     key={index}
                                     onClick={() => setCurrentIndex(index)}
-                                    className={`w-2 h-2 rounded-full bg-white ${
-                                        index === currentIndex ? 'bg-green-700' : 'bg-opacity-50'
-                                    } transition-all duration-200`}
+                                    className={`w-2 h-2 rounded-full bg-white ${index === currentIndex ? 'bg-green-700' : 'bg-opacity-50'
+                                        } transition-all duration-200`}
                                 />
                             ))}
                         </div>
                     </div>
                 </div>
+
             </div>
 
             <div className="flex flex-col items-center mt-16 mb-16 px-4 lg:px-0">
-                <h3 className="text-2xl font-semibold text-gray-700 mb-8 font-roboto">They Trust Us</h3>
+                <h3 className="text-3xl text-gray-700 mb-8 font-prata">They Trust Us</h3>
                 <div className="w-full max-w-5xl bg-gray-50 shadow-lg rounded-lg p-8 flex flex-wrap justify-between items-center">
                     <img
                         src={require('../../src/assets/images/client-03.png.png')}

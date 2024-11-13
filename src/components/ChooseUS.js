@@ -5,9 +5,9 @@ const ChooseUs = () => {
   return (
     <div className="custom-container  flex flex-col lg:flex-row bg-gray-100 left-0 text-left text-white">
       <div className="lg:w-8/12 w-full custom-container-Text1 space-y-4 text-gray-700">
-        <h3 className="custom-container-text-top text-[#6DBE45] text-lg font-semibold font-roboto mt-4">- Our Story</h3>
-        <h1 className="text-3xl font-bold text-gray-900 font-roboto">Why Choose Us</h1>
-        <p className="font-roboto text-sm">
+        <h3 className="custom-container-text-top text-[#6DBE45] text-sm font-semibold font-lato mt-4">- Our Story</h3>
+        <h1 className="text-3xl text-gray-900 font-roboto">Why Choose Us</h1>
+        <p className="font-lato text-sm">
           In today’s fast-paced world, where many of us are caught up in the daily hustle,
           prioritizing our health and wellness often takes a backseat.<br/> At
           <span className="font-semibold text-gray-900"> Nutrivision Wellness & Genetics Private Limited</span>, we recognize the critical
@@ -27,8 +27,8 @@ const ChooseUs = () => {
               className="w-12 h-12"
             />
             <div>
-              <p className="text-2xl font-bold text-gray-600 font-roboto">500</p>
-              <p className="text-gray-500 font-lato">Happy Customers</p>
+              <p className="text-2xl text-black-600 font-roboto">500</p>
+              <p className="text-black-500 font-lato">Happy Customers</p>
             </div>
           </div>
           <div className="flex items-center space-x-2 text-center">
@@ -38,8 +38,8 @@ const ChooseUs = () => {
               className="w-12 h-12"
             />
             <div>
-              <p className="text-2xl font-bold text-gray-600 font-roboto">820</p>
-              <p className="text-gray-500 font-lato">Awards & Features</p>
+              <p className="text-2xl text-black-600 font-roboto">820</p>
+              <p className="text-black-500 font-lato">Awards & Features</p>
             </div>
           </div>
           <div className="flex items-center space-x-2 text-center">
@@ -49,8 +49,8 @@ const ChooseUs = () => {
               className="w-12 h-12"
             />
             <div>
-              <p className="text-2xl font-bold text-gray-600 font-roboto">300+</p>
-              <p className="text-gray-500 font-lato">Successful Customers</p>
+              <p className="text-2xl text-black-600 font-roboto">300+</p>
+              <p className="text-black-500 font-lato">Successful Customers</p>
             </div>
           </div>
         </div>

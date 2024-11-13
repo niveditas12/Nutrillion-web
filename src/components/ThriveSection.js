@@ -60,7 +60,7 @@ const ThriveSection = () => {
                             <div>
                                 {currentIndex === 0 ? (
                                     <>
-                                        <h2 className="text-3xl md:text-2xl text-gray-800 font-roboto mt-16">
+                                        <h2 className="text-3xl md:text-2xl text-gray-800 font-lato mt-16">
                                             Learn to Nourish, Thrive, and Transform!
                                         </h2>
                                         <p className="text-gray-600 text-sm font-lato ">With our Fundamental and Advanced course</p>
@@ -84,10 +84,10 @@ const ThriveSection = () => {
                             </div>
                         </div>
                         <div className="flex space-x-4 ml-12">
-                            <button className="bg-[#6DBE45] text-white py-1 px-4 rounded-full hover:bg-green-600 transition font-roboto text-sm">
+                            <button className="bg-[#6DBE45] text-white py-1 px-4 rounded-full hover:bg-green-600 transition font-lato text-sm">
                                 Contact Us
                             </button>
-                            <button className="border border-gray-400 text-gray-800 py-1 px-4 rounded-full hover:bg-gray-200 transition font-roboto text-sm">
+                            <button className="border border-gray-400 text-gray-800 py-1 px-4 rounded-full hover:bg-gray-200 transition font-lato text-sm">
                                 More About
                             </button>
                         </div>

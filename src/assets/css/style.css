@@ -40,6 +40,9 @@
     font-family: 'Prata', serif;
 }
 
+.font-barlow {
+    font-family: 'Barlow', sans-serif;
+}
 .fade {
     opacity: 0;
     transition: opacity 1s ease-in-out;
