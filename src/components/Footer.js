@@ -8,11 +8,11 @@ import { TiSocialPinterest } from "react-icons/ti";
 
 const Footer = () => {
     return (
-        <footer className="custom-container  custom-container-text-top bg-gray-100">
-            <div className="custom-space  mx-auto grid grid-cols-2 sm:grid-cols-3 md:grid-cols-5 gap-8">
+        <footer className="custom-container custom-container-text-top bg-gray-100">
+            <div className="custom-space mx-auto grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-6 sm:gap-8 w-full">
                 <div>
                     <h5 className="font-bold text-lg mb-4 font-lato">Know Us</h5>
-                    <ul className="space-y-2 text-[#969696] text-sm font-roboto">
+                    <ul className="space-y-2 text-[#969696] text-sm font-roboto grid grid-cols-2 sm:grid-cols-1">
                         <li>About Us</li>
                         <li>Contact Us</li>
                         <li>Our Team</li>
@@ -22,7 +22,7 @@ const Footer = () => {
                 </div>
                 <div>
                     <h5 className="font-bold text-lg mb-4 font-lato">Know Us</h5>
-                    <ul className="space-y-2 text-[#969696] text-sm font-roboto">
+                    <ul className="space-y-2 text-[#969696] text-sm font-roboto grid grid-cols-2 sm:grid-cols-1">
                         <li>About Us</li>
                         <li>Contact Us</li>
                         <li>Our Team</li>
@@ -32,7 +32,7 @@ const Footer = () => {
                 </div>
                 <div>
                     <h5 className="font-bold text-lg mb-4 font-lato">Know Us</h5>
-                    <ul className="space-y-2 text-[#969696] text-sm font-roboto">
+                    <ul className="space-y-2 text-[#969696] text-sm font-roboto grid grid-cols-2 sm:grid-cols-1">
                         <li>About Us</li>
                         <li>Contact Us</li>
                         <li>Our Team</li>
@@ -43,7 +43,7 @@ const Footer = () => {
                 <div>
                     <h5 className="font-bold text-lg mb-4 font-lato">Social Links</h5>
                     <ul className="space-y-2 text-gray-600 text-sm font-roboto">
-                        <li className="flex space-x-3 mt-2 bg-white p-2 ">
+                        <li className="flex space-x-4 bg-white p-2">
                             <a href="#" className="text-blue-600 hover:text-blue-800">
                                 <GrFacebookOption className="text-lg" />
                             </a>
@@ -91,8 +91,8 @@ const Footer = () => {
                     </div>
                 </div>
             </div>
-            <div className=" custom-space mx-auto  grid grid-cols-1 gap-8 text-center md:grid-cols-3 md:text-left items-center">
-                <div className=" flex items-center justify-center md:justify-start space-x-4">
+            <div className="custom-space mx-auto grid grid-cols-1 gap-8 text-center md:grid-cols-3 md:text-left items-center">
+                <div className="flex items-center justify-center md:justify-start space-x-4">
                     <img
                         src={require('../../src/assets/images/image.png')}
                         alt="Amity Innovation Incubator"
@@ -132,13 +132,14 @@ const Footer = () => {
                     </div>
                 </div>
             </div>
-            <hr className=" border-gray-300" />
+            <hr className="border-gray-300" />
             <div className="bg-gray-100 text-center py-8">
                 <p className="text-[#2B343B] text-sm font-lato">
                     India’s only LegitScript and ISO/IEC 27001:2022 certified online healthcare platform
                 </p>
             </div>
         </footer>
+
     );
 };
 

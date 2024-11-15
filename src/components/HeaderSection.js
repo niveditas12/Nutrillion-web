@@ -73,9 +73,9 @@ const HeaderSection = () => {
                     <PiArrowUDownLeftThin className="absolute -right-7 w-6 h-12 text-gray-500 md:w-8 md:h-16 top-[-15px]" />
                 </div>
             </section>
-
             <div className="w-full mt-4 max-w-screen-lg mx-auto border-t-2 border-gray-300"></div>
         </>
     );
 }
+
 export default HeaderSection;
