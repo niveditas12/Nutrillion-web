@@ -2,26 +2,30 @@ import React from 'react';
 
 const AppointmentForm = () => {
   return (
-    <section className="custom-space custom-container flex flex-col md:flex-row items-center bg-white mx-auto max-w-screen-xl">
-      <div className="md:w-5/12 ">
-        <div className="relative h-full bg-white-100 overflow-hidden mb-0 mr-6">
-          <img
+    <section className="custom-space custom-container flex flex-col md:flex-row items-center bg-white mx-auto max-w-screen-xl ">
+      <div className="md:w-5/12 relative mb-8 md:mb-0">
+      <div className="relative h-full bg-white-100 overflow-hidden mb-0 mr-6">
+      <img
             src={require('../../src/assets/images/Appointment Online.png')}
             alt="Appointment"
-            className="object-cover w-full h-full "
+            className="object-cover w-full h-full"
           />
+          <div className="absolute bottom-1 left-0 bg-[#2B343B] text-white px-7 py-1 font-prata border-l-8 border-[#9DCA00] flex flex-col items-start">
+            <div>15 Years</div>
+            <div className="font-lato text-sm">Experience</div>
+          </div>
         </div>
       </div>
-      <div className="flex-grow ">
-        <h2 className="text-lg md:text-xl font-bold font-lato text-gray-800 mb-1 text-center md:text-left font-roboto">
+      <div className="flex-grow">
+        <h2 className="text-lg sm:text-xl font-bold font-lato text-gray-800 text-center md:text-left font-roboto">
           Book An Appointment Online!
         </h2>
-        <p className="text-gray-500 mb-6 text-center md:text-left font-lato">
+        <p className="text-gray-500 text-center md:text-left font-lato">
           We have the best specialists in your region. Quality, guarantee and professionalism are our slogan!
         </p>
-        <form className="space-y-2">
-          <div className="flex flex-col md:flex-row md:space-x-2">
-            <div className="w-full md:w-1/2 ">
+        <form className="space-y-4">
+          <div className="flex flex-col sm:flex-row sm:space-x-4">
+            <div className="w-full sm:w-1/2">
               <label htmlFor="name" className="text-gray-700 text-sm font-lato">Name</label>
               <input
                 id="name"
@@ -30,7 +34,7 @@ const AppointmentForm = () => {
                 className="w-full p-2 border border-gray-300 rounded focus:border-[#1E88E5] focus:outline-none text-sm font-lato"
               />
             </div>
-            <div className="w-full md:w-1/2">
+            <div className="w-full sm:w-1/2">
               <label htmlFor="consultationMode" className="text-gray-700 text-sm font-lato">Mode of Consultation</label>
               <select id="consultationMode" className="w-full p-2 border border-gray-300 rounded focus:border-[#1E88E5] focus:outline-none text-sm font-lato">
                 <option>Mode of Consultation</option>
@@ -40,8 +44,8 @@ const AppointmentForm = () => {
             </div>
           </div>
 
-          <div className="flex flex-col md:flex-row md:space-x-2">
-            <div className="w-full md:w-2/3">
+          <div className="flex flex-col sm:flex-row sm:space-x-4">
+            <div className="w-full sm:w-2/3">
               <label htmlFor="purpose" className="text-gray-700 mb-1 text-sm font-lato">Purpose</label>
               <input
                 id="purpose"
@@ -50,7 +54,7 @@ const AppointmentForm = () => {
                 className="w-full p-2 border border-gray-300 rounded focus:border-[#1E88E5] focus:outline-none text-sm font-lato"
               />
             </div>
-            <div className="w-full md:w-1/3">
+            <div className="w-full sm:w-1/3">
               <label htmlFor="age" className="text-gray-700 mb-1 text-sm font-lato">Age</label>
               <input
                 id="age"
@@ -61,8 +65,8 @@ const AppointmentForm = () => {
             </div>
           </div>
 
-          <div className="flex flex-col md:flex-row md:space-x-2">
-            <div className="w-full md:w-1/2">
+          <div className="flex flex-col sm:flex-row sm:space-x-4">
+            <div className="w-full sm:w-1/2">
               <label htmlFor="date" className="text-gray-700 mb-1 text-sm font-lato">Date of Appointment</label>
               <input
                 id="date"
@@ -70,7 +74,7 @@ const AppointmentForm = () => {
                 className="w-full p-2 border border-gray-300 rounded focus:border-[#1E88E5] focus:outline-none text-sm font-lato"
               />
             </div>
-            <div className="w-full md:w-1/2">
+            <div className="w-full sm:w-1/2">
               <label htmlFor="time" className="text-gray-700 mb-1 text-sm font-lato">Time of Appointment</label>
               <input
                 id="time"
@@ -80,8 +84,8 @@ const AppointmentForm = () => {
             </div>
           </div>
 
-          <div className="flex flex-col md:flex-row md:space-x-2">
-            <div className="w-full md:w-1/2">
+          <div className="flex flex-col sm:flex-row sm:space-x-4">
+            <div className="w-full sm:w-1/2">
               <label htmlFor="email" className="text-gray-700 mb-1 text-sm font-lato">Email Address</label>
               <input
                 id="email"
@@ -90,7 +94,7 @@ const AppointmentForm = () => {
                 className="w-full p-2 border border-gray-300 rounded focus:border-[#1E88E5] focus:outline-none text-sm font-lato"
               />
             </div>
-            <div className="w-full md:w-1/2">
+            <div className="w-full sm:w-1/2">
               <label htmlFor="phone" className="text-gray-700 mb-1 text-sm font-lato">Phone Number</label>
               <input
                 id="phone"
@@ -110,11 +114,10 @@ const AppointmentForm = () => {
             />
           </div>
 
-          <button type="submit" className="w-full bg-[#1E88E5] text-white py-2 rounded mt-2 font-roboto">
+          <button type="submit" className="w-full bg-[#1E88E5] text-white py-2 rounded mt-4 font-roboto">
             Submit
           </button>
         </form>
-
       </div>
     </section>
   );

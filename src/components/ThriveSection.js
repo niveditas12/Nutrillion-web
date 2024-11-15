@@ -32,7 +32,7 @@ const ThriveSection = () => {
     }, []);
 
     return (
-        <section className="relative custom-space ">
+        <section className="relative custom-space">
             <div className="relative w-full overflow-hidden">
                 <img
                     src={images[currentIndex]}
@@ -44,50 +44,50 @@ const ThriveSection = () => {
                         <button
                             key={index}
                             onClick={() => setCurrentIndex(index)}
-                            className={`w-2 h-2 rounded-full ${index === currentIndex ? 'bg-[#6DBE45]' : 'bg-gray-400'}`}
+                            className={`w-2 h-2 rounded-full ${index === currentIndex ? 'bg-[#2B343B]' : 'bg-[#FFFFFF]'}`}
                         />
                     ))}
                 </div>
 
-                <div className="custom-container-Text absolute bottom-1/3 left-0 text-left text-white">
+                <div className="custom-container-Text absolute bottom-1/3 left-0 text-left text-white px-4 sm:px-6 md:px-8 lg:px-12 xl:px-24">
                     <div className="text-left">
-                        <div className="flex items-start mb-0">
+                        <div className="flex flex-col sm:flex-row items-start mb-0">
                             <img
                                 src={require('../../src/assets/images/Fav_Icon.png')}
                                 alt="Icon"
-                                className="w-8 h-24 mr-4 mt-12"
+                                className="w-8 h-24 "
                             />
                             <div>
                                 {currentIndex === 0 ? (
                                     <>
-                                        <h2 className="text-3xl md:text-2xl text-gray-800 font-lato mt-16">
+                                        <h2 className="text-3xl sm:text-4xl md:text-2xl text-gray-800 font-lato mt-8 sm:mt-16">
                                             Learn to Nourish, Thrive, and Transform!
                                         </h2>
-                                        <p className="text-gray-600 text-sm font-lato ">With our Fundamental and Advanced course</p>
+                                        <p className="text-gray-600 text-sm font-lato">With our Fundamental and Advanced course</p>
                                         <p className="mb-8">
-                                            <span className="text-black font-lato text-sm font-semibold ">Introducing</span>
+                                            <span className="text-black font-lato text-sm font-semibold">Introducing</span>
                                             <span className="text-[#7c517e] font-lato text-sm font-semibold"> Health & Wellness Courses Soon...</span>
                                         </p>
                                     </>
                                 ) : (
                                     <>
-                                      <h2 className="text-3xl md:text-2xl text-gray-800 font-roboto mt-16">
+                                      <h2 className="text-3xl sm:text-4xl md:text-2xl text-gray-800 font-roboto mt-8 sm:mt-16">
                                             Learn to Nourish, Thrive, and Transform!
                                         </h2>
-                                        <p className="text-gray-600 text-sm font-lato ">With our Fundamental and Advanced course</p>
+                                        <p className="text-gray-600 text-sm font-lato">With our Fundamental and Advanced course</p>
                                         <p className="mb-8">
-                                            <span className="text-black font-lato text-sm font-semibold ">Introducing</span>
+                                            <span className="text-black font-lato text-sm font-semibold">Introducing</span>
                                             <span className="text-[#7c517e] font-lato text-sm font-semibold"> Health & Wellness Courses Soon...</span>
                                         </p>
                                     </>
                                 )}
                             </div>
                         </div>
-                        <div className="flex space-x-4 ml-12">
-                            <button className="bg-[#6DBE45] text-white py-1 px-4 rounded-full hover:bg-green-600 transition font-lato text-sm">
+                        <div className="flex flex-col sm:flex-row space-x-4 sm:ml-12">
+                            <button className="bg-[#6DBE45] text-white py-2 px-6 rounded-full hover:bg-green-600 transition font-lato text-sm">
                                 Contact Us
                             </button>
-                            <button className="border border-gray-400 text-gray-800 py-1 px-4 rounded-full hover:bg-gray-200 transition font-lato text-sm">
+                            <button className="border border-gray-400 text-gray-800 py-2 px-6 rounded-full hover:bg-gray-200 transition font-lato text-sm">
                                 More About
                             </button>
                         </div>

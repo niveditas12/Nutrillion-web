@@ -11,7 +11,13 @@ const ProductSection = () => {
     ];
 
     return (
-        <section className="custom-space grid gap-4 mx-auto max-w-screen-xl custom-container">
+        <section className="custom-space grid gap-4 mx-auto max-w-screen-xl custom-container relative">
+            <img
+                src={require('../../src/assets/images/Element.png')}
+                alt="Top Left Image"
+                className="absolute top-[-8rem] left-2 w-32 h-auto object-cover rounded-full z-10"
+                style={{ transform: 'rotate(17deg)' }}
+            />
             <div className="flex justify-between items-center mb-4 mt-6">
                 <div className="flex flex-col">
                     <div className="flex items-center">
@@ -22,8 +28,7 @@ const ProductSection = () => {
                 </div>
                 <button
                     style={{ backgroundColor: '#1E88E5' }}
-                    className="text-white py-2 px-2 hover:bg-blue-600 transition mt-6 font-lato text-xs"
-                >
+                    className="text-white py-2 px-4 hover:bg-blue-600 transition mt-6 font-lato text-[11px]">
                     BOOK APPOINTMENT
                 </button>
             </div>
@@ -40,11 +45,12 @@ const ProductSection = () => {
                             </button>
 
                             <div className="w-full h-40 bg-gray-200 mb-2 flex items-center justify-center">
+                                {/* Placeholder for image */}
                             </div>
                         </div>
                         <div className='pt-4'>
                             <p className="font-semibold text-sm font-poppins">{product.name}</p>
-                            <p className="text-red-500 font-bold font-lato text-sm">
+                            <p className="text-[#DB4444] font-bold font-lato text-sm">
                                 {product.price} <span className="text-gray-400 line-through">{product.originalPrice}</span>
                             </p>
                             <div className="flex items-center justify-start ">

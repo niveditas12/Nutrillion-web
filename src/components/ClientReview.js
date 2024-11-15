@@ -1,50 +1,64 @@
-import React, { useState } from 'react';
+import React, { useState, useEffect } from 'react';
 import '../../src/assets/css/style.css';
 
 const ClientReview = () => {
     const [currentIndex, setCurrentIndex] = useState(0);
+    const [fade, setFade] = useState(false);
     const reviews = [
         {
-            quote: "“I had an exceptional experience with Nutrition's personalized wellness approach and can't praise their service and support enough. The attention to detail and level of care were truly remarkable. I highly recommend their services—their professionalism and genuine dedication to nutritional wellness really sets them apart.”",
+            quote: "I had an exceptional experience with Nutrition's personalized wellness approach and can't praise their service and support enough. The attention to detail and level of care were truly remarkable. I highly recommend their services—their professionalism and genuine dedication to nutritional wellness really sets them apart.",
             name: "Smita Chandra",
             location: "Delhi, India",
             avatar: require('../../src/assets/images/01.png.png'),
         },
         {
-            quote: "“I had an exceptional experience with Nutrition's personalized wellness approach and can't praise their service and support enough. The attention to detail and level of care were truly remarkable. I highly recommend their services—their professionalism and genuine dedication to nutritional wellness really sets them apart.”",
+            quote: "I had an exceptional experience with Nutrition's personalized wellness approach and can't praise their service and support enough. The attention to detail and level of care were truly remarkable. I highly recommend their services—their professionalism and genuine dedication to nutritional wellness really sets them apart.",
             name: "Ravi Kumar",
             location: "Mumbai, India",
             avatar: require('../../src/assets/images/01.png.png'),
         },
         {
-            quote: "“I had an exceptional experience with Nutrition's personalized wellness approach and can't praise their service and support enough. The attention to detail and level of care were truly remarkable. I highly recommend their services—their professionalism and genuine dedication to nutritional wellness really sets them apart.”",
+            quote: "I had an exceptional experience with Nutrition's personalized wellness approach and can't praise their service and support enough. The attention to detail and level of care were truly remarkable. I highly recommend their services—their professionalism and genuine dedication to nutritional wellness really sets them apart.",
             name: "Anjali Sharma",
             location: "Bangalore, India",
             avatar: require('../../src/assets/images/01.png.png'),
         },
         {
-            quote: "“I had an exceptional experience with Nutrition's personalized wellness approach and can't praise their service and support enough. The attention to detail and level of care were truly remarkable. I highly recommend their services—their professionalism and genuine dedication to nutritional wellness really sets them apart.”",
+            quote: "I had an exceptional experience with Nutrition's personalized wellness approach and can't praise their service and support enough. The attention to detail and level of care were truly remarkable. I highly recommend their services—their professionalism and genuine dedication to nutritional wellness really sets them apart.",
             name: "Harish Mehta",
             location: "Chennai, India",
             avatar: require('../../src/assets/images/01.png.png'),
         },
         {
-            quote: "“I had an exceptional experience with Nutrition's personalized wellness approach and can't praise their service and support enough. The attention to detail and level of care were truly remarkable. I highly recommend their services—their professionalism and genuine dedication to nutritional wellness really sets them apart.”",
+            quote: "I had an exceptional experience with Nutrition's personalized wellness approach and can't praise their service and support enough. The attention to detail and level of care were truly remarkable. I highly recommend their services—their professionalism and genuine dedication to nutritional wellness really sets them apart.",
             name: "Priya Kapoor",
             location: "Delhi, India",
             avatar: require('../../src/assets/images/01.png.png'),
         },
     ];
 
-    const nextSlide = () => {
-        setCurrentIndex((prevIndex) => (prevIndex + 1) % reviews.length);
+    const nextReview = () => {
+        setFade(true);
+        setTimeout(() => {
+            setCurrentIndex((prevIndex) => (prevIndex + 1) % reviews.length);
+            setFade(false);
+        }, 1000);
     };
 
-    const prevSlide = () => {
-        setCurrentIndex((prevIndex) =>
-            prevIndex === 0 ? reviews.length - 1 : prevIndex - 1
-        );
+    const prevReview = () => {
+        setFade(true);
+        setTimeout(() => {
+            setCurrentIndex((prevIndex) =>
+                prevIndex === 0 ? reviews.length - 1 : prevIndex - 1
+            );
+            setFade(false);
+        }, 1000);
     };
+
+    useEffect(() => {
+        const reviewInterval = setInterval(nextReview, 4000);
+        return () => clearInterval(reviewInterval);
+    }, []);
 
     return (
         <div>
@@ -59,22 +73,23 @@ const ClientReview = () => {
                     style={{ backgroundColor: '#9DCA00', opacity: 0.9 }}
                 />
                 <div className="relative z-10 w-full lg:flex">
-                    <div className="w-full lg:w-4/12 flex items-center justify-end pl-16 relative">
+                    <div className="custom-containers w-full lg:w-4/12 flex items-center justify-end relative">
                         <div className="absolute inset-0 bg-[#9DCA00] bg-opacity-30 rounded-lg"></div>
                         <img
                             src={require('../../src/assets/images/single-img-three.webp')}
                             alt="Client"
-                            className="w-full z-0"
+                            className="w-full z-0 transform sm:translate-x-0"
                         />
                     </div>
                     <div className="custom-container-Text custom-container-text-top w-full lg:w-8/12 text-white rounded-lg">
                         <p className="uppercase text-sm font-semibold mb-2 tracking-wide font-lato">- Client Testimonials</p>
                         <h2 className="text-3xl font-bold mb-2 font-prata">What Our Clients Say!</h2>
                         <div className="bg-green-900 bg-opacity-30 p-4 shadow-md">
-                            <p className="text-lg mb-4 leading-relaxed font-lato italic text-sm">
+                            <p className={`text-lg mb-4 leading-relaxed font-lato italic text-sm transition-all duration-1000 ease-in-out ${fade ? 'opacity-0' : 'opacity-100'}`}>
+                                <span className="text-3xl align-middle">“</span>
                                 {reviews[currentIndex].quote}
+                                <span className="text-3xl align-middle">”</span>
                             </p>
-
                             <div className="flex items-center">
                                 <img
                                     src={reviews[currentIndex].avatar}
@@ -87,49 +102,45 @@ const ClientReview = () => {
                                 </div>
                             </div>
                         </div>
-
                         <div className="flex justify-center mt-4 space-x-2">
                             {reviews.map((_, index) => (
                                 <button
                                     key={index}
                                     onClick={() => setCurrentIndex(index)}
-                                    className={`w-2 h-2 rounded-full bg-white ${index === currentIndex ? 'bg-green-700' : 'bg-opacity-50'
-                                        } transition-all duration-200`}
+                                    className={`w-2 h-2 rounded-full bg-white ${index === currentIndex ? 'bg-[#2B343B]' : 'bg-opacity-50'} transition-all duration-200`}
                                 />
                             ))}
                         </div>
                     </div>
                 </div>
-
             </div>
-
             <div className="flex flex-col items-center mt-16 mb-16 px-4 lg:px-0">
                 <h3 className="text-3xl text-gray-700 mb-8 font-prata">They Trust Us</h3>
-                <div className="w-full max-w-5xl bg-gray-50 shadow-lg rounded-lg p-8 flex flex-wrap justify-between items-center">
+                <div className="w-full max-w-5xl bg-white shadow-lg rounded-lg p-8 flex flex-wrap justify-between items-center">
                     <img
-                        src={require('../../src/assets/images/client-03.png.png')}
+                        src={require('../../src/assets/images/client-05.png.png')}
                         alt="Logo 1"
-                        className="w-20 sm:w-32 h-auto opacity-75 filter brightness-75 mb-4 sm:mb-0"
+                        className="w-16 sm:w-28 h-auto opacity-75 filter brightness-75 mb-4 sm:mb-0"
                     />
                     <img
                         src={require('../../src/assets/images/client-03.png.png')}
                         alt="Logo 2"
-                        className="w-24 sm:w-32 h-auto opacity-75 filter brightness-75 mb-4 sm:mb-0"
+                        className="w-16 sm:w-28 h-auto opacity-75 filter brightness-75 mb-4 sm:mb-0"
                     />
                     <img
                         src={require('../../src/assets/images/client-04.png.png')}
                         alt="Logo 3"
-                        className="w-24 sm:w-32 h-auto opacity-75 filter brightness-75 mb-4 sm:mb-0"
+                        className="w-16 sm:w-28 h-auto opacity-75 filter brightness-75 mb-4 sm:mb-0"
                     />
                     <img
                         src={require('../../src/assets/images/client-05.png.png')}
                         alt="Logo 4"
-                        className="w-24 sm:w-32 h-auto opacity-75 filter brightness-75 mb-4 sm:mb-0"
+                        className="w-16 sm:w-28 h-auto opacity-75 filter brightness-75 mb-4 sm:mb-0"
                     />
                     <img
                         src={require('../../src/assets/images/client-06.png.png')}
                         alt="Logo 5"
-                        className="w-24 sm:w-32 h-auto opacity-75 filter brightness-75"
+                        className="w-16 sm:w-28 h-auto opacity-75 filter brightness-75 mb-4 sm:mb-0"
                     />
                 </div>
             </div>

@@ -20,12 +20,22 @@
     padding-left: 4rem;
     padding-right: 4rem;
 }
+.custom-Texts{
+    padding-left: 0rem;
+    padding-right: 2rem;
+}
 .custom-space {
     padding-bottom: 3rem;
+}
+.custom-space-conatiner{
+    padding-top: 3rem;
 }
 .custom-container-text-top{
     padding-top: 2rem;
 
+}
+.custom-text-space{
+    padding-bottom: 1rem;
 }
 
 .font-poppins {
@@ -55,3 +65,5 @@
 .carousel-image {
     transition: opacity 1s ease-in-out;
 }
+
+

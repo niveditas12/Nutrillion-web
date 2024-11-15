@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import { RiArrowDropDownLine, RiSearchLine, RiShoppingCartLine } from "react-icons/ri";
-import { Link } from 'react-router-dom'; 
+import { Link } from 'react-router-dom';
 
 const Navbar = () => {
   const [activeLink, setActiveLink] = useState('home');
@@ -20,7 +20,6 @@ const Navbar = () => {
           >
             Home
           </Link>
-
           <div className="relative group">
             <Link
               to="page"
@@ -34,10 +33,9 @@ const Navbar = () => {
               <Link to="#" className="block px-4 py-2 text-gray-700 hover:bg-gray-100">Subpage 2</Link>
             </div>
           </div>
-
           <div className="relative group">
             <Link
-              to="/service"  
+              to="/service"
               className={`font-lato text-sm hover:text-[#6DBE45] ${activeLink === 'services' ? 'text-[#6DBE45]' : 'text-gray-700'} font-semibold flex items-center`}
               onClick={() => handleLinkClick('services')}
             >
@@ -48,10 +46,9 @@ const Navbar = () => {
               <Link to="/service" className="block px-4 py-2 text-gray-700 hover:bg-gray-100">Service 2</Link>
             </div>
           </div>
-
           <div className="relative group">
             <Link
-              to="/portfolio"  
+              to="/portfolio"
               className={`font-lato text-sm hover:text-[#6DBE45] ${activeLink === 'portfolio' ? 'text-[#6DBE45]' : 'text-gray-700'} font-semibold flex items-center`}
               onClick={() => handleLinkClick('portfolio')}
             >
@@ -62,10 +59,9 @@ const Navbar = () => {
               <Link to="/portfolio" className="block px-4 py-2 text-gray-700 hover:bg-gray-100">Project 2</Link>
             </div>
           </div>
-
           <div className="relative group">
             <Link
-              to="/blog"  
+              to="/blog"
               className={`font-lato text-sm hover:text-[#6DBE45] ${activeLink === 'blog' ? 'text-[#6DBE45]' : 'text-gray-700'} font-semibold flex items-center`}
               onClick={() => handleLinkClick('blog')}
             >
@@ -76,10 +72,9 @@ const Navbar = () => {
               <Link to="/blog" className="block px-4 py-2 text-gray-700 hover:bg-gray-100">Blog Post 2</Link>
             </div>
           </div>
-
           <div className="relative group">
             <Link
-              to="/shop"  
+              to="/shop"
               className={`font-lato text-sm hover:text-[#6DBE45] ${activeLink === 'shop' ? 'text-[#6DBE45]' : 'text-gray-700'} font-semibold flex items-center`}
               onClick={() => handleLinkClick('shop')}
             >
@@ -91,7 +86,6 @@ const Navbar = () => {
             </div>
           </div>
         </div>
-
         <div className="flex items-center space-x-2 mt-4 md:mt-0">
           <div className="flex items-center justify-center bg-gray-100 rounded-full w-8 h-8">
             <Link to="#" className="text-gray-700 hover:text-[#6DBE45]">
