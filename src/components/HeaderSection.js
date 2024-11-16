@@ -50,6 +50,7 @@ const HeaderSection = () => {
                     </button>
                 </div>
             </header>
+
             <section className="custom-container1 bg-white w-full py-1 px-2 sm:px-4 flex flex-col md:flex-row justify-between items-center space-y-4 md:space-y-0 md:space-x-8 relative">
                 <div className="text-center relative flex flex-col items-center w-full sm:w-1/2 md:w-auto">
                     <p className="text-black-500 text-xs font-lato font-medium">24/7 Emergency Care</p>
@@ -58,13 +59,15 @@ const HeaderSection = () => {
                         +91 955 743 9399
                     </a>
                 </div>
+
                 <div className="text-center w-full sm:w-auto">
                     <img
                         src={require('../../src/assets/images/Nutrillion_logo_No padding.png')}
                         alt="Nutrition Logo"
-                        className="w-[8rem] md:w-[10rem] h-auto mx-auto"
+                        className="w-[7rem] sm:w-[8rem] md:w-[10rem] h-auto mx-auto"
                     />
                 </div>
+
                 <div className="text-center relative flex flex-col items-center w-full sm:w-1/2 md:w-auto">
                     <p className="text-black-500 text-xs font-lato font-medium md:ml-8 lg:ml-10">Request an</p>
                     <a href="#" className="text-[#6DBE45] text-xs font-semibold font-lato">
@@ -73,6 +76,7 @@ const HeaderSection = () => {
                     <PiArrowUDownLeftThin className="absolute -right-7 w-6 h-12 text-gray-500 md:w-8 md:h-16 top-[-15px]" />
                 </div>
             </section>
+
             <div className="w-full mt-4 max-w-screen-lg mx-auto border-t-2 border-gray-300"></div>
         </>
     );

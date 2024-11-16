@@ -1,28 +1,50 @@
 import React, { useState } from 'react';
-import { RiArrowDropDownLine, RiSearchLine, RiShoppingCartLine } from "react-icons/ri";
+import { RiArrowDropDownLine, RiSearchLine, RiShoppingCartLine, RiMenuLine, RiCloseLine } from "react-icons/ri";
 import { Link } from 'react-router-dom';
 
 const Navbar = () => {
-  const [activeLink, setActiveLink] = useState('home');
+  const [activeLink, setActiveLink] = useState('');
+  const [isMobileMenuOpen, setMobileMenuOpen] = useState(false);
 
   const handleLinkClick = (link) => {
     setActiveLink(link);
+    if (isMobileMenuOpen) {
+      setMobileMenuOpen(false); 
+    }
   };
 
   return (
-    <nav className="bg-white py-2 border-b shadow-sm px-5 md:px-10 lg:px-20">
+    <nav className="bg-white py-2 border-b shadow-sm px-5 sm:px-8 md:px-10 lg:px-20">
       <div className="container mx-auto flex flex-col md:flex-row justify-between items-center">
-        <div className="flex flex-wrap justify-center space-x-0 md:space-x-8 flex-grow items-center">
+        <div className="flex items-center justify-between w-full md:w-auto">
+          <div className="md:hidden">
+            {isMobileMenuOpen ? (
+              <RiCloseLine
+                onClick={() => setMobileMenuOpen(false)}
+                className="text-2xl cursor-pointer"
+              />
+            ) : (
+              <RiMenuLine
+                onClick={() => setMobileMenuOpen(true)}
+                className="text-2xl cursor-pointer"
+              />
+            )}
+          </div>
+        </div>
+        <div
+          className={`${isMobileMenuOpen ? 'block' : 'hidden'
+            } w-full md:flex md:w-auto md:flex-row md:space-x-8 items-center mt-4 md:mt-0`}
+        >
           <Link
             to="/"
-            className={`font-lato text-sm ${activeLink === 'home' ? 'text-[#6DBE45]' : 'text-gray-700'} font-semibold flex items-center`}
+            className="font-lato text-sm text-[#6DBE45] font-semibold flex items-center" 
             onClick={() => handleLinkClick('home')}
           >
             Home
           </Link>
           <div className="relative group">
             <Link
-              to="page"
+              to="/page"
               className={`font-lato text-sm hover:text-[#6DBE45] ${activeLink === 'pages' ? 'text-[#6DBE45]' : 'text-gray-700'} font-semibold flex items-center`}
               onClick={() => handleLinkClick('pages')}
             >
@@ -33,6 +55,7 @@ const Navbar = () => {
               <Link to="#" className="block px-4 py-2 text-gray-700 hover:bg-gray-100">Subpage 2</Link>
             </div>
           </div>
+
           <div className="relative group">
             <Link
               to="/service"
@@ -46,6 +69,7 @@ const Navbar = () => {
               <Link to="/service" className="block px-4 py-2 text-gray-700 hover:bg-gray-100">Service 2</Link>
             </div>
           </div>
+
           <div className="relative group">
             <Link
               to="/portfolio"
@@ -59,6 +83,7 @@ const Navbar = () => {
               <Link to="/portfolio" className="block px-4 py-2 text-gray-700 hover:bg-gray-100">Project 2</Link>
             </div>
           </div>
+
           <div className="relative group">
             <Link
               to="/blog"
@@ -72,6 +97,7 @@ const Navbar = () => {
               <Link to="/blog" className="block px-4 py-2 text-gray-700 hover:bg-gray-100">Blog Post 2</Link>
             </div>
           </div>
+
           <div className="relative group">
             <Link
               to="/shop"
