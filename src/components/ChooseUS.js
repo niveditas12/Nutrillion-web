@@ -3,8 +3,8 @@ import { FaPlay } from 'react-icons/fa';
 
 const ChooseUs = () => {
   return (
-    <div className="custom-container flex flex-col lg:flex-row bg-gray-100 left-0 text-left text-white">
-      <div className="lg:w-8/12 w-full custom-container-Text1 space-y-4 text-gray-700">
+    <div className="custom-containers flex flex-col lg:flex-row bg-gray-100 left-0 text-left text-white">
+      <div className="lg:w-8/12 w-full space-y-4 text-gray-700">
         <h3 className="custom-container-text-top text-[#6DBE45] text-sm font-semibold font-lato mt-4">- Our Story</h3>
         <h1 className="text-3xl text-gray-900 font-roboto">Why Choose Us</h1>
         <p className="font-lato text-sm text-[#86898C]">
@@ -13,7 +13,7 @@ const ChooseUs = () => {
         </p>
 
         <p className="font-lato text-sm text-[#86898C] pb-2">
-          At
+          At&nbsp;
           <span className="font-semibold text-[#7C517E]">
             Nutrivision Wellness & Genetics Private Limited
           </span>, we recognize the critical importance of proper nutrition for maintaining a healthy, active, and fulfilling lifestyle.

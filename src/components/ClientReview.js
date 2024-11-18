@@ -81,7 +81,7 @@ const ClientReview = () => {
                             className="w-full z-0 transform sm:translate-x-0"
                         />
                     </div>
-                    <div className="custom-container-Text custom-container-text-top w-full lg:w-8/12 text-white rounded-lg">
+                    <div className=" custom-container-text-top  custom-container w-full lg:w-8/12 text-white rounded-lg px-4 lg:px-8 py-6">
                         <p className="uppercase text-sm font-semibold mb-2 tracking-wide font-lato">- Client Testimonials</p>
                         <h2 className="text-3xl font-bold mb-2 font-prata">What Our Clients Say!</h2>
                         <div className="bg-green-900 bg-opacity-30 p-4 shadow-md">
@@ -114,33 +114,35 @@ const ClientReview = () => {
                     </div>
                 </div>
             </div>
-            <div className="flex flex-col items-center mt-16 mb-16 px-4 lg:px-0">
+            <div className=" custom-containers flex flex-col items-center mt-16 mb-16 px-4 lg:px-0">
                 <h3 className="text-3xl text-gray-700 mb-8 font-prata">They Trust Us</h3>
                 <div className="w-full max-w-5xl bg-white shadow-lg rounded-lg p-8 flex flex-wrap justify-between items-center">
                     <img
                         src={require('../../src/assets/images/client-05.png.png')}
                         alt="Logo 1"
-                        className="w-16 sm:w-28 h-auto opacity-75 filter brightness-75 mb-4 sm:mb-0"
+                        className="w-24  h-auto opacity-75 filter brightness-75 mb-4 sm:mb-0"
+                        
                     />
                     <img
                         src={require('../../src/assets/images/client-03.png.png')}
                         alt="Logo 2"
-                        className="w-16 sm:w-28 h-auto opacity-75 filter brightness-75 mb-4 sm:mb-0"
+                        className="w-24 h-auto opacity-75 filter brightness-75 mb-4 sm:mb-0"
                     />
                     <img
                         src={require('../../src/assets/images/client-04.png.png')}
                         alt="Logo 3"
-                        className="w-16 sm:w-28 h-auto opacity-75 filter brightness-75 mb-4 sm:mb-0"
+                        className="w-24 h-auto opacity-75 filter brightness-75 mb-4 sm:mb-0"
+                        
                     />
                     <img
                         src={require('../../src/assets/images/client-05.png.png')}
                         alt="Logo 4"
-                        className="w-16 sm:w-28 h-auto opacity-75 filter brightness-75 mb-4 sm:mb-0"
+                        className="w-24  h-auto opacity-75 filter brightness-75 mb-4 sm:mb-0"
                     />
                     <img
                         src={require('../../src/assets/images/client-06.png.png')}
                         alt="Logo 5"
-                        className="w-16 sm:w-28 h-auto opacity-75 filter brightness-75 mb-4 sm:mb-0"
+                        className="w-24  h-auto opacity-75 filter brightness-75 mb-4 sm:mb-0"
                     />
                 </div>
             </div>

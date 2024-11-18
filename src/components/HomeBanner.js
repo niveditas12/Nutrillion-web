@@ -66,52 +66,52 @@ const HomeBanner = () => {
 
     return (
         <>
-            <section className="relative w-full custom-space ">
+            <section className="relative w-full custom-space">
                 <div className="relative w-full overflow-hidden">
                     <img
                         className={`w-full h-auto object-cover transition-all duration-500 ease-in-out transform ${fade ? 'fade' : ''}`}
                         src={images[currentIndex]}
                         alt="Slide"
                     />
-                    <div className="custom-container-Text absolute inset-0 flex flex-col justify-center text-left text-white px-4 sm:px-8 md:px-12 lg:px-16">
+                    <div className="custom-containers absolute inset-0 flex flex-col justify-center text-left text-white px-2 sm:px-4 md:px-6 lg:px-8 xl:px-12 2xl:px-16">
                         {currentIndex === 0 ? (
                             <>
-                                <p className="text-[#7C517E] text-sm mb-2 font-lato">- Welcome to Nutrillion</p>
-                                <h1 className={`text-2xl md:text-3xl lg:text-4xl font-semibold text-black leading-tight mb-4 font-prata ${fade ? 'fade' : ''}`}>
+                                <p className="text-[#7C517E] text-xs sm:text-sm mb-2 font-lato hidden sm:block">- Welcome to Nutrillion</p>
+                                <h1 className={`text-lg sm:text-xl md:text-2xl lg:text-3xl font-semibold text-black leading-tight mb-0 lg:mb-3 font-prata ${fade ? 'fade' : ''}`}>
                                     Discover a Nutrition Plan <br /> That’s Just Right for You
                                 </h1>
-                                <hr className="border-t-2 border-[#6DBE45] mb-4 w-3/5 md:w-2/5 lg:w-1/3" />
-                                <p className="text-[#7C517E] mb-4 text-sm font-lato">
-                                    Experience a personalized nutrition plan tailored to your unique dietary needs.
+                                <hr className="border-t-2 border-[#6DBE45] mb-1 lg:mb-3 w-3/5 sm:w-2/3 md:w-2/5 lg:w-1/3 xl:w-1/4 2xl:w-1/5" />
+                                <p className="text-[#7C517E] text-xs sm:text-sm mb-0 lg:mb-3 font-lato">
+                                Experience a personalized nutrition plan tailored to your unique dietary needs.
                                 </p>
                             </>
                         ) : (
                             <>
-                                <p className="text-[#7C517E] text-sm mb-2 font-lato">- Welcome to Nutrillion</p>
-                                <h1 className={`text-2xl md:text-3xl lg:text-4xl font-semibold text-black leading-tight mb-4 font-prata ${fade ? 'fade' : ''}`}>
-                                    Your Path to Vitality <br /> Starts Here
+                                <p className="text-[#7C517E] text-xs sm:text-sm mb-2 font-lato hidden sm:block">- Welcome to Nutrillion</p>
+                                <h1 className={`text-lg sm:text-xl md:text-2xl lg:text-3xl font-semibold text-black leading-tight mb-0 lg:mb-3 font-prata ${fade ? 'fade' : ''}`}>
+                                Your Path to Vitality <br /> Starts Here
                                 </h1>
-                                <hr className="border-t-2 border-[#6DBE45] mb-4 w-3/5 md:w-2/5 lg:w-1/3" />
-                                <p className="text-[#7C517E] text-sm mb-4 font-lato">
-                                    Stay Strong, Stay Healthy - One Supplement at a Time
+                                <hr className="border-t-2 border-[#6DBE45] mb-1 lg:mb-3 w-3/5 sm:w-2/3 md:w-2/5 lg:w-1/3 xl:w-1/4 2xl:w-1/5" />
+                                <p className="text-[#7C517E] text-xs sm:text-sm mb-0 lg:mb-3 font-lato">
+                                Stay Strong, Stay Healthy - One Supplement at a Time
                                 </p>
                             </>
                         )}
                         <div className="flex flex-col md:flex-row space-y-2 md:space-y-0 md:space-x-3">
-                            <button className="bg-gray-800 text-white font-lato text-xs px-6 py-2 rounded-full mb-2 md:mb-0">
+                            <button className="bg-gray-800 text-white font-lato text-xs sm:text-sm px-4 py-1 sm:px-6 sm:py-2 rounded-full mb-2 md:mb-0">
                                 Read More
                             </button>
-                            <button className="bg-[#6DBE45] text-white font-lato text-xs px-6 py-2 rounded-full">
+                            <button className="bg-[#6DBE45] text-white font-lato text-xs sm:text-sm px-4 py-1 sm:px-6 sm:py-2 rounded-full">
                                 Contact Us
                             </button>
                         </div>
                     </div>
-                    <div className="absolute bottom-5 left-1/2 transform -translate-x-1/2 flex space-x-2">
+                    <div className="absolute bottom-5 sm:bottom-5 md:bottom-2 left-1/2 transform -translate-x-1/2 flex space-x-2">
                         {images.map((_, index) => (
                             <button
                                 key={index}
                                 onClick={() => setCurrentIndex(index)}
-                                className={`w-2 h-2 rounded-full ${index === currentIndex ? 'bg-[#6DBE45]' : 'bg-gray-400'}`}
+                                className={`w-2 h-2 sm:w-2 sm:h-2 rounded-full ${index === currentIndex ? 'bg-[#6DBE45]' : 'bg-gray-400'}`}
                             />
                         ))}
                     </div>
@@ -134,7 +134,7 @@ const HomeBanner = () => {
                         <button className="bg-[#6DBE45] px-8 mt-4 py-2 font-semibold rounded-full text-white text-xs">ENQUIRE TODAY</button>
                     </div>
                 </div>
-                <div className="custom-container-Text md:col-span-8 bg-white rounded-lg shadow-lg flex flex-col md:flex-row items-center relative p-4">
+                <div className="custom-containers md:col-span-8 bg-white rounded-lg shadow-lg flex flex-col md:flex-row items-center relative p-4">
                     <div className="flex-1 text-left md:text-left">
                         <h3 className={`text-xl font-semibold text-gray-800 mb-2 font-roboto ${expertFade ? 'fade' : ''}`}>
                             Meet our <span className="text-purple-500">passionate experts</span>

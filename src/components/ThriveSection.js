@@ -49,7 +49,7 @@ const ThriveSection = () => {
                     ))}
                 </div>
 
-                <div className="custom-container-Text absolute bottom-1/3 left-0 text-left text-white px-4 sm:px-6 md:px-8 lg:px-12 xl:px-24">
+                <div className="custom-containers absolute bottom-1/3 left-0 text-left text-white px-4 sm:px-6 md:px-8 lg:px-12 xl:px-24">
                     <div className="text-left">
                         <div className="flex flex-col sm:flex-row items-start mb-0">
                             <img

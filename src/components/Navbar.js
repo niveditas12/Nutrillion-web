@@ -9,7 +9,7 @@ const Navbar = () => {
   const handleLinkClick = (link) => {
     setActiveLink(link);
     if (isMobileMenuOpen) {
-      setMobileMenuOpen(false); 
+      setMobileMenuOpen(false);
     }
   };
 
@@ -37,7 +37,7 @@ const Navbar = () => {
         >
           <Link
             to="/"
-            className="font-lato text-sm text-[#6DBE45] font-semibold flex items-center" 
+            className="font-lato text-sm text-[#6DBE45] font-semibold flex items-center"
             onClick={() => handleLinkClick('home')}
           >
             Home
@@ -83,7 +83,6 @@ const Navbar = () => {
               <Link to="/portfolio" className="block px-4 py-2 text-gray-700 hover:bg-gray-100">Project 2</Link>
             </div>
           </div>
-
           <div className="relative group">
             <Link
               to="/blog"
@@ -112,7 +111,8 @@ const Navbar = () => {
             </div>
           </div>
         </div>
-        <div className="flex items-center space-x-2 mt-4 md:mt-0">
+
+        <div className="flex space-x-4 md:mt-0 items-center justify-end w-full md:w-auto">
           <div className="flex items-center justify-center bg-gray-100 rounded-full w-8 h-8">
             <Link to="#" className="text-gray-700 hover:text-[#6DBE45]">
               <RiSearchLine className="text-lg" />

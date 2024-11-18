@@ -30,6 +30,12 @@
 .custom-space-conatiner{
     padding-top: 3rem;
 }
+.common-padding-bottom{
+    padding-bottom: 2rem;
+}
+.common-margin-bottom{
+    margin-bottom: 2rem;
+}
 .custom-container-text-top{
     padding-top: 2rem;
 

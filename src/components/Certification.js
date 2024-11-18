@@ -38,7 +38,7 @@ function Certification() {
                 </div>
             </div>
 
-            <div className="custom-container flex flex-col md:flex-row justify-between items-center py-8 md:py-24 bg-gray-100 space-y-6 md:space-y-0 px-4 sm:px-0">
+            <div className="custom-containers flex flex-col md:flex-row justify-between items-center py-8 md:py-24 bg-gray-100 space-y-6 md:space-y-0 px-4 sm:px-0">
                 <div className="flex flex-col items-center text-center space-y-4">
                     <div className="rounded-full">
                         <img
@@ -80,7 +80,7 @@ function Certification() {
                     alt="Background Image"
                     className="w-full h-[180px] sm:h-[250px] md:h-[380px]"
                 />
-                <div className="custom-container absolute inset-0 flex items-center px-4 sm:px-8">
+                <div className="custom-containers absolute inset-0 flex items-center px-4 sm:px-8">
                     <div className="text-left text-black max-w-lg">
                         <h2 className="text-lg sm:text-2xl md:text-3xl font-bold mb-2 font-roboto">We don’t just address the problem</h2>
                         <p className="text-sm sm:text-lg font-lato">we uncover its root cause and deliver personalized solutions.</p>
