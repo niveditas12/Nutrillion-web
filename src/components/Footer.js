@@ -66,9 +66,6 @@ const Footer = () => {
                         <p className="text-[#969696] mb-4 font-roboto">Want Daily dose of health??</p>
                     </ul>
                     <div className="mt-4">
-                        <button className="bg-[#7C517E] text-white py-2 px-3 rounded-lg text-xs">
-                            SIGN UP
-                        </button>
                     </div>
                 </div>
                 <div>

@@ -49,41 +49,41 @@ const ThriveSection = () => {
                     ))}
                 </div>
 
-                <div className="custom-containers absolute bottom-1/3 left-0 text-left text-white px-4 sm:px-6 md:px-8 lg:px-12 xl:px-24">
+                <div className="custom-containers absolute bottom-1/3 left-0 text-left text-white px-4 sm:px-6 md:px-8 lg:px-12 xl:px-24 z-10">
                     <div className="text-left">
                         <div className="flex flex-col sm:flex-row items-start mb-0">
                             <img
                                 src={require('../../src/assets/images/Fav_Icon.png')}
                                 alt="Icon"
-                                className="w-8 h-24 "
+                                className="w-8 h-24"
                             />
                             <div>
                                 {currentIndex === 0 ? (
                                     <>
-                                        <h2 className="text-3xl sm:text-4xl md:text-2xl text-gray-800 font-lato mt-8 sm:mt-16">
+                                        <h2 className="text-xl sm:text-2xl md:text-2xl text-gray-800 font-lato mt-8 sm:mt-16 block custom-text-space">
                                             Learn to Nourish, Thrive, and Transform!
                                         </h2>
-                                        <p className="text-gray-600 text-sm font-lato">With our Fundamental and Advanced course</p>
-                                        <p className="mb-8">
+                                        <p className="text-gray-600 text-sm font-lato hidden sm:block custom-text-space">With our Fundamental and Advanced course</p>
+                                        <p className="mb-8 hidden sm:block">
                                             <span className="text-black font-lato text-sm font-semibold">Introducing</span>
-                                            <span className="text-[#7c517e] font-lato text-sm font-semibold"> Health & Wellness Courses Soon...</span>
+                                            <span className="text-[#7c517e] font-lato text-sm font-semibold custom-text-space"> Health & Wellness Courses Soon...</span>
                                         </p>
                                     </>
                                 ) : (
                                     <>
-                                        <h2 className="text-3xl sm:text-4xl md:text-2xl text-gray-800 font-roboto mt-8 sm:mt-16">
+                                        <h2 className="text-xl sm:text-2xl md:text-2xl text-gray-800 font-roboto mt-8 sm:mt-16 block custom-text-space">
                                             Learn to Nourish, Thrive, and Transform!
                                         </h2>
-                                        <p className="text-gray-600 text-sm font-lato">With our Fundamental and Advanced course</p>
-                                        <p className="mb-8">
+                                        <p className="text-gray-600 text-sm font-lato hidden sm:block custom-text-space">With our Fundamental and Advanced course</p>
+                                        <p className="mb-8 hidden sm:block">
                                             <span className="text-black font-lato text-sm font-semibold">Introducing</span>
-                                            <span className="text-[#7c517e] font-lato text-sm font-semibold"> Health & Wellness Courses Soon...</span>
+                                            <span className="text-[#7c517e] font-lato text-sm font-semibold custom-text-space"> Health & Wellness Courses Soon...</span>
                                         </p>
                                     </>
                                 )}
                             </div>
                         </div>
-                        <div className="flex flex-col sm:flex-row space-x-0 md:space-y-0 md:space-x-3 sm:ml-12">
+                        <div className="flex flex-col sm:flex-row space-x-0 md:space-y-0 md:space-x-3 sm:ml-8 hidden sm:block">
                             <button className="bg-[#6DBE45] text-white font-lato text-[10px] sm:text-sm px-1 py-0.5 sm:px-6 sm:py-2 rounded-full w-[80px] sm:w-auto">
                                 Contact Us
                             </button>
@@ -91,7 +91,6 @@ const ThriveSection = () => {
                                 More About
                             </button>
                         </div>
-
                     </div>
                 </div>
             </div>

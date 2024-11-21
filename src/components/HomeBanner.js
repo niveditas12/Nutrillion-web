@@ -17,25 +17,21 @@ const HomeBanner = () => {
         {
             name: "Dr. John Doe",
             title: "Nutrigenomics Expert",
-            description: "Passionate about guiding individuals towards healthier lives.",
             avatar: require('../../src/assets/images/doctor.png'),
         },
         {
             name: "Dr. Jane Smith",
             title: "Clinical Dietician",
-            description: "Helping clients achieve their health goals with science-backed nutrition.",
             avatar: require('../../src/assets/images/doctor.png'),
         },
         {
             name: "Dr. Sam Lee",
             title: "Nutrition Specialist",
-            description: "Passionate about guiding individuals towards healthier lives.",
             avatar: require('../../src/assets/images/doctor.png'),
         },
         {
             name: "Dr. Priya Patel",
             title: "Health & Wellness Expert",
-            description: "Passionate about guiding individuals towards healthier lives.",
             avatar: require('../../src/assets/images/doctor.png'),
         },
     ];
@@ -73,15 +69,15 @@ const HomeBanner = () => {
                     <div className="custom-containers absolute inset-0 flex flex-col justify-center text-left text-white px-2 sm:px-4 md:px-6 lg:px-8 xl:px-12 2xl:px-16 main-padding-mobile">
                         {currentIndex === 0 ? (
                             <>
-                                <p className="text-[#7C517E] text-xs sm:text-sm font-lato block sm:flex items-center hidden">
+                                <p className="text-[#7C517E] custom-text-space text-xs sm:text-sm font-lato block sm:flex items-center hidden">
                                     <CustomLine />
-                                    <span className="ml-2">Welcome to Nutrillion</span>
+                                    <span className="ml-2 ">Welcome to Nutrillion</span>
                                 </p>
-                                <h1 className={`text-lg sm:text-xl md:text-xl lg:text-3xl font-semibold text-black leading-tight font-prata ${fade ? 'fade' : ''} mt-[-10px]`}>
+                                <h1 className={`text-lg sm:text-xl md:text-xl lg:text-3xl font-semibold custom-text-space text-black leading-tight font-prata ${fade ? 'fade' : ''} mt-[-10px]`}>
                                     Your Genes, Your Gut<br /> Your Health
                                 </h1>
                                 <hr className="border-t-2 border-[#6DBE45] mb-1 lg:mb-3 w-3/5 sm:w-2/3 md:w-2/5 lg:w-1/3 xl:w-1/4 2xl:w-1/5 hidden sm:block" />
-                                <p className="text-[#7C517E] text-xs sm:text-sm mb-0 lg:mb-3 font-lato hidden sm:block">
+                                <p className="text-[#7C517E] custom-text-space text-xs sm:text-sm mb-0 lg:mb-3 font-lato hidden sm:block">
                                     A Personalized Nutrition Revolution
                                 </p>
                             </>
@@ -90,11 +86,11 @@ const HomeBanner = () => {
                                 <p className="text-[#7C517E] text-xs sm:text-sm font-lato block sm:flex items-center hidden">
                                     <span className="ml-2 mt-8"></span>
                                 </p>
-                                <h1 className={`text-lg sm:text-xl md:text-xl lg:text-3xl font-semibold text-black leading-tight font-prata ${fade ? 'fade' : ''} mt-[-10px]`}>
+                                <h1 className={`text-lg sm:text-xl custom-text-space md:text-xl lg:text-3xl  font-semibold text-black leading-tight font-prata ${fade ? 'fade' : ''} mt-[-10px]`}>
                                     Discover a Nutrition Plan<br /> That's Just Right for You
                                 </h1>
                                 <hr className="border-t-2 border-[#6DBE45] mb-1 lg:mb-3 w-3/5 sm:w-2/3 md:w-2/5 lg:w-1/3 xl:w-1/4 2xl:w-1/5 hidden sm:block" />
-                                <p className="text-[#7C517E] text-xs sm:text-sm mb-0 lg:mb-3 font-lato hidden sm:block">
+                                <p className="text-[#7C517E] custom-text-space text-xs sm:text-sm mb-0 lg:mb-3 font-lato hidden sm:block">
                                     Expert guidance to meet your unique dietary needs.
                                 </p>
                             </>
@@ -103,11 +99,11 @@ const HomeBanner = () => {
                                 <p className="text-[#7C517E] text-xs sm:text-sm font-lato block sm:flex items-center hidden">
                                     <span className="ml-2 mt-8"></span>
                                 </p>
-                                <h1 className={`text-lg sm:text-xl md:text-xl lg:text-3xl font-semibold text-black leading-tight font-prata ${fade ? 'fade' : ''} mt-[-10px]`}>
+                                <h1 className={`text-lg sm:text-xl custom-text-space md:text-xl lg:text-3xl font-semibold text-black leading-tight font-prata ${fade ? 'fade' : ''} mt-[-10px]`}>
                                     Your Path to Vitality<br /> Starts Here
                                 </h1>
                                 <hr className="border-t-2 border-[#6DBE45] mb-1 lg:mb-3 w-3/5 sm:w-2/3 md:w-2/5 lg:w-1/3 xl:w-1/4 2xl:w-1/5 hidden sm:block" />
-                                <p className="text-[#7C517E] text-xs sm:text-sm mb-0 lg:mb-3 font-lato hidden sm:block">
+                                <p className="text-[#7C517E] text-xs sm:text-sm custom-text-space mb-0 lg:mb-3 font-lato hidden sm:block">
                                     Stay Strong, Stay Healthy - One Supplement at a Time
                                 </p>
                             </>
@@ -135,31 +131,30 @@ const HomeBanner = () => {
                             <FaHeadphonesSimple className="text-3xl mr-2" />
                             <h3 className="text-lg font-semibold font-roboto">Give Us A Call</h3>
                         </div>
-                        <p className="text-lg mb-0 font-lato">+91 955 743 9399</p>
-                        <p className="text-center mb-1 mt-6 font-lato">Take the first step towards a healthy life</p>
+                        <p className="text-lg mb-0 font-lato custom-text-space">+91 955 743 9399</p>
+                        <p className="text-center custom-text-space font-lato">Take the first step towards a healthy life</p>
                         <button className="bg-[#6DBE45] px-8 mt-4 py-2 font-semibold rounded-full text-white text-xs">ENQUIRE TODAY</button>
                     </div>
                 </div>
                 <div className="custom-containers md:col-span-8 bg-white rounded-lg shadow-lg flex flex-col md:flex-row items-center relative p-4">
                     <div className="flex-1 text-left md:text-left">
-                        <h3 className={`text-xl font-semibold text-gray-800 mb-2 font-roboto ${expertFade ? 'fade' : ''}`}>
+                        <h3 className={`text-xl font-semibold text-gray-800 custom-text-space mb-2 font-roboto ${expertFade ? 'fade' : ''}`}>
                             Meet our <span className="text-purple-500">passionate experts</span>
                         </h3>
                         <p className="text-gray-600 mb-2 text-sm font-barlow">
-                            <span className="text-[#555555]">We strive to build a healthy you</span><br />
-                            <span className="text-[#7C517E]">Qualified Nutrigenomic experts & Dietician.</span>
+                            <span className="text-[#555555]custom-text-space ">We strive to build a healthy you</span><br />
+                            <span className="text-[#7C517E] custom-text-space">Qualified Nutrigenomic experts & Dietician.</span>
                         </p>
-                        <p className="custom-text-space font-lato text-sm text-[#555555]">
-                            {experts[expertIndex].description}
-                        </p>
-                        <button className="bg-[#1E88E5] text-white font-semibold text-sm px-5 py-1 rounded mt-4">Talk to Now</button>
+                        <button className="bg-gradient-to-r from-[#1E88E5] to-[#1565C0] text-white font-semibold text-sm px-4 py-2 rounded mt-6 transform transition-all duration-300 ease-in-out hover:scale-110 hover:shadow-2xl hover:opacity-90 active:scale-95">
+                            Talk to Now
+                        </button>
                     </div>
                     <div className="flex-1 md:mt-0 md:ml-0 relative hidden md:block">
                         <div className="relative">
                             <img
                                 src={experts[expertIndex].avatar}
                                 alt={experts[expertIndex].name}
-                                className={`w-full h-60 mb-2 object-contain rounded-lg mx-auto md:ml-auto lg:ml-16 xl:ml-28 ${expertFade ? 'fade' : ''}`}
+                                className={`w-full h-60 mb-2 object-contain rounded-lg mx-auto md:ml-auto lg:ml-14 xl:ml-28 ${expertFade ? 'fade' : ''}`}
                             />
                         </div>
                     </div>

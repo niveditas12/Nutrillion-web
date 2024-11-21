@@ -20,15 +20,14 @@ const ProductSection = () => {
             />
             <div className="flex justify-between items-center mb-4 mt-6">
                 <div className="flex flex-col">
-                    <div className="flex items-center">
-                        <div className="h-6 w-6 bg-red-500 mr-2"></div>
+                    <div className="flex items-center custom-text-space">
+                        <div className="h-6 w-6 bg-red-500 mr-2 "></div>
                         <p className="text-red-500 font-semibold font-lato">This Month</p>
                     </div>
                     <h2 className="text-xl font-bold mt-2 font-roboto">Best Selling Products</h2>
                 </div>
                 <button
-                    style={{ backgroundColor: '#1E88E5' }}
-                    className="text-white py-2 px-4 hover:bg-blue-600 transition mt-6 font-lato text-[11px]">
+                    className="text-white bg-gradient-to-r from-[#1E88E5] to-[#1565C0] py-2 px-4 hover:bg-blue-600 transition mt-6 font-lato text-[11px] transform transition-all duration-300 ease-in-out hover:scale-105 hover:shadow-lg hover:opacity-95 active:scale-98">
                     BOOK APPOINTMENT
                 </button>
             </div>

@@ -3,7 +3,7 @@ import React from 'react';
 const StatsSection = () => {
     return (
         <section className="custom-space  text-center bg-white">
-            <p className="text-orange-600 uppercase tracking-widest text-xs sm:text-sm font-lato">
+            <p className="custom-text-space text-orange-600 uppercase tracking-widest text-xs sm:text-sm font-lato">
                 Start to Success to a Healthier & Active Life
             </p>
             <h2 className="text-xl md:text-2xl md:text-2xl font-semibold text-gray-800 mb-8 sm:mb-10 font-roboto">

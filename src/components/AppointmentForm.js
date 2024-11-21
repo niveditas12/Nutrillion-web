@@ -18,10 +18,10 @@ const AppointmentForm = () => {
       </div>
 
       <div className="flex-grow main-padding-mobiless">
-        <h2 className="text-lg sm:text-xl font-bold font-lato text-gray-800 text-center md:text-left font-roboto ">
+        <h2 className="custom-text-space text-lg sm:text-xl font-bold font-lato text-gray-800 text-center md:text-left font-roboto ">
           Book An Appointment Online!
         </h2>
-        <p className="text-gray-500 text-center md:text-left font-lato">
+        <p className="custom-text-space text-gray-500 text-center md:text-left font-lato">
           We have the best specialists in your region. Quality, guarantee and professionalism are our slogan!
         </p>
         <form className="space-y-4">
@@ -114,8 +114,7 @@ const AppointmentForm = () => {
               className="w-full p-2 border border-gray-300 rounded h-20 focus:border-[#1E88E5] focus:outline-none font-lato"
             />
           </div>
-
-          <button type="submit" className="w-full bg-[#1E88E5] text-white py-2 rounded mt-4 font-roboto">
+          <button type="submit" className="w-full bg-gradient-to-r from-[#1E88E5] to-[#1565C0] text-white py-2 rounded mt-4 font-roboto transform transition-all duration-300 ease-in-out hover:scale-105 hover:shadow-lg hover:opacity-95 active:scale-98">
             Submit
           </button>
         </form>
