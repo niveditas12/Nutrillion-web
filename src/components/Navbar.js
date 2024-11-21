@@ -16,6 +16,7 @@ const Navbar = () => {
   return (
     <nav className="bg-white py-2 border-b shadow-sm px-5 sm:px-8 md:px-10 lg:px-20">
       <div className="container mx-auto flex flex-col md:flex-row justify-between items-center">
+        
         <div className="flex items-center justify-between w-full md:w-auto">
           <div className="md:hidden">
             {isMobileMenuOpen ? (
@@ -30,10 +31,23 @@ const Navbar = () => {
               />
             )}
           </div>
+
+          <div className="flex items-center space-x-4 md:hidden">
+            <div className="flex items-center justify-center bg-gray-100 rounded-full w-8 h-8">
+              <Link to="#" className="text-gray-700 hover:text-[#6DBE45]">
+                <RiSearchLine className="text-lg" />
+              </Link>
+            </div>
+            <div className="flex items-center justify-center bg-gray-100 rounded-full w-8 h-8">
+              <Link to="#" className="text-gray-700 hover:text-[#6DBE45]">
+                <RiShoppingCartLine className="text-lg" />
+              </Link>
+            </div>
+          </div>
         </div>
+
         <div
-          className={`${isMobileMenuOpen ? 'block' : 'hidden'
-            } w-full md:flex md:w-auto md:flex-row md:space-x-8 items-center mt-4 md:mt-0`}
+          className={`${isMobileMenuOpen ? 'block' : 'hidden'} w-full md:flex md:w-auto md:flex-row md:space-x-8 items-center mt-4 md:mt-0`}
         >
           <Link
             to="/"
@@ -112,7 +126,7 @@ const Navbar = () => {
           </div>
         </div>
 
-        <div className="flex space-x-4 md:mt-0 items-center justify-end w-full md:w-auto">
+        <div className="flex space-x-4 items-center justify-end w-full md:w-auto md:mt-0 hidden md:flex">
           <div className="flex items-center justify-center bg-gray-100 rounded-full w-8 h-8">
             <Link to="#" className="text-gray-700 hover:text-[#6DBE45]">
               <RiSearchLine className="text-lg" />

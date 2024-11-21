@@ -2,12 +2,14 @@ import React, { useState, useEffect } from 'react';
 import { FaHeadphonesSimple } from "react-icons/fa6";
 import MainBannerImage1 from '../../src/assets/images/Main Banner 3.webp';
 import MainBannerImage2 from '../../src/assets/images/Main Banner 2.webp';
+import MainBannerImage3 from '../../src/assets/images/Main Banner 1.webp';
 import '../../src/assets/css/style.css';
+import CustomLine from './CustomLine';
 
 const HomeBanner = () => {
     const [currentIndex, setCurrentIndex] = useState(0);
     const [fade, setFade] = useState(false);
-    const images = [MainBannerImage1, MainBannerImage2];
+    const images = [MainBannerImage1, MainBannerImage2, MainBannerImage3];
 
     const [expertIndex, setExpertIndex] = useState(0);
     const [expertFade, setExpertFade] = useState(false);
@@ -59,65 +61,69 @@ const HomeBanner = () => {
         return () => clearInterval(imageInterval);
     }, []);
 
-    useEffect(() => {
-        const expertInterval = setInterval(nextExpert, 4000);
-        return () => clearInterval(expertInterval);
-    }, []);
-
     return (
         <>
-            <section className="relative w-full custom-space">
+            <section className="relative w-full">
                 <div className="relative w-full overflow-hidden">
                     <img
                         className={`w-full h-auto object-cover transition-all duration-500 ease-in-out transform ${fade ? 'fade' : ''}`}
                         src={images[currentIndex]}
                         alt="Slide"
                     />
-                    <div className="custom-containers absolute inset-0 flex flex-col justify-center text-left text-white px-2 sm:px-4 md:px-6 lg:px-8 xl:px-12 2xl:px-16">
+                    <div className="custom-containers absolute inset-0 flex flex-col justify-center text-left text-white px-2 sm:px-4 md:px-6 lg:px-8 xl:px-12 2xl:px-16 main-padding-mobile">
                         {currentIndex === 0 ? (
                             <>
-                                <p className="text-[#7C517E] text-xs sm:text-sm mb-2 font-lato hidden sm:block">- Welcome to Nutrillion</p>
-                                <h1 className={`text-lg sm:text-xl md:text-2xl lg:text-3xl font-semibold text-black leading-tight mb-0 lg:mb-3 font-prata ${fade ? 'fade' : ''}`}>
-                                    Discover a Nutrition Plan <br /> That’s Just Right for You
+                                <p className="text-[#7C517E] text-xs sm:text-sm font-lato block sm:flex items-center hidden">
+                                    <CustomLine />
+                                    <span className="ml-2">Welcome to Nutrillion</span>
+                                </p>
+                                <h1 className={`text-lg sm:text-xl md:text-xl lg:text-3xl font-semibold text-black leading-tight font-prata ${fade ? 'fade' : ''} mt-[-10px]`}>
+                                    Your Genes, Your Gut<br /> Your Health
                                 </h1>
-                                <hr className="border-t-2 border-[#6DBE45] mb-1 lg:mb-3 w-3/5 sm:w-2/3 md:w-2/5 lg:w-1/3 xl:w-1/4 2xl:w-1/5" />
-                                <p className="text-[#7C517E] text-xs sm:text-sm mb-0 lg:mb-3 font-lato">
-                                Experience a personalized nutrition plan tailored to your unique dietary needs.
+                                <hr className="border-t-2 border-[#6DBE45] mb-1 lg:mb-3 w-3/5 sm:w-2/3 md:w-2/5 lg:w-1/3 xl:w-1/4 2xl:w-1/5 hidden sm:block" />
+                                <p className="text-[#7C517E] text-xs sm:text-sm mb-0 lg:mb-3 font-lato hidden sm:block">
+                                    A Personalized Nutrition Revolution
+                                </p>
+                            </>
+                        ) : currentIndex === 1 ? (
+                            <>
+                                <p className="text-[#7C517E] text-xs sm:text-sm font-lato block sm:flex items-center hidden">
+                                    <span className="ml-2 mt-8"></span>
+                                </p>
+                                <h1 className={`text-lg sm:text-xl md:text-xl lg:text-3xl font-semibold text-black leading-tight font-prata ${fade ? 'fade' : ''} mt-[-10px]`}>
+                                    Discover a Nutrition Plan<br /> That's Just Right for You
+                                </h1>
+                                <hr className="border-t-2 border-[#6DBE45] mb-1 lg:mb-3 w-3/5 sm:w-2/3 md:w-2/5 lg:w-1/3 xl:w-1/4 2xl:w-1/5 hidden sm:block" />
+                                <p className="text-[#7C517E] text-xs sm:text-sm mb-0 lg:mb-3 font-lato hidden sm:block">
+                                    Expert guidance to meet your unique dietary needs.
                                 </p>
                             </>
                         ) : (
                             <>
-                                <p className="text-[#7C517E] text-xs sm:text-sm mb-2 font-lato hidden sm:block">- Welcome to Nutrillion</p>
-                                <h1 className={`text-lg sm:text-xl md:text-2xl lg:text-3xl font-semibold text-black leading-tight mb-0 lg:mb-3 font-prata ${fade ? 'fade' : ''}`}>
-                                Your Path to Vitality <br /> Starts Here
+                                <p className="text-[#7C517E] text-xs sm:text-sm font-lato block sm:flex items-center hidden">
+                                    <span className="ml-2 mt-8"></span>
+                                </p>
+                                <h1 className={`text-lg sm:text-xl md:text-xl lg:text-3xl font-semibold text-black leading-tight font-prata ${fade ? 'fade' : ''} mt-[-10px]`}>
+                                    Your Path to Vitality<br /> Starts Here
                                 </h1>
-                                <hr className="border-t-2 border-[#6DBE45] mb-1 lg:mb-3 w-3/5 sm:w-2/3 md:w-2/5 lg:w-1/3 xl:w-1/4 2xl:w-1/5" />
-                                <p className="text-[#7C517E] text-xs sm:text-sm mb-0 lg:mb-3 font-lato">
-                                Stay Strong, Stay Healthy - One Supplement at a Time
+                                <hr className="border-t-2 border-[#6DBE45] mb-1 lg:mb-3 w-3/5 sm:w-2/3 md:w-2/5 lg:w-1/3 xl:w-1/4 2xl:w-1/5 hidden sm:block" />
+                                <p className="text-[#7C517E] text-xs sm:text-sm mb-0 lg:mb-3 font-lato hidden sm:block">
+                                    Stay Strong, Stay Healthy - One Supplement at a Time
                                 </p>
                             </>
                         )}
-                        <div className="flex flex-col md:flex-row space-y-2 md:space-y-0 md:space-x-3">
-                            <button className="bg-gray-800 text-white font-lato text-xs sm:text-sm px-4 py-1 sm:px-6 sm:py-2 rounded-full mb-2 md:mb-0">
+                        <div className="flex flex-col md:flex-row space-y-0 md:space-y-0 md:space-x-3">
+                            <button className="bg-gray-800 text-white font-lato text-[10px] sm:text-sm px-1 py-0.5 sm:px-6 sm:py-2 rounded-full mb-2 md:mb-0 w-[80px] sm:w-auto">
                                 Read More
                             </button>
-                            <button className="bg-[#6DBE45] text-white font-lato text-xs sm:text-sm px-4 py-1 sm:px-6 sm:py-2 rounded-full">
+                            <button className="bg-[#6DBE45] text-white font-lato text-[10px] sm:text-sm px-1 py-0.5 sm:px-6 sm:py-2 rounded-full w-[80px] sm:w-auto">
                                 Contact Us
                             </button>
                         </div>
                     </div>
-                    <div className="absolute bottom-5 sm:bottom-5 md:bottom-2 left-1/2 transform -translate-x-1/2 flex space-x-2">
-                        {images.map((_, index) => (
-                            <button
-                                key={index}
-                                onClick={() => setCurrentIndex(index)}
-                                className={`w-2 h-2 sm:w-2 sm:h-2 rounded-full ${index === currentIndex ? 'bg-[#6DBE45]' : 'bg-gray-400'}`}
-                            />
-                        ))}
-                    </div>
                 </div>
             </section>
-            <section className="custom-container custom-space grid grid-cols-1 md:grid-cols-12 gap-4 mx-auto max-w-screen-xl">
+            <section className="custom-container custom-space grid grid-cols-1 md:grid-cols-12 gap-4 mx-auto max-w-screen-xl pb-16 md:-mt-24 sm:mt-10 z-10 relative mt-5 sm:mt-10 main-padding-mobile">
                 <div className="md:col-span-4 bg-purple-900 text-white rounded-t-lg rounded-b-none relative overflow-hidden p-4">
                     <img
                         src={require('../../src/assets/images/blurbg.png')}
@@ -148,16 +154,16 @@ const HomeBanner = () => {
                         </p>
                         <button className="bg-[#1E88E5] text-white font-semibold text-sm px-5 py-1 rounded mt-4">Talk to Now</button>
                     </div>
-                    <div className="flex-1 md:mt-0 md:ml-0 relative">
+                    <div className="flex-1 md:mt-0 md:ml-0 relative hidden md:block">
                         <div className="relative">
                             <img
                                 src={experts[expertIndex].avatar}
                                 alt={experts[expertIndex].name}
-                                className={`w-full h-60 mb-2 object-contain rounded-lg mx-auto md:ml-auto lg:ml-32 xl:ml-48 ${expertFade ? 'fade' : ''}`}
+                                className={`w-full h-60 mb-2 object-contain rounded-lg mx-auto md:ml-auto lg:ml-16 xl:ml-28 ${expertFade ? 'fade' : ''}`}
                             />
                         </div>
                     </div>
-                    <div className="absolute bottom-5 left-1/2 transform -translate-x-1/2 flex space-x-1">
+                    <div className="absolute bottom-2 left-1/2 transform -translate-x-1/2 flex space-x-1 md:block hidden">
                         {experts.map((_, index) => (
                             <button
                                 key={index}
@@ -173,6 +179,26 @@ const HomeBanner = () => {
                         ))}
                     </div>
                 </div>
+
+                <div className="md:hidden w-full">
+                    <div className="carousel flex overflow-x-auto space-x-2">
+                        {experts.map((expert, index) => (
+                            <div key={index} className="flex-shrink-0 w-1/2 sm:w-72 p-2 flex flex-col items-center justify-center text-center">
+                                <div className="bg-white p-4 rounded-lg shadow-lg">
+                                    <img
+                                        src={expert.avatar}
+                                        alt={expert.name}
+                                        className="w-28 h-28 object-contain rounded-lg mb-4"
+                                    />
+                                    <p className="text-sm text-[#555555]">
+                                        We strive to build a healthy you
+                                    </p>
+                                </div>
+                            </div>
+                        ))}
+                    </div>
+                </div>
+
             </section>
         </>
     );

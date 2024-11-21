@@ -2,13 +2,13 @@ import React from 'react';
 
 const AppointmentForm = () => {
   return (
-    <section className="custom-space custom-container flex flex-col md:flex-row items-center bg-white mx-auto max-w-screen-xl ">
+    <section className=" custom-space flex flex-col md:flex-row items-center bg-white mx-auto max-w-screen-xl main-padding-mobiles">
       <div className="md:w-5/12 relative mb-8 md:mb-0">
-      <div className="relative h-full bg-white-100 overflow-hidden mb-0 mr-6">
-      <img
+        <div className="relative h-full bg-white-100 overflow-hidden mb-0 mr-6">
+          <img
             src={require('../../src/assets/images/Appointment Online.png')}
             alt="Appointment"
-            className="object-cover w-full h-full"
+            className="object-cover w-full md:w-auto h-full"
           />
           <div className="absolute bottom-1 left-0 bg-[#2B343B] text-white px-7 py-1 font-prata border-l-8 border-[#9DCA00] flex flex-col items-start">
             <div>15 Years</div>
@@ -16,8 +16,9 @@ const AppointmentForm = () => {
           </div>
         </div>
       </div>
-      <div className="flex-grow">
-        <h2 className="text-lg sm:text-xl font-bold font-lato text-gray-800 text-center md:text-left font-roboto">
+
+      <div className="flex-grow main-padding-mobiless">
+        <h2 className="text-lg sm:text-xl font-bold font-lato text-gray-800 text-center md:text-left font-roboto ">
           Book An Appointment Online!
         </h2>
         <p className="text-gray-500 text-center md:text-left font-lato">

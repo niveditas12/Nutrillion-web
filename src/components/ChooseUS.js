@@ -15,14 +15,14 @@ const ChooseUs = () => {
         <p className="font-lato text-sm text-[#86898C] pb-2">
           At&nbsp;
           <span className="font-semibold text-[#7C517E]">
-            Nutrivision Wellness & Genetics Private Limited
+            Nutrivison Wellness & Genetics Private Limited
           </span>, we recognize the critical importance of proper nutrition for maintaining a healthy, active, and fulfilling lifestyle.
         </p>
 
         <p className="font-lato text-sm text-[#86898C] pb-2">
           We believe in a personalized approach to health and nutrition, avoiding a
           one-size-fits-all mindset. Understanding that “every person is genetically unique,”
-          Nutrivision is committed to developing customized plans tailored to individual health goals.
+          Nutrivison is committed to developing customized plans tailored to individual health goals.
         </p>
 
         <p className="font-lato text-sm text-[#86898C] pb-2">
@@ -62,7 +62,7 @@ const ChooseUs = () => {
             alt="Healthy Lifestyle"
             className=" opacity-90 transition-opacity duration-300 hover:opacity-70 pt-2"
           />
-          <div className="absolute bottom-3 left-2 bg-white p-3 shadow-lg">
+          <div className="absolute bottom-2 left-2 bg-white p-2 shadow-lg">
             <div className="flex items-center space-x-2 text-center">
               <img
                 src={require('../../src/assets/images/Vector-2.png')}

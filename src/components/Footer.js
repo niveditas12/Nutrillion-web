@@ -101,7 +101,7 @@ const Footer = () => {
                     <div>
                         <h5 className="font-bold text-lg font-roboto">Amity Innovation Incubator</h5>
                         <p className="text-[#969696] text-xs font-lato">
-                            All products displayed are procured from verified and licensed pharmacies. All labs listed on the platform are accredited.
+                        All products displayed on are procured from verified and licensed pharmacies. All labs listed on the platform are accredited.           
                         </p>
                     </div>
                 </div>
@@ -114,7 +114,7 @@ const Footer = () => {
                     <div>
                         <h5 className="font-bold text-lg font-roboto">FSSAI</h5>
                         <p className="text-[#969696] text-xs font-lato">
-                            Nutrivision Wellness and Genetics Pvt. Ltd is licensed under the FSS Act, 2006, ensuring that all food business operations adhere to stringent safety and quality standards.
+                            Nutrivison Wellness and Genetics Pvt. Ltd is licensed under the FSS Act, 2006, ensuring that all food business operations adhere to stringent safety and quality standards.
                         </p>
                     </div>
                 </div>
@@ -127,8 +127,8 @@ const Footer = () => {
                     <div>
                         <h5 className="font-bold text-lg font-roboto">MSME</h5>
                         <p className="text-[#969696] text-xs font-lato">
-                            All products displayed on/offline are procured from verified and licensed pharmacies. All labs listed on the platform are accredited.
-                        </p>
+                        All products displayed on are procured from verified and licensed pharmacies. All labs listed on the platform are accredited.           
+                     </p>
                     </div>
                 </div>
             </div>

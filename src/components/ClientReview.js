@@ -81,10 +81,10 @@ const ClientReview = () => {
                             className="w-full z-0 transform sm:translate-x-0"
                         />
                     </div>
-                    <div className=" custom-container-text-top  custom-container w-full lg:w-8/12 text-white rounded-lg px-4 lg:px-8 py-6">
+                    <div className=" custom-container-text-top  custom-container w-full lg:w-8/12 text-white rounded-lg px-4 lg:px-8 py-2">
                         <p className="uppercase text-sm font-semibold mb-2 tracking-wide font-lato">- Client Testimonials</p>
                         <h2 className="text-3xl font-bold mb-2 font-prata">What Our Clients Say!</h2>
-                        <div className="bg-green-900 bg-opacity-30 p-4 shadow-md">
+                        <div className="bg-green-900 bg-opacity-30 p-4 shadow-md ">
                             <p className={`text-lg mb-4 leading-relaxed font-lato italic text-sm transition-all duration-1000 ease-in-out ${fade ? 'opacity-0' : 'opacity-100'}`}>
                                 <span className="text-3xl align-middle">“</span>
                                 {reviews[currentIndex].quote}
@@ -102,8 +102,8 @@ const ClientReview = () => {
                                 </div>
                             </div>
                         </div>
-                        <div className="flex justify-center mt-4 space-x-2">
-                            {reviews.map((_, index) => (
+                        <div className="flex justify-center space-x-2 mt-4 sm:mt-6 md:mt-8">
+                        {reviews.map((_, index) => (
                                 <button
                                     key={index}
                                     onClick={() => setCurrentIndex(index)}

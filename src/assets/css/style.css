@@ -3,47 +3,69 @@
     padding-left: 2rem;
     padding-right: 2rem;
 }
+
 .custom-containers {
     padding-left: 2rem;
     padding-right: 2rem;
 }
+
 .custom-container1 {
     padding-left: 7rem;
     padding-right: 7rem;
 }
 
-.custom-container-Text{
+.custom-container-Text {
     padding-left: 6rem;
     padding-right: 6rem;
 }
-.custom-container-Text1{
+
+.custom-container-Text1 {
     padding-left: 4rem;
     padding-right: 4rem;
 }
-.custom-Texts{
+
+.custom-Texts {
     padding-left: 0rem;
     padding-right: 2rem;
 }
+
 .custom-space {
     padding-bottom: 3rem;
 }
-.custom-space-conatiner{
+
+.custom-space-conatiner {
     padding-top: 3rem;
 }
-.common-padding-bottom{
+
+.common-padding-bottom {
     padding-bottom: 2rem;
 }
-.common-margin-bottom{
+
+.common-margin-bottom {
     margin-bottom: 2rem;
 }
-.custom-container-text-top{
+
+.custom-container-text-top {
     padding-top: 2rem;
 
 }
-.custom-text-space{
+
+.custom-text-space {
     padding-bottom: 1rem;
 }
 
+.main-padding-mobile {
+    padding-left: 1.5rem;
+    padding-right: 1.5rem;
+}
+.main-padding-mobiles{
+    padding-left: 1.5rem;
+
+}
+.main-padding-mobiless{
+    padding-right: 1.5rem;
+
+}
 .font-poppins {
     font-family: 'Poppins', sans-serif;
 }
@@ -59,17 +81,17 @@
 .font-barlow {
     font-family: 'Barlow', sans-serif;
 }
+
 .fade {
     opacity: 0;
     transition: opacity 1s ease-in-out;
 }
 
-.fade-enter-active, .fade-leave-active {
+.fade-enter-active,
+.fade-leave-active {
     opacity: 1;
 }
 
 .carousel-image {
     transition: opacity 1s ease-in-out;
 }
-
-

@@ -2,7 +2,7 @@ import React, { useState, useEffect } from 'react';
 
 const ThriveSection = () => {
     const [currentIndex, setCurrentIndex] = useState(0);
-    const [fade, setFade] = useState(false); 
+    const [fade, setFade] = useState(false);
     const images = [
         require('../../src/assets/images/Learn to Nourish.webp'),
         require('../../src/assets/images/Where Strength.webp'),
@@ -13,7 +13,7 @@ const ThriveSection = () => {
         setTimeout(() => {
             setCurrentIndex((prevIndex) => (prevIndex + 1) % images.length);
             setFade(false);
-        }, 1000); 
+        }, 1000);
     };
 
     const prevSlide = () => {
@@ -27,8 +27,8 @@ const ThriveSection = () => {
     };
 
     useEffect(() => {
-        const imageInterval = setInterval(nextSlide, 4000); 
-        return () => clearInterval(imageInterval); 
+        const imageInterval = setInterval(nextSlide, 4000);
+        return () => clearInterval(imageInterval);
     }, []);
 
     return (
@@ -71,7 +71,7 @@ const ThriveSection = () => {
                                     </>
                                 ) : (
                                     <>
-                                      <h2 className="text-3xl sm:text-4xl md:text-2xl text-gray-800 font-roboto mt-8 sm:mt-16">
+                                        <h2 className="text-3xl sm:text-4xl md:text-2xl text-gray-800 font-roboto mt-8 sm:mt-16">
                                             Learn to Nourish, Thrive, and Transform!
                                         </h2>
                                         <p className="text-gray-600 text-sm font-lato">With our Fundamental and Advanced course</p>
@@ -83,14 +83,15 @@ const ThriveSection = () => {
                                 )}
                             </div>
                         </div>
-                        <div className="flex flex-col sm:flex-row space-x-4 sm:ml-12">
-                            <button className="bg-[#6DBE45] text-white py-2 px-6 rounded-full hover:bg-green-600 transition font-lato text-sm">
+                        <div className="flex flex-col sm:flex-row space-x-0 md:space-y-0 md:space-x-3 sm:ml-12">
+                            <button className="bg-[#6DBE45] text-white font-lato text-[10px] sm:text-sm px-1 py-0.5 sm:px-6 sm:py-2 rounded-full w-[80px] sm:w-auto">
                                 Contact Us
                             </button>
-                            <button className="border border-gray-400 text-gray-800 py-2 px-6 rounded-full hover:bg-gray-200 transition font-lato text-sm">
+                            <button className="text-black border border-black font-lato text-[10px] sm:text-sm px-1 py-0.5 sm:px-6 sm:py-2 rounded-full w-[80px] sm:w-auto">
                                 More About
                             </button>
                         </div>
+
                     </div>
                 </div>
             </div>
