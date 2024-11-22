@@ -32,7 +32,7 @@ const ProductSection = () => {
                 </button>
             </div>
 
-            <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-10">
+            <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-10 ">
                 {products.map((product) => (
                     <div key={product.id} className="relative text-left">
                         <div className="bg-gray-100 p-8 shadow-md">
@@ -44,21 +44,21 @@ const ProductSection = () => {
                             </button>
 
                             <div className="w-full h-40 bg-gray-200 mb-2 flex items-center justify-center">
-                                {/* Placeholder for image */}
                             </div>
                         </div>
-                        <div className='pt-4'>
-                            <p className="font-semibold text-sm font-poppins">{product.name}</p>
-                            <p className="text-[#DB4444] font-bold font-lato text-sm">
+                        <div className='pt-4 '>
+                            <p className="font-semibold custom-text-spaces text-3xl sm:text-base md:text-sm font-poppins">{product.name}</p>
+                            <p className="text-[#DB4444] font-bold custom-text-spaces font-lato text-2xl sm:text-base md:text-sm">
                                 {product.price} <span className="text-gray-400 line-through">{product.originalPrice}</span>
                             </p>
-                            <div className="flex items-center justify-start ">
-                                <span style={{ color: '#FFAD33' }} className="text-sm">
+                            <div className="flex items-center justify-start">
+                                <span style={{ color: '#FFAD33' }} className="text-xl sm:text-base md:text-sm">
                                     ★★★★★
                                 </span>
-                                <span className="text-gray-500 text-sm ml-2 font-lato">({product.reviews})</span>
+                                <span className="text-gray-500 text-sm sm:text-base md:text-sm ml-2 font-lato">({product.reviews})</span>
                             </div>
                         </div>
+
                     </div>
                 ))}
             </div>

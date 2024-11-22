@@ -57,6 +57,11 @@ const HomeBanner = () => {
         return () => clearInterval(imageInterval);
     }, []);
 
+    const handleIndicatorClick = (index) => {
+        setCurrentIndex(index);
+    };
+
+
     return (
         <>
             <section className="relative w-full">
@@ -69,11 +74,11 @@ const HomeBanner = () => {
                     <div className="custom-containers absolute inset-0 flex flex-col justify-center text-left text-white px-2 sm:px-4 md:px-6 lg:px-8 xl:px-12 2xl:px-16 main-padding-mobile">
                         {currentIndex === 0 ? (
                             <>
-                                <p className="text-[#7C517E] custom-text-space text-xs sm:text-sm font-lato block sm:flex items-center hidden">
+                                <p className="text-[#7C517E] mb-3 custom-text-space text-xs sm:text-sm font-lato block sm:flex items-center hidden">
                                     <CustomLine />
                                     <span className="ml-2 ">Welcome to Nutrillion</span>
                                 </p>
-                                <h1 className={`text-lg sm:text-xl md:text-xl lg:text-3xl font-semibold custom-text-space text-black leading-tight font-prata ${fade ? 'fade' : ''} mt-[-10px]`}>
+                                <h1 className={`text-lg sm:text-xl md:text-xl lg:text-3xl font-semibold custom-text-space text-black leading-tight font-prata ${fade ? 'fade' : ''} mt-[-30px]`}>
                                     Your Genes, Your Gut<br /> Your Health
                                 </h1>
                                 <hr className="border-t-2 border-[#6DBE45] mb-1 lg:mb-3 w-3/5 sm:w-2/3 md:w-2/5 lg:w-1/3 xl:w-1/4 2xl:w-1/5 hidden sm:block" />
@@ -117,6 +122,15 @@ const HomeBanner = () => {
                             </button>
                         </div>
                     </div>
+                    <div className="absolute right-4 top-3/4 transform -translate-y-1/2 flex flex-col items-center space-y-2">
+                        {images.map((_, index) => (
+                            <div
+                                key={index}
+                                className={`w-1 h-10 ${currentIndex === index ? 'bg-black' : 'bg-gray-400'} cursor-pointer`}
+                                onClick={() => handleIndicatorClick(index)}
+                            ></div>
+                        ))}
+                    </div>
                 </div>
             </section>
             <section className="custom-container custom-space grid grid-cols-1 md:grid-cols-12 gap-4 mx-auto max-w-screen-xl pb-16 md:-mt-24 sm:mt-10 z-10 relative mt-5 sm:mt-10 main-padding-mobile">
@@ -133,7 +147,9 @@ const HomeBanner = () => {
                         </div>
                         <p className="text-lg mb-0 font-lato custom-text-space">+91 955 743 9399</p>
                         <p className="text-center custom-text-space font-lato">Take the first step towards a healthy life</p>
-                        <button className="bg-[#6DBE45] px-8 mt-4 py-2 font-semibold rounded-full text-white text-xs">ENQUIRE TODAY</button>
+                        <button className="bg-[#6DBE45] px-5 mt-4 py-2 font-semibold rounded-full text-white text-xs transform transition-all duration-300 ease-in-out hover:scale-110 hover:shadow-2xl hover:opacity-90 active:scale-95">
+                            ENQUIRE TODAY
+                        </button>
                     </div>
                 </div>
                 <div className="custom-containers md:col-span-8 bg-white rounded-lg shadow-lg flex flex-col md:flex-row items-center relative p-4">
@@ -154,7 +170,7 @@ const HomeBanner = () => {
                             <img
                                 src={experts[expertIndex].avatar}
                                 alt={experts[expertIndex].name}
-                                className={`w-full h-60 mb-2 object-contain rounded-lg mx-auto md:ml-auto lg:ml-14 xl:ml-28 ${expertFade ? 'fade' : ''}`}
+                                className={`w-full h-60 mb-2 object-contain rounded-lg mx-auto md:ml-auto lg:ml-14 xl:ml-20 ${expertFade ? 'fade' : ''}`}
                             />
                         </div>
                     </div>

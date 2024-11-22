@@ -23,7 +23,7 @@ function Certification() {
                         <img
                             src={require('../../src/assets/images/DIPP Certificate.jpg')}
                             alt="Certificate of Recognition"
-                            className="w-56 sm:w-72 md:w-[500px] lg:w-[450px] xl:w-[700px] h-auto mt-0 md:mt-0 ml-[-10px] sm:ml-[-70px] md:ml-[-90px] z-0"
+                            className="w-56 sm:w-72 md:w-[500px] lg:w-[450px] xl:w-[500px] h-auto mt-0 md:mt-0 ml-[-10px] sm:ml-[-70px] md:ml-[-95px] z-0"
                         />
 
                         <div className="custom-text-space flex flex-col space-y-0 sm:w-1/2 text-left sm:text-left text-center  z-10">
@@ -78,7 +78,6 @@ function Certification() {
                     <p className="text-[#000000] text-xs sm:text-sm font-lato">Friendly 24/7 customer support</p>
                 </div>
             </div>
-
             <div className="relative">
                 <img
                     src={require('../../src/assets/images/Last Banner.png')}

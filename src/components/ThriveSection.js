@@ -55,7 +55,7 @@ const ThriveSection = () => {
                             <img
                                 src={require('../../src/assets/images/Fav_Icon.png')}
                                 alt="Icon"
-                                className="w-8 h-24"
+                                className="w-8 h-24 mt-6"
                             />
                             <div>
                                 {currentIndex === 0 ? (
@@ -72,9 +72,9 @@ const ThriveSection = () => {
                                 ) : (
                                     <>
                                         <h2 className="text-xl sm:text-2xl md:text-2xl text-gray-800 font-roboto mt-8 sm:mt-16 block custom-text-space">
-                                            Learn to Nourish, Thrive, and Transform!
+                                            Where Strength meets Wellness
                                         </h2>
-                                        <p className="text-gray-600 text-sm font-lato hidden sm:block custom-text-space">With our Fundamental and Advanced course</p>
+                                        <p className="text-gray-600 text-sm font-lato hidden sm:block custom-text-space">Blend of Supplements designed for EVERYBODY</p>
                                         <p className="mb-8 hidden sm:block">
                                             <span className="text-black font-lato text-sm font-semibold">Introducing</span>
                                             <span className="text-[#7c517e] font-lato text-sm font-semibold custom-text-space"> Health & Wellness Courses Soon...</span>
