@@ -32,7 +32,7 @@ const ProductSection = () => {
                 </button>
             </div>
 
-            <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-10 ">
+            <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-10 custom-text-spaces">
                 {products.map((product) => (
                     <div key={product.id} className="relative text-left">
                         <div className="bg-gray-100 p-8 shadow-md">

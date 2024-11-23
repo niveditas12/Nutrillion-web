@@ -10,9 +10,9 @@ function Certification() {
                     className="w-full h-[450px] sm:h-[400px] md:h-[500px] lg:h-[480px] xl:h-[550px] object-cover"
                 />
 
-                <div className="absolute inset-0 flex flex-col items-center text-center z-10 space-y-4 sm:space-y-2 mt-6">
+                <div className="absolute inset-0 flex flex-col items-center text-center z-10  sm:space-y-2 mt-4">
                     <div className="w-full text-center">
-                        <h3 className="custom-text-space text-red-500 text-xs sm:text-sm md:text-base lg:text-lg xl:text-xl font-lato">
+                        <h3 className=" text-red-500 text-xs sm:text-sm md:text-base lg:text-lg xl:text-xl font-lato">
                             LOVED BY 200,000 STUDENTS
                         </h3>
                         <p className="text-black text-xs sm:text-sm md:text-base lg:text-lg xl:text-xl font-bold font-roboto">
