@@ -12,7 +12,7 @@ const Footer = () => {
             <div className="custom-space mx-auto grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-6 sm:gap-8 w-full">
                 <div>
                     <h5 className="font-bold text-lg mb-4 font-lato">Know Us</h5>
-                    <ul className="space-y-2 text-[#969696] text-sm font-roboto grid grid-cols-2 sm:grid-cols-1">
+                    <ul className="space-y-2 text-[#969696] text-lg sm:text-sm font-roboto grid grid-cols-2 sm:grid-cols-1">
                         <li>About Us</li>
                         <li>Contact Us</li>
                         <li>Our Team</li>
@@ -22,7 +22,7 @@ const Footer = () => {
                 </div>
                 <div>
                     <h5 className="font-bold text-lg mb-4 font-lato">Know Us</h5>
-                    <ul className="space-y-2 text-[#969696] text-sm font-roboto grid grid-cols-2 sm:grid-cols-1">
+                    <ul className="space-y-2 text-[#969696] text-lg sm:text-sm font-roboto grid grid-cols-2 sm:grid-cols-1">
                         <li>About Us</li>
                         <li>Contact Us</li>
                         <li>Our Team</li>
@@ -32,7 +32,7 @@ const Footer = () => {
                 </div>
                 <div>
                     <h5 className="font-bold text-lg mb-4 font-lato">Know Us</h5>
-                    <ul className="space-y-2 text-[#969696] text-sm font-roboto grid grid-cols-2 sm:grid-cols-1">
+                    <ul className="space-y-2 text-[#969696] text-lg sm:text-sm font-roboto grid grid-cols-2 sm:grid-cols-1">
                         <li>About Us</li>
                         <li>Contact Us</li>
                         <li>Our Team</li>
@@ -63,7 +63,7 @@ const Footer = () => {
                                 <TiSocialPinterest className="text-lg" />
                             </a>
                         </li>
-                        <p className="text-[#969696] mb-4 font-roboto">Want Daily dose of health??</p>
+                        <p className="text-[#969696] mb-4 text-lg sm:text-sm  font-roboto">Want Daily dose of health??</p>
                     </ul>
                     <div className="mt-4">
                     </div>
@@ -97,8 +97,8 @@ const Footer = () => {
                     />
                     <div>
                         <h5 className="font-bold text-lg font-roboto">Amity Innovation Incubator</h5>
-                        <p className="text-[#969696] text-xs font-lato">
-                        All products displayed on are procured from verified and licensed pharmacies. All labs listed on the platform are accredited.           
+                        <p className="text-[#969696] text-sm sm:text-xs font-lato">
+                            All products displayed on are procured from verified and licensed pharmacies. All labs listed on the platform are accredited.
                         </p>
                     </div>
                 </div>
@@ -110,7 +110,7 @@ const Footer = () => {
                     />
                     <div>
                         <h5 className="font-bold text-lg font-roboto">FSSAI</h5>
-                        <p className="text-[#969696] text-xs font-lato">
+                        <p className="text-[#969696] text-sm sm:text-xs font-lato">
                             Nutrivison Wellness and Genetics Pvt. Ltd is licensed under the FSS Act, 2006, ensuring that all food business operations adhere to stringent safety and quality standards.
                         </p>
                     </div>
@@ -123,15 +123,15 @@ const Footer = () => {
                     />
                     <div>
                         <h5 className="font-bold text-lg font-roboto">MSME</h5>
-                        <p className="text-[#969696] text-xs font-lato">
-                        All products displayed on are procured from verified and licensed pharmacies. All labs listed on the platform are accredited.           
-                     </p>
+                        <p className="text-[#969696] text-sm sm:text-xs font-lato">
+                            All products displayed on are procured from verified and licensed pharmacies. All labs listed on the platform are accredited.
+                        </p>
                     </div>
                 </div>
             </div>
             <hr className="border-gray-300" />
             <div className="bg-gray-100 text-center py-8">
-                <p className="text-[#2B343B] text-sm font-lato">
+                <p className="text-[#2B343B] text-lg sm:text-sm font-lato">
                     India’s only LegitScript and ISO/IEC 27001:2022 certified online healthcare platform
                 </p>
             </div>

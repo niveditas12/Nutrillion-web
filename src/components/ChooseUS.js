@@ -5,27 +5,27 @@ const ChooseUs = () => {
   return (
     <div className="custom-containers flex flex-col lg:flex-row bg-gray-100 left-0 text-left text-white">
       <div className="lg:w-8/12 w-full text-gray-700">
-        <h3 className="custom-container-text-top text-[#6DBE45] text-sm font-semibold font-lato custom-text-space">- Our Story</h3>
+        <h3 className="custom-container-text-top text-[#6DBE45] text-xl sm:text-sm font-semibold font-lato custom-text-space">- Our Story</h3>
         <h1 className="text-3xl text-gray-900 font-roboto custom-text-space">Why Choose Us</h1>
-        <p className="font-lato text-sm text-[#86898C] custom-text-space">
+        <p className="font-lato text-xl sm:text-sm text-[#86898C] custom-text-space">
           In today’s fast-paced world, where many of us are caught up in the daily hustle,
           prioritizing our health and wellness often takes a backseat.
         </p>
 
-        <p className="font-lato text-sm text-[#86898C] custom-text-space">
+        <p className="font-lato text-xl sm:text-sm text-[#86898C] custom-text-space">
           At&nbsp;
-          <span className="font-semibold text-[#7C517E] custom-text-space ">
+          <span className="font-semibold text-xl sm:text-sm text-[#7C517E] custom-text-space ">
             Nutrivison Wellness & Genetics Private Limited
           </span>, we recognize the critical importance of proper nutrition for maintaining a healthy, active, and fulfilling lifestyle.
         </p>
 
-        <p className="font-lato text-sm text-[#86898C] custom-text-space">
+        <p className="font-lato text-xl sm:text-sm text-[#86898C] custom-text-space">
           We believe in a personalized approach to health and nutrition, avoiding a
           one-size-fits-all mindset. Understanding that “every person is genetically unique,”
           Nutrivison is committed to developing customized plans tailored to individual health goals.
         </p>
 
-        <p className="font-lato text-sm text-[#86898C] custom-text-space">
+        <p className="font-lato text-xl sm:text-sm text-[#86898C] custom-text-space">
           Our focus is not solely on results; we are dedicated to a process-oriented
           approach that fosters sustainable health and well-being.
         </p>

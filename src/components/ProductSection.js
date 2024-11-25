@@ -15,9 +15,10 @@ const ProductSection = () => {
             <img
                 src={require('../../src/assets/images/Element.png')}
                 alt="Top Left Image"
-                className="absolute top-[-8rem] left-2 w-32 h-auto object-cover rounded-full z-10"
+                className="absolute top-[-5rem] sm:top-[-8rem] left-2 w-20 h-auto object-cover rounded-full z-10 md:w-32 sm:w-24"
                 style={{ transform: 'rotate(17deg)' }}
             />
+
             <div className="flex justify-between items-center mb-4 mt-6">
                 <div className="flex flex-col">
                     <div className="flex items-center custom-text-space">
@@ -27,9 +28,10 @@ const ProductSection = () => {
                     <h2 className="text-xl font-bold mt-2 font-roboto">Best Selling Products</h2>
                 </div>
                 <button
-                    className="text-white bg-gradient-to-r from-[#1E88E5] to-[#1565C0] py-2 px-4 hover:bg-blue-600 transition mt-6 font-lato text-[11px] transform transition-all duration-300 ease-in-out hover:scale-105 hover:shadow-lg hover:opacity-95 active:scale-98">
+                    className="text-white bg-gradient-to-r from-[#1E88E5] to-[#1565C0] py-2 px-4 hover:bg-blue-600 transition mt-6 font-lato text-xs md:text-[11px] whitespace-nowrap transform transition-all duration-300 ease-in-out hover:scale-105 hover:shadow-lg hover:opacity-95 active:scale-98">
                     BOOK APPOINTMENT
                 </button>
+
             </div>
 
             <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-10 custom-text-spaces">

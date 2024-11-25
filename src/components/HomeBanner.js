@@ -41,7 +41,7 @@ const HomeBanner = () => {
         setTimeout(() => {
             setCurrentIndex((prevIndex) => (prevIndex === images.length - 1 ? 0 : prevIndex + 1));
             setFade(false);
-        }, 1000);
+        }, 500);
     };
 
     const nextExpert = () => {
@@ -53,7 +53,7 @@ const HomeBanner = () => {
     };
 
     useEffect(() => {
-        const imageInterval = setInterval(nextSlide, 4000);
+        const imageInterval = setInterval(nextSlide, 2000);
         return () => clearInterval(imageInterval);
     }, []);
 
@@ -64,10 +64,10 @@ const HomeBanner = () => {
 
     return (
         <>
-            <section className="relative w-full">
+            <section className="relative w-full px-7 pt-4 sm:pt-0 sm:px-0">
                 <div className="relative w-full overflow-hidden">
                     <img
-                        className={`w-full h-auto object-cover transition-all duration-500 ease-in-out transform ${fade ? 'fade' : ''}`}
+                        className={`w-full h-[28vh] sm:h-auto object-cover transition-all duration-500 ease-in-out transform ${fade ? 'fade' : ''}`}
                         src={images[currentIndex]}
                         alt="Slide"
                     />
@@ -78,7 +78,7 @@ const HomeBanner = () => {
                                     <CustomLine />
                                     <span className="ml-2 ">Welcome to Nutrillion</span>
                                 </p>
-                                <h1 className={`text-lg sm:text-xl md:text-xl lg:text-3xl font-semibold custom-text-space text-black leading-tight font-prata ${fade ? 'fade' : ''} mt-[-30px]`}>
+                                <h1 className={`text-lg sm:text-xl md:text-xl lg:text-3xl font-semibold custom-text-space text-black leading-tight font-prata ${fade ? 'fade' : ''} mt-[-5px] sm:mt-[-20px]`}>
                                     Your Genes, Your Gut<br /> Your Health
                                 </h1>
                                 <hr className="border-t-2 border-[#6DBE45] mb-1 lg:mb-3 w-3/5 sm:w-2/3 md:w-2/5 lg:w-1/3 xl:w-1/4 2xl:w-1/5 hidden sm:block" />
@@ -126,13 +126,14 @@ const HomeBanner = () => {
                         {images.map((_, index) => (
                             <div
                                 key={index}
-                                className={`w-1 h-10 ${currentIndex === index ? 'bg-black' : 'bg-gray-400'} cursor-pointer`}
+                                className={`w-1 h-4 sm:h-10 md:h-8 ${currentIndex === index ? 'bg-black' : 'bg-gray-400'} cursor-pointer`}
                                 onClick={() => handleIndicatorClick(index)}
                             ></div>
                         ))}
                     </div>
                 </div>
             </section>
+
             <section className="custom-container custom-space grid grid-cols-1 md:grid-cols-12 gap-4 mx-auto max-w-screen-xl pb-16 md:-mt-24 sm:mt-10 z-10 relative mt-5 sm:mt-10 main-padding-mobile">
                 <div className="md:col-span-4 bg-purple-900 text-white rounded-t-lg rounded-b-none relative overflow-hidden p-4">
                     <img

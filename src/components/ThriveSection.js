@@ -33,7 +33,7 @@ const ThriveSection = () => {
 
     return (
         <section className="relative custom-space">
-            <div className="relative w-full overflow-hidden">
+            <div className="relative w-full overflow-hidden sm:block hidden">
                 <img
                     src={images[currentIndex]}
                     alt="Health and Wellness"
@@ -50,48 +50,71 @@ const ThriveSection = () => {
                 </div>
 
                 <div className="custom-containers absolute bottom-1/3 left-0 text-left text-white px-4 sm:px-6 md:px-8 lg:px-12 xl:px-24 z-10">
-                    <div className="text-left">
-                        <div className="flex flex-col sm:flex-row items-start mb-0">
+                    <div className="flex flex-col sm:flex-row items-start mb-0">
+                        <img
+                            src={require('../../src/assets/images/Fav_Icon.png')}
+                            alt="Icon"
+                            className="w-8 h-24 mt-6"
+                        />
+                        <div className="flex-1">
+                            {currentIndex === 0 ? (
+                                <>
+                                    <h2 className="text-xl sm:text-2xl md:text-2xl text-gray-800 font-lato mt-8 sm:mt-16 block custom-text-space">
+                                        Learn to Nourish, Thrive, and Transform!
+                                    </h2>
+                                    <p className="text-gray-600 text-sm font-lato sm:block custom-text-space">
+                                        With our Fundamental and Advanced course
+                                    </p>
+                                    <p className="mb-8 sm:block">
+                                        <span className="text-black font-lato text-sm font-semibold">Introducing</span>
+                                        <span className="text-[#7c517e] font-lato text-sm font-semibold custom-text-space"> Health & Wellness Courses Soon...</span>
+                                    </p>
+                                </>
+                            ) : (
+                                <>
+                                    <h2 className="text-xl sm:text-2xl md:text-2xl text-gray-800 font-roboto mt-8 sm:mt-16 block custom-text-space">
+                                        Where Strength meets Wellness
+                                    </h2>
+                                    <p className="text-gray-600 text-sm font-lato sm:block custom-text-space">
+                                        Blend of Supplements designed for EVERYBODY
+                                    </p>
+                                    <p className="mb-8 sm:block">
+                                        <span className="text-black font-lato text-sm font-semibold">Introducing</span>
+                                        <span className="text-[#7c517e] font-lato text-sm font-semibold custom-text-space"> Health & Wellness Courses Soon...</span>
+                                    </p>
+                                </>
+                            )}
+                        </div>
+                    </div>
+                    <div className="flex flex-col sm:flex-row space-x-0 md:space-y-0 md:space-x-3 sm:ml-7">
+                        <button className="bg-[#6DBE45] text-white font-lato text-[10px] sm:text-sm px-1 py-0.5 sm:px-6 sm:py-2 rounded-full w-[80px] sm:w-auto">
+                            Contact Us
+                        </button>
+                        <button className="text-black border border-black font-lato text-[10px] sm:text-sm px-1 py-0.5 sm:px-6 sm:py-2 rounded-full w-[80px] sm:w-auto">
+                            More About
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <div className="sm:hidden block">
+                <div className="grid grid-cols-2 gap-4 px-4">
+                    {images.map((image, index) => (
+                        <div key={index} className="relative w-full h-40 sm:h-[200px] bg-gray-200">
                             <img
-                                src={require('../../src/assets/images/Fav_Icon.png')}
-                                alt="Icon"
-                                className="w-8 h-24 mt-6"
+                                src={image}
+                                alt={`Image ${index}`}
+                                className="w-full h-full object-cover"
                             />
-                            <div>
-                                {currentIndex === 0 ? (
-                                    <>
-                                        <h2 className="text-xl sm:text-2xl md:text-2xl text-gray-800 font-lato mt-8 sm:mt-16 block custom-text-space">
-                                            Learn to Nourish, Thrive, and Transform!
-                                        </h2>
-                                        <p className="text-gray-600 text-sm font-lato hidden sm:block custom-text-space">With our Fundamental and Advanced course</p>
-                                        <p className="mb-8 hidden sm:block">
-                                            <span className="text-black font-lato text-sm font-semibold">Introducing</span>
-                                            <span className="text-[#7c517e] font-lato text-sm font-semibold custom-text-space"> Health & Wellness Courses Soon...</span>
-                                        </p>
-                                    </>
+                            <div className="absolute bottom-5 left-4 text-black">
+                                {index === 0 ? (
+                                    <h2 className="text-lg pb-10 sm:text-2xl font-lato">Learn to Nourish, Thrive, and Transform!</h2>
                                 ) : (
-                                    <>
-                                        <h2 className="text-xl sm:text-2xl md:text-2xl text-gray-800 font-roboto mt-8 sm:mt-16 block custom-text-space">
-                                            Where Strength meets Wellness
-                                        </h2>
-                                        <p className="text-gray-600 text-sm font-lato hidden sm:block custom-text-space">Blend of Supplements designed for EVERYBODY</p>
-                                        <p className="mb-8 hidden sm:block">
-                                            <span className="text-black font-lato text-sm font-semibold">Introducing</span>
-                                            <span className="text-[#7c517e] font-lato text-sm font-semibold custom-text-space"> Health & Wellness Courses Soon...</span>
-                                        </p>
-                                    </>
+                                    <h2 className="text-lg pb-16 sm:text-2xl font-roboto">Where Strength meets Wellness</h2>
                                 )}
                             </div>
                         </div>
-                        <div className="flex flex-col sm:flex-row space-x-0 md:space-y-0 md:space-x-3 sm:ml-8 hidden sm:block">
-                            <button className="bg-[#6DBE45] text-white font-lato text-[10px] sm:text-sm px-1 py-0.5 sm:px-6 sm:py-2 rounded-full w-[80px] sm:w-auto">
-                                Contact Us
-                            </button>
-                            <button className="text-black border border-black font-lato text-[10px] sm:text-sm px-1 py-0.5 sm:px-6 sm:py-2 rounded-full w-[80px] sm:w-auto">
-                                More About
-                            </button>
-                        </div>
-                    </div>
+                    ))}
                 </div>
             </div>
         </section>
