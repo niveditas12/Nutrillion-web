@@ -43,11 +43,11 @@ function Certification() {
             </div>
             <div className="custom-containers flex flex-col md:flex-row justify-between items-center py-8 md:py-24 bg-gray-100 space-y-6 md:space-y-0 px-4 sm:px-0">
                 <div className="flex flex-col items-center text-center space-y-0">
-                    <div className="rounded-full custom-text-space">
+                    <div className="rounded-full custom-text-space ">
                         <img
                             src={require('../../src/assets/images/Services.png')}
                             alt="Personalized Approach"
-                            className="w-12 h-12 sm:w-14 sm:h-14 "
+                            className="w-12 h-12 sm:w-14 sm:h-14  "
                         />
                     </div>
                     <h4 className="font-bold text-base text-xl sm:text-lg font-roboto custom-text-space">PERSONALIZED APPROACH</h4>

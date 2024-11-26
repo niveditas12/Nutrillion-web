@@ -50,7 +50,6 @@ const HeaderSection = () => {
                     </button>
                 </div>
             </header>
-
             <section className="bg-white w-full py-1 px-1 sm:px-2 lg:px-28 xl:px-28 flex flex-row sm:flex-row justify-between items-center relative">
                 <div className="text-center relative flex flex-col items-center w-full sm:w-1/2 md:w-auto">
                     <p className="text-black-500 text-xs font-lato font-medium sm:mb-1 md:mb-2 ml-6 sm:ml-0 whitespace-nowrap">

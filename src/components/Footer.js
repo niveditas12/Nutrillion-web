@@ -11,33 +11,33 @@ const Footer = () => {
         <footer className="custom-container custom-container-text-top bg-gray-100">
             <div className="custom-space mx-auto grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-6 sm:gap-8 w-full">
                 <div>
-                    <h5 className="font-bold text-lg mb-4 font-lato">Know Us</h5>
-                    <ul className="space-y-2 text-[#969696] text-lg sm:text-sm font-roboto grid grid-cols-2 sm:grid-cols-1">
-                        <li>About Us</li>
-                        <li>Contact Us</li>
-                        <li>Our Team</li>
-                        <li>Careers</li>
-                        <li>Privacy Policy</li>
+                    <h5 class="font-bold text-lg mb-4 font-lato">Know Us</h5>
+                    <ul class="text-[#969696] text-lg sm:text-sm font-roboto grid grid-cols-2 sm:grid-cols-1 gap-2">
+                        <li class="mb-1 inline-block w-fit border-b border-[#969696] sm:border-none">About Us</li>
+                        <li class="mb-1 inline-block w-fit border-b border-[#969696] sm:border-none">Contact Us</li>
+                        <li class="mb-1 inline-block w-fit border-b border-[#969696] sm:border-none">Our Team</li>
+                        <li class="mb-1 inline-block w-fit border-b border-[#969696] sm:border-none">Careers</li>
+                        <li class="mb-1 inline-block w-fit border-b border-[#969696] sm:border-none">Privacy Policy</li>
                     </ul>
                 </div>
                 <div>
-                    <h5 className="font-bold text-lg mb-4 font-lato">Know Us</h5>
-                    <ul className="space-y-2 text-[#969696] text-lg sm:text-sm font-roboto grid grid-cols-2 sm:grid-cols-1">
-                        <li>About Us</li>
-                        <li>Contact Us</li>
-                        <li>Our Team</li>
-                        <li>Careers</li>
-                        <li>Privacy Policy</li>
+                    <h5 class="font-bold text-lg mb-4 font-lato">Know Us</h5>
+                    <ul class="text-[#969696] text-lg sm:text-sm font-roboto grid grid-cols-2 sm:grid-cols-1 gap-2">
+                        <li class="mb-1 inline-block w-fit border-b border-[#969696] sm:border-none">About Us</li>
+                        <li class="mb-1 inline-block w-fit border-b border-[#969696] sm:border-none">Contact Us</li>
+                        <li class="mb-1 inline-block w-fit border-b border-[#969696] sm:border-none">Our Team</li>
+                        <li class="mb-1 inline-block w-fit border-b border-[#969696] sm:border-none">Careers</li>
+                        <li class="mb-1 inline-block w-fit border-b border-[#969696] sm:border-none">Privacy Policy</li>
                     </ul>
                 </div>
                 <div>
-                    <h5 className="font-bold text-lg mb-4 font-lato">Know Us</h5>
-                    <ul className="space-y-2 text-[#969696] text-lg sm:text-sm font-roboto grid grid-cols-2 sm:grid-cols-1">
-                        <li>About Us</li>
-                        <li>Contact Us</li>
-                        <li>Our Team</li>
-                        <li>Careers</li>
-                        <li>Privacy Policy</li>
+                    <h5 class="font-bold text-lg mb-4 font-lato">Know Us</h5>
+                    <ul class="text-[#969696] text-lg sm:text-sm font-roboto grid grid-cols-2 sm:grid-cols-1 gap-2">
+                        <li class="mb-1 inline-block w-fit border-b border-[#969696] sm:border-none">About Us</li>
+                        <li class="mb-1 inline-block w-fit border-b border-[#969696] sm:border-none">Contact Us</li>
+                        <li class="mb-1 inline-block w-fit border-b border-[#969696] sm:border-none">Our Team</li>
+                        <li class="mb-1 inline-block w-fit border-b border-[#969696] sm:border-none">Careers</li>
+                        <li class="mb-1 inline-block w-fit border-b border-[#969696] sm:border-none">Privacy Policy</li>
                     </ul>
                 </div>
                 <div>
