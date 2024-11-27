@@ -49,12 +49,12 @@ const ThriveSection = () => {
                     ))}
                 </div>
 
-                <div className="custom-containers absolute bottom-1/3 left-0 text-left text-white px-4 sm:px-6 md:px-8 lg:px-12 xl:px-24 z-10">
+                <div className="custom-containers absolute bottom-1/4 left-0 text-left text-white px-4 sm:px-6 md:px-8 lg:px-12 xl:px-24 z-10">
                     <div className="flex flex-col sm:flex-row items-start mb-0">
                         <img
                             src={require('../../src/assets/images/Fav_Icon.png')}
                             alt="Icon"
-                            className="w-8 h-24 mt-6"
+                            className="w-8 h-24 mt-20 md:mt-20 lg:mt-6"
                         />
                         <div className="flex-1">
                             {currentIndex === 0 ? (

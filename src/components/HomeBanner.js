@@ -71,7 +71,7 @@ const HomeBanner = () => {
                         src={images[currentIndex]}
                         alt="Slide"
                     />
-                    <div className="custom-containers absolute inset-0 flex flex-col justify-center text-left text-white px-2 sm:px-4 md:px-6 lg:px-8 xl:px-12 2xl:px-16 main-padding-mobile">
+                    <div className="custom-containers absolute inset-0 flex flex-col justify-center text-left text-white px-2 sm:px-4 md:px-6 lg:px-8 xl:px-12 2xl:px-16 main-padding-mobile pb-0 sm:pb-0 md:pb-24 lg:pb-24 xl:pb-24">
                         {currentIndex === 0 ? (
                             <>
                                 <p className="text-[#7C517E] mb-3 custom-text-space text-xs sm:text-sm font-lato block sm:flex items-center hidden">
@@ -153,7 +153,7 @@ const HomeBanner = () => {
                         </button>
                     </div>
                 </div>
-                <div className="custom-containers md:col-span-8 bg-white rounded-lg shadow-lg flex flex-col md:flex-row items-center relative p-4">
+                <div className="custom-containers md:col-span-8 bg-white rounded-lg shadow-lg flex flex-col md:flex-row items-center relative p-4 sm:p-0 md:p-0 lg:p-0 xl:p-0 2xl:p-0">
                     <div className="flex-1 text-left md:text-left">
                         <h3 className={`text-xl font-semibold text-gray-800 custom-text-space mb-2 font-roboto ${expertFade ? 'fade' : ''}`}>
                             Meet our <span className="text-purple-500">passionate experts</span>

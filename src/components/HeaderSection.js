@@ -11,7 +11,7 @@ import '../../src/assets/css/style.css';
 const HeaderSection = () => {
     return (
         <>
-            <header className="custom-container1 bg-[#1E2A38] text-white flex flex-wrap md:flex-nowrap justify-between items-center py-1 px-4 sm:px-6 hidden md:flex sm:flex">
+            <header className="bg-[#1E2A38] text-white flex justify-between items-center py-1 px-0 sm:px-2 md:px-[2rem] lg:px-[7rem] hidden md:flex sm:flex">
                 <div className="flex flex-wrap md:flex-nowrap items-center space-x-4 justify-center md:justify-start w-full md:w-auto">
                     <div className="flex items-center space-x-1">
                         <span className="text-[#6DBE45]"><ImLocation /></span>
@@ -28,7 +28,6 @@ const HeaderSection = () => {
                         <span className="text-[#6DBE45]"><MdOutlineMail /></span>
                         <span className="text-xs sm:text-sm font-lato">info@Nutrillion.com</span>
                     </div>
-                    <div className="border-l border-gray-500 h-6 hidden md:block mx-4"></div>
                     <div className="flex space-x-2">
                         <a href="#" className="text-white text-xs">
                             <GrFacebookOption />
@@ -50,11 +49,12 @@ const HeaderSection = () => {
                     </button>
                 </div>
             </header>
-            <section className="bg-white w-full py-1 px-1 sm:px-2 lg:px-28 xl:px-28 flex flex-row sm:flex-row justify-between items-center relative">
+            <section className="bg-white w-full py-1 px-0 sm:px-2 md:px-[2rem] lg:px-28 xl:px-28 flex flex-row sm:flex-row justify-between items-center relative">
                 <div className="text-center relative flex flex-col items-center w-full sm:w-1/2 md:w-auto">
                     <p className="text-black-500 text-xs font-lato font-medium sm:mb-1 md:mb-2 ml-6 sm:ml-0 whitespace-nowrap">
                         24/7 Emergency Care
-                    </p>            <PiArrowUDownRightThin className="absolute left-0 w-6 h-12 text-gray-500 md:left-[-30px] md:w-8 md:h-16 top-[-10px] sm:left-0" />
+                    </p>
+                    <PiArrowUDownRightThin className="absolute left-0 w-6 h-12 text-gray-500 md:left-[-30px] md:w-8 md:h-16 top-[-10px] sm:left-0" />
                     <a href="tel:+919557439399" className="text-[#6DBE45] text-xs font-semibold inline-block font-lato">
                         +91 955 743 9399
                     </a>
