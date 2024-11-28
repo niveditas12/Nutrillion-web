@@ -63,11 +63,13 @@
 }
 .main-padding-mobiles{
     padding-left: 1.5rem;
-
 }
 .main-padding-mobiless{
     padding-right: 1.5rem;
-
+}
+.main-padding-tablet{
+    padding-left: 1.5rem;
+    padding-right: 1.5rem;
 }
 .font-poppins {
     font-family: 'Poppins', sans-serif;
@@ -98,3 +100,5 @@
 .carousel-image {
     transition: opacity 1s ease-in-out;
 }
+
+  

@@ -7,7 +7,7 @@ function Certification() {
                 <img
                     src={require('../../src/assets/images/Group 1000005943.jpg')}
                     alt="Background Image"
-                    className="w-full h-[700px] sm:h-[400px] md:h-[770px] lg:h-[480px] xl:h-[550px] object-cover"
+                    className="w-full h-[700px] sm:h-[400px] md:h-[830px] lg:h-[540px] xl:h-[550px] object-cover"
                 />
                 <div className="absolute inset-0 flex flex-col items-center text-center z-10  sm:space-y-2 mt-4">
                     <div className="w-full text-center">
@@ -22,9 +22,10 @@ function Certification() {
                         <img
                             src={require('../../src/assets/images/DIPP Certificate.jpg')}
                             alt="Certificate of Recognition"
-                            className="w-56 sm:w-72 md:w-[500px] lg:w-[450px] xl:w-[500px] h-auto mt-0 md:mt-0 ml-[-10px] sm:ml-[-70px] md:ml-[-95px] z-0"
+                            className="w-56 sm:w-72 md:w-[850px] lg:w-[550px] xl:w-[500px] h-auto mt-0 md:mt-0 ml-[-10px] sm:ml-[-70px] md:ml-[-95px] lg:ml-[-95px] xl:ml-[-95px] 2xl:ml-[-95px] 
+        md:ml-[0px] lg:ml-[-95px] xl:ml-[-95px] z-0"
                         />
-                        <div className="custom-text-space flex flex-col space-y-0 sm:w-1/2 text-center sm:text-left md:text-left z-10">
+                        <div className="custom-text-space flex flex-col space-y-0 sm:w-full text-center md:text-left md:pl-4 md:pr-4 lg:pl-24 lg:pr-0 z-10">
                             <h2 className="custom-text-space text-base text-xl sm:text-lg md:text-xl lg:text-2xl xl:text-3xl text-[#2B343B] font-bold">
                                 Trusted Excellence
                             </h2>
@@ -38,7 +39,6 @@ function Certification() {
                                 This empowers Nutrillion as a trusted health and wellness firm that provides nutrition-based health and wellness solutions.
                             </p>
                         </div>
-                        
                     </div>
                 </div>
             </div>

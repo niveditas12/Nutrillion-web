@@ -55,12 +55,12 @@ const ChooseUs = () => {
           </div>
         </div>
       </div>
-      <div className="lg:w-4/12 w-full flex justify-center lg:justify-end relative">
+      <div className="lg:w-4/12 w-full flex lg:justify-end relative">
         <div className="relative">
           <img
             src={require('../../src/assets/images/single-img-two.webp')}
             alt="Healthy Lifestyle"
-            className=" opacity-90 transition-opacity duration-300 hover:opacity-70 pt-2"
+            className="opacity-90 transition-opacity duration-300 hover:opacity-70 pt-2 w-full sm:w-auto md:w-[120%] lg:w-auto"
           />
           <div className="absolute bottom-2 left-2 bg-white p-2 shadow-lg">
             <div className="flex items-center space-x-2 text-center">
@@ -76,7 +76,7 @@ const ChooseUs = () => {
             </div>
           </div>
           <a
-            href="https://www.youtube.com/shorts/puqBs6CPyfw?feature=share"
+            href=""
             target="_blank"
             rel="noopener noreferrer"
             className="absolute inset-0 flex items-center justify-center"

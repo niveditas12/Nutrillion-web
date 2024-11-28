@@ -64,7 +64,7 @@ const HomeBanner = () => {
 
     return (
         <>
-            <section className="relative w-full px-7 pt-4 sm:pt-0 sm:px-0">
+            <section className="relative w-full slideIn px-7 pt-4 sm:pt-0 sm:px-0">
                 <div className="relative w-full overflow-hidden">
                     <img
                         className={`w-full h-[28vh] sm:h-auto object-cover transition-all duration-500 ease-in-out transform ${fade ? 'fade' : ''}`}

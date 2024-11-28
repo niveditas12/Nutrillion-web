@@ -2,7 +2,7 @@ import React from 'react';
 
 const StatsSection = () => {
     return (
-        <section className="custom-space  text-center bg-white">
+        <section className="custom-space main-padding-tablet text-center bg-white ">
             <p className="custom-text-space text-orange-600 uppercase tracking-widest text-xs sm:text-sm font-lato">
                 Start to Success to a Healthier & Active Life
             </p>
