@@ -1,0 +1,99 @@
+import React from "react";
+import { MdOutlinePhoneInTalk } from "react-icons/md";
+
+const PersonalizedSection = () => {
+    return (
+        <div>
+            <div className="custom-padding-top flex flex-col md:flex-row items-center md:items-start md:justify-between space-y-6 md:space-y-0 bg-white">
+                <div className="custom-containers w-full md:w-1/2 flex">
+                    <img
+                        src={require('../../src/assets/images/Group 1000005959.png')}
+                        alt="Personalized Illustration"
+                        className="w-full max-w-md rounded-lg"
+                    />
+                </div>
+
+                <div className="custom-padding w-full md:w-1/2 text-center md:text-left">
+                    <h2 className="custom-padding-bottom text-xl md:text-xl font-bold">
+                        Your Personalized Path to Wellness
+                    </h2>
+                    <p className="custom-padding-bottom font-barlow text-[#555555] text-sm">
+                        Welcome to Nutrition—where your health journey becomes personal. At
+                        the heart of every journey toward a healthier life is a story—YOUR
+                        STORY.
+                    </p>
+                    <p className="custom-padding-bottom font-barlow text-[#555555] text-sm">
+                        It's a story about who you are, how you live, and the choices you make. But most importantly, it's about the future you're creating, one where your body feels strong, vibrant, and active.
+                    </p>
+                    <p className="custom-padding-bottom font-barlow text-[#555555] text-sm">
+                        At Nutrillion, we believe that true wellness is not a one-size-fits-all approach. That’s why we’re here—to help you write the next chapter of your health journey with personalized nutrition that speaks directly to you.
+                    </p>
+                    <button className="bg-gradient-to-r from-[#1E88E5] to-[#1565C0] text-white font-semibold text-sm px-4 py-2 rounded transform transition-all duration-300 ease-in-out hover:scale-110 hover:shadow-2xl hover:opacity-90 active:scale-95">
+                        Read more
+                    </button>
+                </div>
+            </div>
+
+            <div className="custom-padding-top flex flex-col md:flex-row items-center md:items-start md:justify-between space-y-6 md:space-y-0 bg-white mt-12">
+                <div className="custom-padding w-full  text-center md:text-left">
+                    <h2 className="custom-padding-bottom text-xl md:text-xl font-bold">
+                        Your Story Starts Here
+                    </h2>
+                    <p className="custom-padding-bottom font-barlow text-[#555555] text-sm">
+                        We understand that change can feel challenging, but we also know that when you have the right support and guidance, every step feels easier                    </p>
+                    <p className="custom-padding-bottom font-barlow text-[#555555] text-sm">
+                        Your health is personal—so why should your nutrition be any different?
+                    </p>
+                    <p className="custom-padding-bottom font-barlow text-[#555555] text-sm">
+                        Take the first step toward a healthier, more vibrant you. Because this isn’t just about food—it’s about creating a future where you feel like the best version of yourself. And that’s a story worth telling!!
+                    </p>
+                    <div className="flex space-x-8 pb-2">
+                        <div className="flex items-center space-x-2 text-center">
+                            <img
+                                src={require('../../src/assets/images/Vector.png')}
+                                alt="Happy Customers"
+                                className="w-12 h-auto"
+                            />
+                            <div>
+                                <p className="text-2xl text-black-600 font-roboto">500</p>
+                                <p className="text-black-500 font-lato">Happy Customers</p>
+                            </div>
+                        </div>
+                        <div className="flex items-center space-x-2 text-center">
+                            <img
+                                src={require('../../src/assets/images/Vector-1.png')}
+                                alt="Awards & Features"
+                                className="w-12 h-auto"
+                            />
+                            <div>
+                                <p className="text-2xl text-black-600 font-roboto">820</p>
+                                <p className="text-black-500 font-lato">Awards & Features</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div className="flex items-center space-x-4 mt-8">
+                        <div className="bg-[#7C517E] p-3 rounded-full text-white">
+                            <MdOutlinePhoneInTalk className="w-6 h-6" />
+                        </div>
+
+                        <div>
+                            <p className="text-sm text-[282828]">We grow with love</p>
+                            <h3 className="text-lg font-semibold text-[303030]">Our experts give best health tips</h3>
+                        </div>
+                    </div>
+                </div>
+
+                <div className="custom-containers w-full md:w-1/2 flex">
+                    <img
+                        src={require('../../src/assets/images/Group 1000005944.png')}
+                        alt="Balanced Health Illustration"
+                        className="w-full max-w-md rounded-lg"
+                    />
+                </div>
+
+            </div>
+        </div>
+    );
+};
+
+export default PersonalizedSection;

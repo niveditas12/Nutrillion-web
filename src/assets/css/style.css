@@ -101,4 +101,140 @@
     transition: opacity 1s ease-in-out;
 }
 
+.custom-padding {
+    padding-top: 0.25rem;  
+    padding-bottom: 0.25rem;  
+    padding-left: 0rem; 
+    padding-right: 0rem; 
+  }
   
+ /* Custom Padding for Smaller Screens */
+.custom-padding {
+  padding-left: 5%; 
+  padding-right: 5%; 
+}
+
+/* Mobile (up to 767px) */
+@media (max-width: 767px) {
+  .custom-padding {
+    padding-left: 8%; 
+    padding-right: 8%;
+  }
+
+  /* Adjust padding-bottom for mobile */
+  .custom-padding-bottom {
+    padding-bottom: 0.5rem;
+  }
+}
+
+/* Tablet (768px to 1080px) */
+@media (min-width: 768px) and (max-width: 1080px) {
+  .custom-padding {
+    padding-left: 6%; 
+    padding-right: 6%;
+  }
+
+  .custom-padding-bottom {
+    padding-bottom: 1rem; 
+  }
+}
+
+/* Laptop Mini (1081px to 1279px) */
+@media (min-width: 1081px) and (max-width: 1279px) {
+  .custom-padding {
+    padding-left: 4%; 
+    padding-right: 4%;
+  }
+
+  .custom-padding-bottom {
+    padding-bottom: 1.5rem; 
+  }
+}
+
+/* Laptop Large (1280px to 1380px) */
+@media (min-width: 1280px) and (max-width: 1380px) {
+  .custom-padding {
+    padding-left: 3%; 
+    padding-right: 3%;
+  }
+
+  .custom-padding-bottom {
+    padding-bottom: 2rem; 
+  }
+}
+
+/* Desktop (1381px to 1440px) */
+@media (min-width: 1381px) and (max-width: 1440px) {
+  .custom-padding {
+    padding-left: 2.5%;
+    padding-right: 2.5%;
+  }
+
+  .custom-padding-bottom {
+    padding-bottom: 2.5rem; 
+  }
+}
+
+/* Large Desktop (1441px to 1920px) */
+@media (min-width: 1441px) and (max-width: 1920px) {
+  .custom-padding {
+    padding-left: 2%;
+    padding-right: 2%;
+  }
+
+  .custom-padding-bottom {
+    padding-bottom: 3rem;
+  }
+}
+
+.custom-padding-bottom {
+  padding-bottom: 1rem;
+}
+
+
+/* Common Padding for Top */
+.custom-padding-top {
+  padding-top: 0.25rem; /* Default padding for smaller screens */
+}
+
+/* Mobile (up to 767px) */
+@media (max-width: 767px) {
+  .custom-padding-top {
+    padding-top: 1rem;  /* Top padding for mobile devices */
+  }
+}
+
+/* Tablet (768px to 1080px) */
+@media (min-width: 768px) and (max-width: 1080px) {
+  .custom-padding-top {
+    padding-top: 1.5rem;  /* Top padding for tablets */
+  }
+}
+
+/* Laptop Mini (1081px to 1279px) */
+@media (min-width: 1081px) and (max-width: 1279px) {
+  .custom-padding-top {
+    padding-top: 2rem;  /* Top padding for laptop mini */
+  }
+}
+
+/* Laptop Large (1280px to 1380px) */
+@media (min-width: 1280px) and (max-width: 1380px) {
+  .custom-padding-top {
+    padding-top: 2.5rem;  /* Top padding for laptop large */
+  }
+}
+
+/* Desktop (1381px to 1440px) */
+@media (min-width: 1381px) and (max-width: 1440px) {
+  .custom-padding-top {
+    padding-top: 3rem;  /* Top padding for desktop */
+  }
+}
+
+/* Large Desktop (1441px to 1920px) */
+@media (min-width: 1441px) and (max-width: 1920px) {
+  .custom-padding-top {
+    padding-top: 3.5rem;  /* Top padding for large desktop */
+  }
+}

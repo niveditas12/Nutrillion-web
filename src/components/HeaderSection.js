@@ -11,7 +11,7 @@ import '../../src/assets/css/style.css';
 const HeaderSection = () => {
     return (
         <>
-            <header className="bg-[#1E2A38] text-white flex justify-between items-center py-1 px-0 sm:px-2 md:px-[2rem] lg:px-[7rem] hidden md:flex sm:flex">
+            <header className="custom-padding bg-[#1E2A38] text-white flex justify-between items-center  hidden md:flex sm:flex">
                 <div className="flex flex-wrap md:flex-nowrap items-center space-x-4 justify-center md:justify-start w-full md:w-auto">
                     <div className="flex items-center space-x-1">
                         <span className="text-[#6DBE45]"><ImLocation /></span>
@@ -49,7 +49,7 @@ const HeaderSection = () => {
                     </button>
                 </div>
             </header>
-            <section className="bg-white w-full py-1 px-0 sm:px-2 md:px-[2rem] lg:px-28 xl:px-28 flex flex-row sm:flex-row justify-between items-center relative">
+            {/* <section className="bg-white w-full py-1 px-0 sm:px-2 md:px-[2rem] lg:px-28 xl:px-28 flex flex-row sm:flex-row justify-between items-center relative">
                 <div className="text-center relative flex flex-col items-center w-full sm:w-1/2 md:w-auto">
                     <p className="text-black-500 text-xs font-lato font-medium sm:mb-1 md:mb-2 ml-6 sm:ml-0 whitespace-nowrap">
                         24/7 Emergency Care
@@ -73,8 +73,8 @@ const HeaderSection = () => {
                     </a>
                     <PiArrowUDownLeftThin className="absolute right-0 w-6 h-12 text-gray-500 md:right-[-30px] md:w-8 md:h-16 top-[-10px] sm:right-0" />
                 </div>
-            </section>
-            <div className="w-full mt-2 max-w-screen-lg mx-auto border-t-2 border-gray-300"></div>
+            </section> */}
+            {/* <div className="w-full mt-2 max-w-screen-lg mx-auto border-t-2 border-gray-300"></div> */}
         </>
     );
 }

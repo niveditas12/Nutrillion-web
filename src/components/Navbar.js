@@ -14,9 +14,8 @@ const Navbar = () => {
   };
 
   return (
-    <nav className="bg-white py-2 border-b shadow-sm px-5 sm:px-8 md:px-10 lg:px-20">
-      <div className="container mx-auto flex flex-col md:flex-row justify-between items-center">
-        
+    <nav className="custom-padding bg-white border-b shadow-sm">
+      <div className=" mx-auto py-2 flex flex-col md:flex-row justify-between items-center">
         <div className="flex items-center justify-between w-full md:w-auto">
           <div className="md:hidden">
             {isMobileMenuOpen ? (
@@ -32,6 +31,13 @@ const Navbar = () => {
             )}
           </div>
 
+          <div className="flex items-center space-x-4">
+            <Link to="/" className="flex items-center">
+              <img src={require('../../src/assets/images/Nutrillion_logo_No padding.png')}
+                alt="Logo" className="h-8 w-auto" />
+            </Link>
+
+          </div>
           <div className="flex items-center space-x-4 md:hidden">
             <div className="flex items-center justify-center bg-gray-100 rounded-full w-8 h-8">
               <Link to="#" className="text-gray-700 hover:text-[#6DBE45]">
@@ -45,10 +51,8 @@ const Navbar = () => {
             </div>
           </div>
         </div>
+        <div className={`${isMobileMenuOpen ? 'block' : 'hidden'} w-full md:flex md:w-auto md:flex-row md:space-x-8 items-center mt-4 md:mt-0`}>
 
-        <div
-          className={`${isMobileMenuOpen ? 'block' : 'hidden'} w-full md:flex md:w-auto md:flex-row md:space-x-8 items-center mt-4 md:mt-0`}
-        >
           <Link
             to="/"
             className="font-lato text-sm text-[#6DBE45] font-semibold flex items-center"
@@ -69,7 +73,6 @@ const Navbar = () => {
               <Link to="#" className="block px-4 py-2 text-gray-700 hover:bg-gray-100">Subpage 2</Link>
             </div>
           </div>
-
           <div className="relative group">
             <Link
               to="/service"
@@ -83,7 +86,6 @@ const Navbar = () => {
               <Link to="/service" className="block px-4 py-2 text-gray-700 hover:bg-gray-100">Service 2</Link>
             </div>
           </div>
-
           <div className="relative group">
             <Link
               to="/portfolio"
@@ -110,7 +112,6 @@ const Navbar = () => {
               <Link to="/blog" className="block px-4 py-2 text-gray-700 hover:bg-gray-100">Blog Post 2</Link>
             </div>
           </div>
-
           <div className="relative group">
             <Link
               to="/shop"
@@ -125,7 +126,6 @@ const Navbar = () => {
             </div>
           </div>
         </div>
-
         <div className="flex space-x-4 items-center justify-end w-full md:w-auto md:mt-0 hidden md:flex">
           <div className="flex items-center justify-center bg-gray-100 rounded-full w-8 h-8">
             <Link to="#" className="text-gray-700 hover:text-[#6DBE45]">
