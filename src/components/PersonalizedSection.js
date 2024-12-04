@@ -4,7 +4,7 @@ import { MdOutlinePhoneInTalk } from "react-icons/md";
 const PersonalizedSection = () => {
     return (
         <div>
-            <div className="custom-padding-top flex flex-col md:flex-row items-center md:items-start md:justify-between space-y-6 md:space-y-0 bg-white">
+            <div className=" flex flex-col md:flex-row items-center md:items-start md:justify-between space-y-6 md:space-y-0 bg-white">
                 <div className="custom-containers w-full md:w-1/2 flex">
                     <img
                         src={require('../../src/assets/images/Group 1000005959.png')}

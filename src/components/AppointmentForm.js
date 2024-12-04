@@ -2,18 +2,18 @@ import React from 'react';
 
 const AppointmentForm = () => {
   return (
-    <section className="custom-space flex flex-col md:flex-row items-center bg-white mx-auto max-w-screen-xl main-padding-mobiles">
+    <section className="custom-padding custom-padding-top  flex flex-col md:flex-row items-center bg-white max-w-screen-xl ">
       <div className="md:w-5/12 relative mb-8 md:mb-0">
         <div className=" mb-0 mr-6">
           <img
-            src={require('../../src/assets/images/Appointment Online.png')}
+            src={require('../../src/assets/images/Appointment.png')}
             alt="Appointment"
             className=""
           />
-          <div className="absolute bottom-1 left-0 bg-[#2B343B] text-white px-7 py-1 font-prata border-l-8 border-[#9DCA00] flex flex-col items-start">
+          {/* <div className="absolute bottom-1 left-0 bg-[#2B343B] text-white px-7 py-1 font-prata border-l-8 border-[#9DCA00] flex flex-col items-start">
             <div>15 Years</div>
             <div className="font-lato text-sm">Experience</div>
-          </div>
+          </div> */}
         </div>
       </div>
 

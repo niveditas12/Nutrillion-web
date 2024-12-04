@@ -1,6 +1,6 @@
 import React, { useState, useEffect } from 'react';
 import { FaHeadphonesSimple } from "react-icons/fa6";
-import MainBannerImage1 from '../../src/assets/images/image.png';
+import MainBannerImage1 from '../../src/assets/images/imagess.png';
 import MainBannerImage2 from '../../src/assets/images/Main Banner 1.webp';
 import MainBannerImage3 from '../../src/assets/images/image (1).png';
 import MainBannerImage4 from '../../src/assets/images/image (2).png';
@@ -184,7 +184,7 @@ const HomeBanner = () => {
                     <div className="relative z-10 flex flex-col items-center justify-center h-full text-center">
                         <div className="flex items-center mt-0 justify-center">
                             <FaHeadphonesSimple className="text-3xl mr-2" />
-                            <h3 className="text-lg font-semibold font-roboto ">Give Us A Call</h3>
+                            <h3 className="text-lg  font-roboto ">Give Us A Call</h3>
                         </div>
                         <p className="custom-padding-bottom  text-lg font-lato custom-">+91 955 743 9399</p>
                         <p className="custom-padding-bottom  text-center font-lato">Take the first step towards a healthy life</p>

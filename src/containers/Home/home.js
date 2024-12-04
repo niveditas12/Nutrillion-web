@@ -12,6 +12,8 @@ import Certification from '../../components/Certification';
 import Footer from '../../components/Footer';
 import PersonalizedSection from '../../components/PersonalizedSection';
 import PersonalizedCarausel from '../../components/PersonalizedCarausel';
+import PersonalizedNutrition from '../../components/PersonalizedNutrition';
+import Explore from '../../components/Explore';
 
 const Home = () => {
   return (
@@ -21,13 +23,17 @@ const Home = () => {
       <HomeBanner />
       <PersonalizedSection />
       <PersonalizedCarausel />
-      {/* <AppointmentForm />
-      <StatsSection />
-      <ThriveSection />
-      <ProductSection />
+      <PersonalizedNutrition />
+      <Explore />
+      <Certification />
       <ClientReview />
-      <ChooseUs />
-      <Certification /> */}
+      <AppointmentForm />
+      {/* <StatsSection /> */}
+      {/* <ThriveSection /> */}
+      {/* <ProductSection /> */}
+      {/* <ClientReview /> */}
+      {/* <ChooseUs /> */}
+   
       <Footer />
     </>
   );
