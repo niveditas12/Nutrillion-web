@@ -17,16 +17,18 @@ const Footer = () => {
                     className="w-full h-[180px] sm:h-[250px] md:h-[380px]"
                 />
                 <div className=" custom-padding absolute inset-0 flex items-center ">
-                    <div className="text-left text-black max-w-lg">
+                    <div className="text-left text-[#2B343B] max-w-lg">
                         <h2 className="text-xl sm:text-lg md:text-3xl font-bold font-roboto custom-text-space">
                             We don’t just
                             <span className="block sm:inline"> address the problem</span>
                         </h2>
                         <p className="text-lg sm:text-sm md:text-lg font-lato">
-                            we uncover its root cause
-                            <span className="block sm:inline"> and deliver personalized </span>
-                            <span className="block sm:inline">solutions.</span>
+                            We uncover its
+                            <span className="text-[#8b668d]"> root cause</span>
+                            <span className="block sm:inline text-[#8b668d]"> and deliver personalized </span>
+                            <span className="block sm:inline text-[#8b668d]">solutions.</span>
                         </p>
+
                     </div>
                 </div>
             </div>

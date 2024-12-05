@@ -14,8 +14,8 @@ const Navbar = () => {
   };
 
   return (
-    <nav className="custom-padding bg-white border-b shadow-sm">
-      <div className=" mx-auto py-2 flex flex-col md:flex-row justify-between items-center">
+    <nav className="custom-padding bg-white border-b shadow-sm sticky top-0 z-50">
+      <div className="mx-auto py-2 flex flex-col md:flex-row justify-between items-center">
         <div className="flex items-center justify-between w-full md:w-auto">
           <div className="md:hidden">
             {isMobileMenuOpen ? (
@@ -36,7 +36,6 @@ const Navbar = () => {
               <img src={require('../../src/assets/images/Nutrillion_logo_No padding.png')}
                 alt="Logo" className="h-8 w-auto" />
             </Link>
-
           </div>
           <div className="flex items-center space-x-4 md:hidden">
             <div className="flex items-center justify-center bg-gray-100 rounded-full w-8 h-8">

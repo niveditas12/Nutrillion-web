@@ -195,12 +195,12 @@ const HomeBanner = () => {
                 </div>
                 <div className="custom-padding md:col-span-8 bg-white rounded-lg shadow-lg flex flex-col md:flex-row items-center relative p-4 sm:p-0 md:p-0 lg:p-0 xl:p-0 2xl:p-0">
                     <div className="flex-1 text-left md:text-left">
-                        <h3 className={`custom-padding-bottom text-xl font-semibold text-gray-800 font-roboto ${expertFade ? 'fade' : ''}`}>
+                        <h3 className={`custom-padding-bottom text-xl font-semibold text-gray-800 font-lato ${expertFade ? 'fade' : ''}`}>
                             Meet our <span className="text-purple-500">passionate experts</span>
                         </h3>
-                        <p className="custom-padding-bottom text-gray-600 text-sm font-barlow">
+                        <p className="custom-padding-bottom text-sm font-barlow">
                             <span className="text-[#555555] ">We strive to build a healthy you</span><br />
-                            <span className="text-[#7C517E]">Qualified Nutrigenomic experts & Dietician.</span>
+                            <span className="text-[#8c678e]">Qualified Nutrigenomic experts & Dietician.</span>
                         </p>
                         <button className="bg-gradient-to-r from-[#1E88E5] to-[#1565C0] text-white font-semibold text-sm px-4 py-2 rounded transform transition-all duration-300 ease-in-out hover:scale-110 hover:shadow-2xl hover:opacity-90 active:scale-95">
                             Talk to Now

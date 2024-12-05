@@ -78,6 +78,9 @@
 .font-lato {
     font-family: 'Lato', sans-serif;
 }
+.font-libre {
+  font-family: 'Libre Baskerville', serif;
+}
 
 .font-prata {
     font-family: 'Prata', serif;
@@ -86,7 +89,9 @@
 .font-barlow {
     font-family: 'Barlow', sans-serif;
 }
-
+.font-roboto {
+  font-family: 'Roboto', sans-serif;
+}
 .fade {
     opacity: 0;
     transition: opacity 1s ease-in-out;

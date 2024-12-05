@@ -20,7 +20,7 @@ const ChooseUs = () => {
         </p>
 
         <p className="font-lato text-xl sm:text-sm text-[#86898C] custom-text-space">
-          We believe in a personalized approach to health and nutrition, avoiding a
+          We believe in a roach to health and nutrition, avoiding a
           one-size-fits-all mindset. Understanding that “every person is genetically unique,”
           Nutrivison is committed to developing customized plans tailored to individual health goals.
         </p>

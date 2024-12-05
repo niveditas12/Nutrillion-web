@@ -8,6 +8,7 @@ module.exports = {
       fontFamily: {
         roboto: ['Roboto', 'sans-serif'],
         lato: ['Lato', 'sans-serif'],
+        libre: ['Libre Baskerville', 'serif'],
       },
     },
   },
