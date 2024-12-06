@@ -57,16 +57,29 @@
     padding-bottom: 0.5rem;
 
 }
-.main-padding-mobile {
+/* .main-padding-mobile {
     padding-left: 1.5rem;
     padding-right: 1.5rem;
-}
+} */
 .main-padding-mobiles{
     padding-left: 1.5rem;
 }
 .main-padding-mobiless{
     padding-right: 1.5rem;
 }
+@media (max-width: 768px) {
+  .main-padding-mobile {
+    padding-left: 1.5rem;
+    padding-right: 1.5rem;
+    }
+}
+
+/* Apply default padding for larger screens (web/tablets) */
+@media (min-width: 769px) {
+  .main-padding-mobile {
+  }
+}
+
 .main-padding-tablet{
     padding-left: 1.5rem;
     padding-right: 1.5rem;

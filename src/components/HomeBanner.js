@@ -102,7 +102,7 @@ const HomeBanner = () => {
 
     return (
         <>
-            <section className="relative w-full slideIn px-7 pt-4 sm:pt-0 sm:px-0">
+            <section className="relative w-full slideIn main-padding-mobile pt-4 sm:pt-0 sm:px-0">
                 <div className="relative w-full overflow-hidden">
                     <img
                         className={`w-full h-[28vh] sm:h-auto object-cover transition-all duration-500 ease-in-out transform ${fade ? 'fade' : ''}`}
@@ -174,7 +174,7 @@ const HomeBanner = () => {
                     </div>
                 </div>
             </section>
-            <section className="custom-padding grid grid-cols-1 md:grid-cols-12 gap-4 mx-auto pb-16 z-10 relative mt-6 lg:mt-[-14vh]">
+            <section className="custom-padding grid grid-cols-1 md:grid-cols-12 gap-4 mx-auto pb-16 z-10 relative mt-6 lg:mt-[-14vh] main-padding-mobile">
                 <div className="md:col-span-4 bg-purple-900 text-white rounded-t-lg rounded-b-none relative overflow-hidden p-4">
                     <img
                         src={require('../../src/assets/images/image_Purple.png')}
@@ -184,10 +184,10 @@ const HomeBanner = () => {
                     <div className="relative z-10 flex flex-col items-center justify-center h-full text-center">
                         <div className="flex items-center mt-0 justify-center">
                             <FaHeadphonesSimple className="text-3xl mr-2" />
-                            <h3 className="text-lg  font-roboto ">Give Us A Call</h3>
+                            <h3 className="text-lg font-roboto ">Give Us A Call</h3>
                         </div>
-                        <p className="custom-padding-bottom  text-lg font-lato custom-">+91 955 743 9399</p>
-                        <p className="custom-padding-bottom  text-center font-lato">Take the first step towards a healthy life</p>
+                        <p className="custom-padding-bottom text-lg font-lato custom-">+91 955 743 9399</p>
+                        <p className="custom-padding-bottom text-center font-lato">Take the first step towards a healthy life</p>
                         <button className="bg-[#6DBE45] px-5 py-2 font-semibold rounded-full text-white text-xs transform transition-all duration-300 ease-in-out hover:scale-110 hover:shadow-2xl hover:opacity-90 active:scale-95">
                             ENQUIRE TODAY
                         </button>
@@ -207,34 +207,17 @@ const HomeBanner = () => {
                         </button>
                     </div>
 
-                    <div className="flex-1 md:mt-0 md:ml-0 relative hidden md:block">
-                        <div className="relative">
+                    <div className="flex-1 md:mt-0 md:ml-0  relative hidden md:block">
+                        <div className="relative w-full max-w-[85%] mx-auto">
                             <img
                                 src={require('../../src/assets/images/Experts.webp')}
                                 alt="Appointment"
-                                className="h-64 ml-32"
+                                className="h-64 w-full object-cover md:max-w-full"
                             />
                         </div>
                     </div>
                 </div>
-                {/* <div className="md:hidden w-full">
-                    <div className="carousel flex overflow-x-auto space-x-2">
-                        {carouselItems.map((item, index) => (
-                            <div key={index} className="flex-shrink-0 w-1/2 sm:w-72 p-2 flex flex-col items-center justify-center text-center">
-                                <div className="bg-white p-4 rounded-lg shadow-lg">
-                                    <img
-                                        src={item.image}
-                                        alt={item.title}
-                                        className="w-28 h-28 object-contain rounded-lg "
-                                    />
-                                    <p className="text-sm text-[#555555]">{item.description}</p>
-                                </div>
-                            </div>
-                        ))}
-                    </div>
-                </div> */}
             </section>
-
         </>
     );
 };
