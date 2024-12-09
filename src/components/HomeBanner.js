@@ -114,7 +114,7 @@ const HomeBanner = () => {
                             <>
                                 <p className="custom-padding-bottom text-[#7C517E] text-xs sm:text-sm font-lato block sm:flex items-center">
                                     <CustomLine />
-                                    <span className="ml-2 ">Welcome to Nutrillion</span>
+                                    <span className="ml-0 sm:ml-2">Welcome to Nutrillion</span>
                                 </p>
                                 <h1 className={`custom-padding-bottom text-lg sm:text-xl md:text-xl lg:text-3xl font-semibold text-black leading-tight font-prata ${fade ? 'fade' : ''}`}>
                                     Your Journey Begins<br /> with Understanding Who You Are
@@ -153,8 +153,8 @@ const HomeBanner = () => {
                             </>
                         ) : null}
 
-                        <div className="flex flex-col md:flex-row space-y-0 md:space-y-0 md:space-x-3">
-                            <button className="bg-gray-800 text-white font-lato text-[10px] sm:text-sm px-1 py-0.5 sm:px-6 sm:py-2 rounded-full  w-[80px] sm:w-auto">
+                        <div className="flex flex-col md:flex-row space-y-3 sm:space-y-0 sm:space-x-3">
+                            <button className="bg-gray-800 text-white font-lato text-[10px] sm:text-sm px-1 py-0.5 sm:px-6 sm:py-2 rounded-full w-[80px] sm:w-auto">
                                 Read More
                             </button>
                             <button className="bg-[#6DBE45] text-white font-lato text-[10px] sm:text-sm px-1 py-0.5 sm:px-6 sm:py-2 rounded-full w-[80px] sm:w-auto">
@@ -174,7 +174,7 @@ const HomeBanner = () => {
                     </div>
                 </div>
             </section>
-            <section className="custom-padding grid grid-cols-1 md:grid-cols-12 gap-4 mx-auto pb-16 z-10 relative mt-6 lg:mt-[-14vh] main-padding-mobile">
+            <section className="main-padding-mobile custom-padding-bottom md:px-10 grid grid-cols-1 md:grid-cols-12 gap-4 mx-auto z-10 relative mt-6 lg:mt-[-14vh]">
                 <div className="md:col-span-4 bg-purple-900 text-white rounded-t-lg rounded-b-none relative overflow-hidden p-4">
                     <img
                         src={require('../../src/assets/images/image_Purple.png')}
@@ -202,9 +202,10 @@ const HomeBanner = () => {
                             <span className="text-[#555555] ">We strive to build a healthy you</span><br />
                             <span className="text-[#8c678e]">Qualified Nutrigenomic experts & Dietician.</span>
                         </p>
-                        <button className="bg-gradient-to-r from-[#1E88E5] to-[#1565C0] text-white font-semibold text-sm px-4 py-2 rounded transform transition-all duration-300 ease-in-out hover:scale-110 hover:shadow-2xl hover:opacity-90 active:scale-95">
-                            Talk to Now
-                        </button>
+                        <button className="bg-gradient-to-r from-[#1E88E5] to-[#1565C0] text-white font-semibold text-sm px-4 py-2 rounded transform transition-all duration-300 ease-in-out hover:scale-110 hover:shadow-2xl hover:opacity-90 active:scale-95 mb-4 sm:mb-0">
+    Talk to Now
+</button>
+
                     </div>
 
                     <div className="flex-1 md:mt-0 md:ml-0  relative hidden md:block">

@@ -2,27 +2,21 @@ import React from 'react';
 
 const AppointmentForm = () => {
   return (
-    <section className="custom-padding custom-padding-top  flex flex-col md:flex-row items-center bg-white max-w-screen-xl ">
-      <div className="md:w-5/12 relative mb-8 md:mb-0">
-        <div className=" mb-0 mr-6">
-          <img
-            src={require('../../src/assets/images/Appointment.png')}
-            alt="Appointment"
-            className=""
-          />
-          {/* <div className="absolute bottom-1 left-0 bg-[#2B343B] text-white px-7 py-1 font-prata border-l-8 border-[#9DCA00] flex flex-col items-start">
-            <div>15 Years</div>
-            <div className="font-lato text-sm">Experience</div>
-          </div> */}
-        </div>
+    <section className="custom-padding custom-padding-top flex flex-col md:flex-row items-center bg-white  mx-auto px-4 sm:px-8">
+      <div className="md:w-6/12 relative mb-8 md:mb-0 flex">
+        <img
+          src={require('../../src/assets/images/Appointment.png')}
+          alt="Appointment"
+          className="w-full max-w-[500px] md:w-full"
+        />
       </div>
 
-      <div className="flex-grow main-padding-mobiless w-full md:w-7/12">
+      <div className="flex-grow w-full md:w-7/12 md:ml-12">
         <h2 className="custom-text-space text-lg sm:text-xl font-bold font-lato text-gray-800 text-center md:text-left font-roboto">
           Book An Appointment Online!
         </h2>
         <p className="custom-text-space text-gray-500 text-center md:text-left font-lato">
-          We have the best specialists in your region. Quality, guarantee and professionalism are our slogan!
+          We have the best specialists in your region. Quality, guarantee, and professionalism are our slogan!
         </p>
         <form className="space-y-4">
           <div className="flex flex-col sm:flex-row sm:space-x-4">
@@ -105,7 +99,6 @@ const AppointmentForm = () => {
               />
             </div>
           </div>
-
           <div>
             <label htmlFor="comments" className="text-gray-700 mb-1 text-sm font-lato">Comments</label>
             <textarea
@@ -120,7 +113,6 @@ const AppointmentForm = () => {
         </form>
       </div>
     </section>
-
   );
 };
 

@@ -3,9 +3,9 @@ import { MdOutlinePhoneInTalk } from "react-icons/md";
 
 const PersonalizedSection = () => {
     return (
-        <div>
-            <div className=" custom-padding-top  flex flex-col md:flex-row items-center md:items-start md:justify-between space-y-6 md:space-y-0 bg-white">
-                <div className="custom-containers w-full md:w-1/2 flex">
+        <div className="custom-padding ">
+            <div className="custom-padding-top flex flex-col md:flex-row items-center md:items-start md:justify-between space-y-6 md:space-y-0 bg-white">
+                <div className="w-full md:w-4/12 flex">
                     <img
                         src={require('../../src/assets/images/Group 1000005959.png')}
                         alt="Personalized Illustration"
@@ -13,15 +13,14 @@ const PersonalizedSection = () => {
                     />
                 </div>
 
-                <div className="custom-padding  text-center md:text-left">
+                <div className="w-full md:w-8/12 text-center md:text-left md:pl-6">
                     <h2 className="custom-padding-bottom text-xl md:text-xl font-bold font-roboto">
                         Your Personalized Path to Wellness
                     </h2>
-                    <p className="custom-padding-bottom font-lato text-[#000000]  text-md">
+                    <p className="custom-padding-bottom font-lato text-[#000000] text-md">
                         Welcome to Nutrition—where your health journey becomes personal. At the
                         heart of every journey toward a healthier life is a story—<span className="text-[#7c517e]">YOUR STORY</span>.
                     </p>
-
                     <p className="custom-padding-bottom font-lato text-[#000000] text-md">
                         It's a story about who you are, how you live, and the choices you make. But most importantly, it's about the future you're creating, one where your body feels strong, vibrant, and active.
                     </p>
@@ -35,7 +34,7 @@ const PersonalizedSection = () => {
             </div>
 
             <div className="custom-padding-top flex flex-col md:flex-row items-center md:items-start md:justify-between space-y-6 md:space-y-0 bg-white">
-                <div className="custom-padding w-full  text-center md:text-left">
+                <div className=" w-full  text-center md:text-left">
                     <h2 className="custom-padding-bottom text-xl md:text-xl font-bold font-lato">
                         Your Story Starts Here
                     </h2>
@@ -48,7 +47,7 @@ const PersonalizedSection = () => {
                     <p className="custom-padding-bottom font-lato text-[#000000] text-md">
                         Take the first step toward a healthier, more vibrant you. Because this isn’t just about food—it’s about creating a future where you feel like the best version of yourself. And that’s a story worth telling!!
                     </p>
-                    <div className="flex space-x-8 custom-padding-top">
+                    <div className="flex space-x-8 ">
                         <div className="flex items-center space-x-2 text-center">
                             <img
                                 src={require('../../src/assets/images/Vector.png')}
@@ -83,15 +82,13 @@ const PersonalizedSection = () => {
                         </div>
                     </div>
                 </div>
-
-                <div className="custom-containers w-full md:w-1/2 flex">
+                <div className="w-full md:w-1/2 flex">
                     <img
                         src={require('../../src/assets/images/Group 1000005944.png')}
                         alt="Balanced Health Illustration"
-                        className="w-full max-w-md rounded-lg"
+                        className="w-full max-w-md h-auto md:h-[380px] rounded-lg"
                     />
                 </div>
-
             </div>
         </div>
     );

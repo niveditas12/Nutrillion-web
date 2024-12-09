@@ -8,7 +8,7 @@ function Explore() {
     };
 
     return (
-        <div className="custom-padding-top">
+        <div className="custom-padding-top custom-padding-bottom">
             <div className="custom-padding grid grid-cols-1 md:grid-cols-2 gap-16 items-center">
                 <div className="flex justify-center">
                     <img
