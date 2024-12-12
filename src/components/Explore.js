@@ -1,10 +1,18 @@
 import React, { useState } from "react";
+import { FaArrowUp, FaArrowDown } from "react-icons/fa"; 
 
 function Explore() {
     const [activeIndex, setActiveIndex] = useState(0);
 
     const toggleAccordion = (index) => {
         setActiveIndex(index === activeIndex ? null : index);
+    };
+
+    const getAccordionStyle = (index) => {
+        if (activeIndex === index) {
+            return { backgroundColor: "#7c517e", color: "white" };
+        }
+        return {};
     };
 
     return (
@@ -24,9 +32,12 @@ function Explore() {
                             className="border rounded-lg overflow-hidden"
                             onClick={() => toggleAccordion(1)}
                         >
-                            <div className="bg-[#7c517e] text-white px-4 py-3 flex justify-between items-center cursor-pointer">
-                                <span>Explore</span>
-                                <span>{activeIndex === 1 ? "▲" : "▼"}</span>
+                            <div
+                                style={getAccordionStyle(1)}
+                                className="bg-[#f1f1f1] text-[#191919] font-roboto font-semibold px-4 py-3 flex justify-between items-center cursor-pointer"
+                            >
+                                <span style={{ color: activeIndex === 1 ? "white" : "#191919" }}>Explore</span>
+                                {activeIndex === 1 ? <FaArrowUp /> : <FaArrowDown />}
                             </div>
                             {activeIndex === 1 && (
                                 <div className="bg-[#f1f1f1] px-4 py-3 text-[#000000]">
@@ -38,14 +49,16 @@ function Explore() {
                             className="border rounded-lg overflow-hidden"
                             onClick={() => toggleAccordion(2)}
                         >
-                            <div className="bg-[#f1f1f1] text-[#191919] font-roboto font-semibold px-4 py-3 flex justify-between items-center cursor-pointer">
-                                <span>Personalize</span>
-                                <span>{activeIndex === 2 ? "▲" : "▼"}</span>
+                            <div
+                                style={getAccordionStyle(2)}
+                                className="bg-[#f1f1f1] text-[#191919] font-roboto font-semibold px-4 py-3 flex justify-between items-center cursor-pointer"
+                            >
+                                <span style={{ color: activeIndex === 2 ? "white" : "#191919" }}>Personalize</span>
+                                {activeIndex === 2 ? <FaArrowUp /> : <FaArrowDown />}
                             </div>
                             {activeIndex === 2 && (
                                 <div className="bg-gray-100 px-4 py-3 text-gray-700">
-                                    We provide personalized recommendations based on your unique
-                                    data.
+                                    We provide personalized recommendations based on your unique data.
                                 </div>
                             )}
                         </div>
@@ -53,9 +66,12 @@ function Explore() {
                             className="border rounded-lg overflow-hidden"
                             onClick={() => toggleAccordion(3)}
                         >
-                            <div className="bg-gray-200 text-[#191919] font-roboto font-semibold px-4 py-3 flex justify-between items-center cursor-pointer">
-                                <span>Nourish</span>
-                                <span>{activeIndex === 3 ? "▲" : "▼"}</span>
+                            <div
+                                style={getAccordionStyle(3)}
+                                className="bg-gray-200 text-[#191919] font-roboto font-semibold px-4 py-3 flex justify-between items-center cursor-pointer"
+                            >
+                                <span style={{ color: activeIndex === 3 ? "white" : "#191919" }}>Nourish</span>
+                                {activeIndex === 3 ? <FaArrowUp /> : <FaArrowDown />}
                             </div>
                             {activeIndex === 3 && (
                                 <div className="bg-gray-100 px-4 py-3 text-gray-700">
@@ -67,9 +83,12 @@ function Explore() {
                             className="border rounded-lg overflow-hidden"
                             onClick={() => toggleAccordion(4)}
                         >
-                            <div className="bg-gray-200 text-[#191919] font-roboto font-semibold px-4 py-3 flex justify-between items-center cursor-pointer">
-                                <span>Thrive</span>
-                                <span>{activeIndex === 4 ? "▲" : "▼"}</span>
+                            <div
+                                style={getAccordionStyle(4)}
+                                className="bg-gray-200 text-[#191919] font-roboto font-semibold px-4 py-3 flex justify-between items-center cursor-pointer"
+                            >
+                                <span style={{ color: activeIndex === 4 ? "white" : "#191919" }}>Thrive</span>
+                                {activeIndex === 4 ? <FaArrowUp /> : <FaArrowDown />}
                             </div>
                             {activeIndex === 4 && (
                                 <div className="bg-gray-100 px-4 py-3 text-gray-700">

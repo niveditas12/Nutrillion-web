@@ -2,7 +2,7 @@ import React from "react";
 
 const PersonalizedCarausel = () => {
     return (
-        <div className="relative">
+        <div className="relative custom-padding-bottom">
             <div className="relative">
                 <img
                     src={require('../../src/assets/images/Red one in Blue.png')}
@@ -32,27 +32,64 @@ const PersonalizedCarausel = () => {
                     </p>
                 </div>
             </div>
-            <div className="custom-padding-top flex flex-col sm:flex-row justify-start sm:justify-center items-start sm:items-center gap-8 main-padding-mobile sm:main-padding-mobile">
-                <div className="bg-[#d3ebc7] p-16 sm:p-4 rounded-md shadow-[4px_4px_10px_#00000029] text-center flex flex-col items-center min-h-[320px] justify-center">
-                    <img src={require('../../src/assets/images/image.png')} alt="Personalized Approach" className="mb-4 w-12 h-12" />
-                    <h2 className="font-semibold text-lg text-black font-roboto">PERSONALIZED APPROACH</h2>
-                    <p className="text-sm mt-2 text-black font-lato">Nutritional plan that fits<br /> your lifestyle</p>
+            <div className="custom-padding-top custom-padding-bottom custom-padding flex flex-col sm:flex-row justify-start sm:justify-center items-start sm:items-center gap-8 main-padding-mobile sm:main-padding-mobile">
+                <div className="bg-[#d3ebc7] p-6 sm:p-4 rounded-lg shadow-[4px_4px_10px_#00000050] text-center flex flex-col items-center min-h-[320px] justify-center w-full sm:w-[32%]">
+                    <img
+                        src={require('../../src/assets/images/image.png')}
+                        alt="Personalized Approach"
+                        className="mb-4 w-16 h-16 sm:w-12 sm:h-12"
+                    />
+                    <h2
+                        className="font-semibold text-lg text-black font-roboto sm:text-base"
+                        style={{ textShadow: '2px 2px 4px rgba(0, 0, 0, 0.2)' }}
+                    >
+                        PERSONALIZED APPROACH
+                    </h2>
+                    <p className="text-xl mt-2 text-black font-lato sm:text-sm"
+                        style={{ textShadow: '2px 2px 4px rgba(0, 0, 0, 0.2)' }}
+                    >
+                        Nutritional plan that fits<br /> your lifestyle
+                    </p>
                 </div>
-
-                <div className="bg-white border-[rgb(180,180,180)] p-16 sm:p-4 rounded-md shadow-[4px_4px_10px_#00000029] text-center flex flex-col items-center min-h-[320px] justify-center">
+                <div className="bg-white border-[rgb(180,180,180)] p-6 sm:p-4 rounded-lg shadow-[4px_4px_10px_#00000050] text-center flex flex-col items-center min-h-[320px] justify-center w-full sm:w-[32%]">
                     <div className="bg-[#0a4d3c] p-2 rounded-full mb-4">
-                        <img src={require('../../src/assets/images/image 20.png')} alt="Nutrigenomics Experts" className="w-12 h-12 rounded-full" />
+                        <img
+                            src={require('../../src/assets/images/image 20.png')}
+                            alt="Nutrigenomics Experts"
+                            className="w-16 h-16 sm:w-12 sm:h-12 rounded-full"
+                        />
                     </div>
-                    <h2 className="font-semibold text-lg font-roboto">QUALIFIED NUTRIGENOMICS <br />EXPERTS AND DIETITIAN</h2>
-                    <p className="text-sm mt-2 font-lato">Experience expert guidance<br /> that supports your journey of<br /> growth</p>
+                    <h2 className="font-semibold text-lg font-roboto sm:text-base"
+                        style={{ textShadow: '2px 2px 4px rgba(0, 0, 0, 0.2)' }}
+                    >
+                        QUALIFIED NUTRIGENOMICS <br />EXPERTS AND DIETITIAN
+                    </h2>
+                    <p className="text-xl mt-2 font-lato sm:text-xs"
+                        style={{ textShadow: '2px 2px 4px rgba(0, 0, 0, 0.2)' }}
+                    >
+                        Experience expert guidance<br /> that supports your journey of<br /> growth
+                    </p>
                 </div>
 
-                <div className="bg-[#d3ebc7] p-16 sm:p-6 rounded-md shadow-[4px_4px_10px_#00000029] text-center flex flex-col items-center min-h-[320px] justify-center">
-                    <img src={require('../../src/assets/images/image 21.png')} alt="Personalized Approach" className="mb-4 w-12 h-12" />
-                    <h2 className="font-semibold text-lg text-black font-roboto">ONLINE CONSULTATION</h2>
-                    <p className="text-sm mt-2 text-black font-lato">Friendly 24/7 customer <br /> support</p>
+                <div className="bg-[#d3ebc7] p-6 sm:p-4 rounded-lg shadow-[4px_4px_10px_#00000050] text-center flex flex-col items-center min-h-[320px] justify-center w-full sm:w-[32%]">
+                    <img
+                        src={require('../../src/assets/images/image 21.png')}
+                        alt="Personalized Approach"
+                        className="mb-4 w-16 h-16 sm:w-12 sm:h-12"
+                    />
+                    <h2 className="font-semibold text-lg text-black font-roboto sm:text-base"
+                        style={{ textShadow: '2px 2px 4px rgba(0, 0, 0, 0.2)' }}
+                    >
+                        ONLINE CONSULTATION
+                    </h2>
+                    <p className="text-xl mt-2 text-black font-lato sm:text-xs"
+                        style={{ textShadow: '2px 2px 4px rgba(0, 0, 0, 0.2)' }}
+                    >
+                        Friendly 24/7 customer <br /> support
+                    </p>
                 </div>
             </div>
+
         </div>
     );
 };

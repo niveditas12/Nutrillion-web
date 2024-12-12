@@ -3,11 +3,11 @@ import React from 'react';
 const AppointmentForm = () => {
   return (
     <section className="custom-padding custom-padding-top flex flex-col md:flex-row items-center bg-white  mx-auto px-4 sm:px-8">
-      <div className="md:w-6/12 relative mb-8 md:mb-0 flex">
+      <div className="flex-grow w-full md:w-5/12">
         <img
           src={require('../../src/assets/images/Appointment.png')}
           alt="Appointment"
-          className="w-full max-w-[500px] md:w-full"
+          className="w-full md:w-full"
         />
       </div>
 

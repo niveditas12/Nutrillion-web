@@ -1,24 +1,27 @@
 import React from "react";
+import CustomLine from './CustomLine';
 
 const ClientReview = () => {
   return (
     <div className="bg-[#569522] px-6 custom-padding custom-padding-top custom-padding-bottom">
       <div className="grid grid-cols-1 md:grid-cols-2 gap-6 items-center mb-8 w-full">
         <div className="text-white text-center md:text-left">
-          <h3 className="text-sm md:text-lg font-semibold mb-2 font-lato">
-            Client Testimonial
-          </h3>
+          <div className="flex items-center mb-2">
+            <CustomLine color="#FFFFFF" />
+            <h3 className="text-sm md:text-lg font-semibold font-lato ml-2">
+              Client Testimonial
+            </h3>
+          </div>
           <h2 className="text-xl md:text-2xl lg:text-3xl font-bold font-prata">
             What Our Clients Say!
           </h2>
         </div>
-
         <div className="text-white text-center md:text-right font-libre">
           <p className="text-sm md:text-base">
             99.9% Customer satisfaction based on 600+ Reviews
           </p>
           <p className="text-sm md:text-base">
-            and 14,530 Objective Resource ★★★★★
+            and 14,530 Objective Resource <span className="text-yellow-400">★★★★★</span>
           </p>
         </div>
       </div>

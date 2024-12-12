@@ -14,28 +14,6 @@ const HomeBanner = () => {
 
     const [expertIndex, setExpertIndex] = useState(0);
     const [expertFade, setExpertFade] = useState(false);
-    // const experts = [
-    //     {
-    //         name: "Dr. John Doe",
-    //         title: "Nutrigenomics Expert",
-    //         avatar: require('../../src/assets/images/doctor.png'),
-    //     },
-    //     {
-    //         name: "Dr. Jane Smith",
-    //         title: "Clinical Dietician",
-    //         avatar: require('../../src/assets/images/doctor.png'),
-    //     },
-    //     {
-    //         name: "Dr. Sam Lee",
-    //         title: "Nutrition Specialist",
-    //         avatar: require('../../src/assets/images/doctor.png'),
-    //     },
-    //     {
-    //         name: "Dr. Priya Patel",
-    //         title: "Health & Wellness Expert",
-    //         avatar: require('../../src/assets/images/doctor.png'),
-    //     },
-    // ];
 
     const [carouselIndex, setCarouselIndex] = useState(0);
     const [carouselFade, setCarouselFade] = useState(false);
@@ -69,14 +47,6 @@ const HomeBanner = () => {
             setFade(false);
         }, 500);
     };
-
-    // const nextExpert = () => {
-    //     setExpertFade(true);
-    //     setTimeout(() => {
-    //         setExpertIndex((prevIndex) => (prevIndex + 1) % experts.length);
-    //         setExpertFade(false);
-    //     }, 1000);
-    // };
 
     const nextCarouselItem = () => {
         setCarouselFade(true);
