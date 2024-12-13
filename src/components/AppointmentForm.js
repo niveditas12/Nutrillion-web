@@ -1,18 +1,20 @@
 import React from 'react';
+import LazyLoader from './LazyLoader';
 
 const AppointmentForm = () => {
   return (
-    <section className="custom-padding custom-padding-top flex flex-col md:flex-row items-center bg-white  mx-auto px-4 sm:px-8">
+    <section className="custom-padding custom-padding-top flex flex-col md:flex-row items-center bg-white mx-auto px-4 sm:px-8">
       <div className="flex-grow w-full md:w-5/12">
-        <img
+        <LazyLoader
           src={require('../../src/assets/images/Appointment.png')}
           alt="Appointment"
+          placeholder="#f0f0f0"
           className="w-full md:w-full"
         />
       </div>
 
       <div className="flex-grow w-full md:w-7/12 md:ml-12">
-        <h2 className="custom-text-space text-lg sm:text-xl font-bold font-lato text-gray-800 text-center md:text-left font-roboto">
+        <h2 className="custom-text-space text-lg md:pt-0 pt-4 sm:text-xl font-bold font-lato text-gray-800 text-center md:text-left font-roboto">
           Book An Appointment Online!
         </h2>
         <p className="custom-text-space text-gray-500 text-center md:text-left font-lato">

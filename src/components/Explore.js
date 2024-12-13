@@ -1,5 +1,6 @@
 import React, { useState } from "react";
-import { FaArrowUp, FaArrowDown } from "react-icons/fa"; 
+import { FaArrowUp, FaArrowDown } from "react-icons/fa";
+import LazyLoader from "./LazyLoader";
 
 function Explore() {
     const [activeIndex, setActiveIndex] = useState(0);
@@ -17,12 +18,13 @@ function Explore() {
 
     return (
         <div className="custom-padding-top custom-padding-bottom">
-            <div className="custom-padding grid grid-cols-1 md:grid-cols-2 gap-16 items-center">
+            <div className="custom-padding grid grid-cols-1 md:grid-cols-2 md:gap-16 gap-8 items-center">
                 <div className="flex justify-center">
-                    <img
+                    <LazyLoader
                         src={require('../../src/assets/images/Infographic.webp')}
                         alt="Gut-brain Axis"
-                        className=" rounded-lg"
+                        placeholder="#f0f0f0"
+                        className="rounded-lg"
                     />
                 </div>
                 <div>

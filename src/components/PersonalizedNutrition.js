@@ -1,9 +1,9 @@
 import React from "react";
+import LazyLoader from "./LazyLoader"; 
 
 const PersonalizedNutrition = () => {
   return (
-  
-    <div className=" custom-padding  relative">
+    <div className="custom-padding relative">
       <img
         src={require("../../src/assets/images/Why Peron.webp")}
         alt="Nutrition"
@@ -40,9 +40,10 @@ const PersonalizedNutrition = () => {
             </div>
 
             <div className="flex justify-center items-center">
-              <img
+              <LazyLoader
                 src={require("../../src/assets/images/image12345.jpg")}
                 alt="Image"
+                placeholder="#f0f0f0" 
                 className="w-full h-auto rounded-lg"
               />
             </div>
@@ -50,9 +51,6 @@ const PersonalizedNutrition = () => {
         </div>
       </div>
     </div>
-
-
-
   );
 };
 

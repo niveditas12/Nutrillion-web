@@ -67,7 +67,7 @@ const Footer = () => {
                     <div>
                         <h5 className="font-bold text-lg mb-4 font-lato">Social Links</h5>
                         <ul className="space-y-2 text-gray-600 text-sm font-roboto">
-                            <li className="flex space-x-4 bg-white p-2">
+                            <li className="flex space-x-4 md:p-2 pb-3 lg:bg-white">
                                 <a href="#" className="text-blue-600 hover:text-blue-800">
                                     <GrFacebookOption className="text-lg" />
                                 </a>
@@ -92,7 +92,7 @@ const Footer = () => {
                     </div>
                     <div>
                         <h5 className="font-bold text-lg mb-4 ml-2 font-lato">Download All</h5>
-                        <div className="flex flex-col space-y-3">
+                        <div className="flex flex-row md:flex-col space-y-0 md:space-y-3">
                             <a href="#" target="_blank" rel="noopener noreferrer">
                                 <img
                                     src={require('../../src/assets/images/Google play.webp')}
@@ -110,40 +110,40 @@ const Footer = () => {
                         </div>
                     </div>
                 </div>
-                <div className="custom-space mx-auto grid grid-cols-1 gap-8 text-center md:grid-cols-3 md:text-left items-center">
-                    <div className="flex items-center justify-center md:justify-start space-x-4">
+                <div className="custom-space mx-auto grid grid-cols-1 gap-8 text-left md:grid-cols-3 items-center">
+                    <div className="flex flex-col items-start md:flex-row md:items-center justify-start space-x-4">
                         <img
                             src={require('../../src/assets/images/imagef.png')}
                             alt="Amity Innovation Incubator"
-                            className="w-24 h-auto"
+                            className="w-24 h-auto "
                         />
-                        <div>
+                        <div className="text-left mt-2 md:mt-0">
                             <h5 className="font-bold text-lg font-roboto">Amity Innovation Incubator</h5>
                             <p className="text-[#969696] text-sm sm:text-xs font-lato">
                                 All products displayed on are procured from verified and licensed pharmacies. All labs listed on the platform are accredited.
                             </p>
                         </div>
                     </div>
-                    <div className="flex items-center justify-center space-x-4">
+                    <div className="flex flex-col items-start md:flex-row md:items-center justify-start space-x-4">
                         <img
                             src={require('../../src/assets/images/image-1.png')}
                             alt="FSSAI"
                             className="w-24 h-auto"
                         />
-                        <div>
+                        <div className="text-left mt-2 md:mt-0">
                             <h5 className="font-bold text-lg font-roboto">FSSAI</h5>
                             <p className="text-[#969696] text-sm sm:text-xs font-lato">
                                 Nutrivison Wellness and Genetics Pvt. Ltd is licensed under the FSS Act, 2006, ensuring that all food business operations adhere to stringent safety and quality standards.
                             </p>
                         </div>
                     </div>
-                    <div className="flex items-center justify-center md:justify-end space-x-4">
+                    <div className="flex flex-col items-start md:flex-row md:items-center justify-start space-x-4">
                         <img
                             src={require('../../src/assets/images/image-2.png')}
                             alt="MSME"
                             className="w-24 h-auto"
                         />
-                        <div>
+                        <div className="text-left mt-2 md:mt-0">
                             <h5 className="font-bold text-lg font-roboto">MSME</h5>
                             <p className="text-[#969696] text-sm sm:text-xs font-lato">
                                 All products displayed on are procured from verified and licensed pharmacies. All labs listed on the platform are accredited.
@@ -151,6 +151,7 @@ const Footer = () => {
                         </div>
                     </div>
                 </div>
+
                 <hr className="border-gray-300" />
                 <div className="bg-gray-100 text-center py-8">
                     <p className="text-[#2B343B] text-lg sm:text-sm font-lato">

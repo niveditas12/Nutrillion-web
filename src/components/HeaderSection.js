@@ -49,32 +49,6 @@ const HeaderSection = () => {
                     </button>
                 </div>
             </header>
-            {/* <section className="bg-white w-full py-1 px-0 sm:px-2 md:px-[2rem] lg:px-28 xl:px-28 flex flex-row sm:flex-row justify-between items-center relative">
-                <div className="text-center relative flex flex-col items-center w-full sm:w-1/2 md:w-auto">
-                    <p className="text-black-500 text-xs font-lato font-medium sm:mb-1 md:mb-2 ml-6 sm:ml-0 whitespace-nowrap">
-                        24/7 Emergency Care
-                    </p>
-                    <PiArrowUDownRightThin className="absolute left-0 w-6 h-12 text-gray-500 md:left-[-30px] md:w-8 md:h-16 top-[-10px] sm:left-0" />
-                    <a href="tel:+919557439399" className="text-[#6DBE45] text-xs font-semibold inline-block font-lato">
-                        +91 955 743 9399
-                    </a>
-                </div>
-                <div className="text-center w-full sm:w-auto md:w-1/3 mb-1 sm:mb-0">
-                    <img
-                        src={require('../../src/assets/images/Nutrillion_logo_No padding.png')}
-                        alt="Nutrition Logo"
-                        className="w-[6rem] sm:w-[7rem] md:w-[10rem] h-auto mx-auto"
-                    />
-                </div>
-                <div className="text-center relative flex flex-col items-center w-full sm:w-1/2 md:w-auto">
-                    <p className="text-black-500 text-xs font-lato font-medium md:ml-8 lg:ml-10 sm:mb-1">Request an</p>
-                    <a href="#" className="text-[#6DBE45] text-xs font-semibold font-lato">
-                        Get Consultation
-                    </a>
-                    <PiArrowUDownLeftThin className="absolute right-0 w-6 h-12 text-gray-500 md:right-[-30px] md:w-8 md:h-16 top-[-10px] sm:right-0" />
-                </div>
-            </section> */}
-            {/* <div className="w-full mt-2 max-w-screen-lg mx-auto border-t-2 border-gray-300"></div> */}
         </>
     );
 }

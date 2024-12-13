@@ -50,6 +50,7 @@ const Navbar = () => {
             </div>
           </div>
         </div>
+
         <div className={`${isMobileMenuOpen ? 'block' : 'hidden'} w-full md:flex md:w-auto md:flex-row md:space-x-8 items-center mt-4 md:mt-0`}>
 
           <Link
@@ -59,7 +60,8 @@ const Navbar = () => {
           >
             Home
           </Link>
-          <div className="relative group">
+
+          <div className="relative">
             <Link
               to="/page"
               className={`font-lato text-sm hover:text-[#6DBE45] ${activeLink === 'pages' ? 'text-[#6DBE45]' : 'text-gray-700'} font-semibold flex items-center`}
@@ -67,12 +69,13 @@ const Navbar = () => {
             >
               Pages <RiArrowDropDownLine className="inline" />
             </Link>
-            <div className="absolute left-0 hidden group-hover:block bg-white shadow-lg mt-2 py-2 rounded">
+            {/* <div className="absolute left-0 hidden group-hover:block bg-white shadow-lg mt-2 py-2 rounded">
               <Link to="#" className="block px-4 py-2 text-gray-700 hover:bg-gray-100">Subpage 1</Link>
               <Link to="#" className="block px-4 py-2 text-gray-700 hover:bg-gray-100">Subpage 2</Link>
-            </div>
+            </div> */}
           </div>
-          <div className="relative group">
+
+          <div className="relative">
             <Link
               to="/service"
               className={`font-lato text-sm hover:text-[#6DBE45] ${activeLink === 'services' ? 'text-[#6DBE45]' : 'text-gray-700'} font-semibold flex items-center`}
@@ -80,12 +83,12 @@ const Navbar = () => {
             >
               Services <RiArrowDropDownLine className="inline" />
             </Link>
-            <div className="absolute left-0 hidden group-hover:block bg-white shadow-lg mt-2 py-2 rounded">
+            {/* <div className="absolute left-0 hidden group-hover:block bg-white shadow-lg mt-2 py-2 rounded">
               <Link to="/service" className="block px-4 py-2 text-gray-700 hover:bg-gray-100">Service 1</Link>
               <Link to="/service" className="block px-4 py-2 text-gray-700 hover:bg-gray-100">Service 2</Link>
-            </div>
+            </div> */}
           </div>
-          <div className="relative group">
+          <div className="relative">
             <Link
               to="/portfolio"
               className={`font-lato text-sm hover:text-[#6DBE45] ${activeLink === 'portfolio' ? 'text-[#6DBE45]' : 'text-gray-700'} font-semibold flex items-center`}
@@ -93,12 +96,13 @@ const Navbar = () => {
             >
               Portfolio <RiArrowDropDownLine className="inline" />
             </Link>
-            <div className="absolute left-0 hidden group-hover:block bg-white shadow-lg mt-2 py-2 rounded">
+            {/* <div className="absolute left-0 hidden group-hover:block bg-white shadow-lg mt-2 py-2 rounded">
               <Link to="/portfolio" className="block px-4 py-2 text-gray-700 hover:bg-gray-100">Project 1</Link>
               <Link to="/portfolio" className="block px-4 py-2 text-gray-700 hover:bg-gray-100">Project 2</Link>
-            </div>
+            </div> */}
           </div>
-          <div className="relative group">
+
+          <div className="relative">
             <Link
               to="/blog"
               className={`font-lato text-sm hover:text-[#6DBE45] ${activeLink === 'blog' ? 'text-[#6DBE45]' : 'text-gray-700'} font-semibold flex items-center`}
@@ -106,12 +110,13 @@ const Navbar = () => {
             >
               Blog <RiArrowDropDownLine className="inline" />
             </Link>
-            <div className="absolute left-0 hidden group-hover:block bg-white shadow-lg mt-2 py-2 rounded">
+            {/* <div className="absolute left-0 hidden group-hover:block bg-white shadow-lg mt-2 py-2 rounded">
               <Link to="/blog" className="block px-4 py-2 text-gray-700 hover:bg-gray-100">Blog Post 1</Link>
               <Link to="/blog" className="block px-4 py-2 text-gray-700 hover:bg-gray-100">Blog Post 2</Link>
-            </div>
+            </div> */}
           </div>
-          <div className="relative group">
+
+          <div className="relative">
             <Link
               to="/shop"
               className={`font-lato text-sm hover:text-[#6DBE45] ${activeLink === 'shop' ? 'text-[#6DBE45]' : 'text-gray-700'} font-semibold flex items-center`}
@@ -119,12 +124,13 @@ const Navbar = () => {
             >
               Shop <RiArrowDropDownLine className="inline" />
             </Link>
-            <div className="absolute left-0 hidden group-hover:block bg-white shadow-lg mt-2 py-2 rounded">
+            {/* <div className="absolute left-0 hidden group-hover:block bg-white shadow-lg mt-2 py-2 rounded">
               <Link to="/shop" className="block px-4 py-2 text-gray-700 hover:bg-gray-100">Product 1</Link>
               <Link to="/shop" className="block px-4 py-2 text-gray-700 hover:bg-gray-100">Product 2</Link>
-            </div>
+            </div> */}
           </div>
         </div>
+
         <div className="flex space-x-4 items-center justify-end w-full md:w-auto md:mt-0 hidden md:flex">
           <div className="flex items-center justify-center bg-gray-100 rounded-full w-8 h-8">
             <Link to="#" className="text-gray-700 hover:text-[#6DBE45]">

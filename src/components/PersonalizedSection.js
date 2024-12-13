@@ -1,20 +1,21 @@
 import React from "react";
 import { MdOutlinePhoneInTalk } from "react-icons/md";
+import LazyLoader from "./LazyLoader"; 
 
 const PersonalizedSection = () => {
     return (
         <div className="custom-padding ">
             <div className="custom-padding-top flex flex-col md:flex-row items-center md:items-start md:justify-between space-y-6 md:space-y-0 bg-white">
-                <div className="w-full md:w-4/12 flex">
-                    <img
+                <div className="w-full md:w-5/12 ">
+                    <LazyLoader
                         src={require('../../src/assets/images/Group 1000005959.png')}
                         alt="Personalized Illustration"
-                        className="w-full max-w-md rounded-lg"
+                        placeholder="#f0f0f0"
+                        className=""
                     />
                 </div>
-
                 <div className="w-full md:w-8/12 text-center md:text-left md:pl-6">
-                    <h2 className="custom-padding-bottom text-xl md:text-xl font-bold font-roboto">
+                    <h2 className="custom-padding-bottom text-[#2b343b] text-xl md:text-2xl font-bold font-roboto">
                         Your Personalized Path to Wellness
                     </h2>
                     <p className="custom-padding-bottom font-lato text-[#000000] text-md">
@@ -34,12 +35,13 @@ const PersonalizedSection = () => {
             </div>
 
             <div className="custom-padding-top flex flex-col md:flex-row items-center md:items-start md:justify-between space-y-6 md:space-y-0 bg-white">
-                <div className=" w-full  text-center md:text-left">
-                    <h2 className="custom-padding-bottom text-xl md:text-xl font-bold font-lato">
+                <div className="   text-center md:text-left">
+                    <h2 className="custom-padding-bottom text-xl text-[#2b343b] md:text-2xl font-bold font-lato">
                         Your Story Starts Here
                     </h2>
                     <p className="custom-padding-bottom font-lato text-[#000000] text-md">
-                        We understand that change can feel challenging, but we also know that when you have the right support and guidance, every step feels easier                    </p>
+                        We understand that change can feel challenging, but we also know that when you have the right support and guidance, every step feels easier
+                    </p>
                     <p className="custom-padding-bottom font-lato text-[#000000] text-md">
                         <span className="text-[#7c517e]">Your health is personal</span> —so why should your nutrition be any different?
                     </p>
@@ -73,20 +75,21 @@ const PersonalizedSection = () => {
                     </div>
                     <div className="flex items-center space-x-4 mt-8">
                         <div className="bg-[#7C517E] p-3 rounded-full text-white">
-                            <MdOutlinePhoneInTalk className="w-4 h-4" />
+                            <MdOutlinePhoneInTalk className="w-5 h-5" />
                         </div>
 
                         <div>
-                            <p className="text-sm text-[#282828]">We grow with love</p>
+                            <p className="text-sm text-[#434343] font-medium">We grow with love</p>
                             <h3 className="text-lg font-semibold text-[#303030]">Our experts give best health tips</h3>
                         </div>
                     </div>
                 </div>
-                <div className="w-full md:w-1/2 flex">
-                    <img
+                <div className="">
+                    <LazyLoader
                         src={require('../../src/assets/images/Group 1000005944.png')}
                         alt="Balanced Health Illustration"
-                        className="w-full max-w-md h-auto md:h-[380px] rounded-lg"
+                        placeholder="#f0f0f0"
+                        className="rounded-lg"
                     />
                 </div>
             </div>

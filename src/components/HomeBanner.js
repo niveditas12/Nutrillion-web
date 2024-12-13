@@ -168,13 +168,13 @@ const HomeBanner = () => {
                         <h3 className={`custom-padding-bottom text-xl font-semibold text-gray-800 font-lato ${expertFade ? 'fade' : ''}`}>
                             Meet our <span className="text-purple-500">passionate experts</span>
                         </h3>
-                        <p className="custom-padding-bottom text-sm font-barlow">
+                        <p className="custom-padding-bottom text-md font-barlow">
                             <span className="text-[#555555] ">We strive to build a healthy you</span><br />
                             <span className="text-[#8c678e]">Qualified Nutrigenomic experts & Dietician.</span>
                         </p>
                         <button className="bg-gradient-to-r from-[#1E88E5] to-[#1565C0] text-white font-semibold text-sm px-4 py-2 rounded transform transition-all duration-300 ease-in-out hover:scale-110 hover:shadow-2xl hover:opacity-90 active:scale-95 mb-4 sm:mb-0">
-    Talk to Now
-</button>
+                            Talk to Now
+                        </button>
 
                     </div>
 
