@@ -1,141 +1,271 @@
 .custom-container {
-    width: 100%;
-    padding-left: 2rem;
-    padding-right: 2rem;
+  width: 100%;
+  padding-left: 2rem;
+  padding-right: 2rem;
 }
 
 .custom-containers {
-    padding-left: 2rem;
-    padding-right: 2rem;
+  padding-left: 2rem;
+  padding-right: 2rem;
 }
 
 .custom-container1 {
-    padding-left: 7rem;
-    padding-right: 7rem;
+  padding-left: 7rem;
+  padding-right: 7rem;
 }
 
 .custom-container-Text {
-    padding-left: 6rem;
-    padding-right: 6rem;
+  padding-left: 6rem;
+  padding-right: 6rem;
 }
 
 .custom-container-Text1 {
-    padding-left: 4rem;
-    padding-right: 4rem;
+  padding-left: 4rem;
+  padding-right: 4rem;
 }
 
 .custom-Texts {
-    padding-left: 0rem;
-    padding-right: 2rem;
+  padding-left: 0rem;
+  padding-right: 2rem;
 }
 
 .custom-space {
-    padding-bottom: 3rem;
+  padding-bottom: 3rem;
 }
 
 .custom-space-conatiner {
-    padding-top: 3rem;
+  padding-top: 3rem;
 }
 
 .common-padding-bottom {
-    padding-bottom: 2rem;
+  padding-bottom: 2rem;
 }
 
 .common-margin-bottom {
-    margin-bottom: 2rem;
+  margin-bottom: 2rem;
 }
 
 .custom-container-text-top {
-    padding-top: 2rem;
+  padding-top: 2rem;
 
 }
 
 .custom-text-space {
-    padding-bottom: 1rem;
+  padding-bottom: 1rem;
 }
+
 .custom-text-spaces {
-    padding-bottom: 0.5rem;
+  padding-bottom: 0.5rem;
 
 }
+
 /* .main-padding-mobile {
     padding-left: 1.5rem;
     padding-right: 1.5rem;
 } */
-.main-padding-mobiles{
-    padding-left: 1.5rem;
+.main-padding-mobiles {
+  padding-left: 1.5rem;
 }
-.main-padding-mobiless{
-    padding-right: 1.5rem;
+
+.main-padding-mobiless {
+  padding-right: 1.5rem;
 }
+
 @media (max-width: 768px) {
   .main-padding-mobile {
     padding-left: 1.5rem;
     padding-right: 1.5rem;
-    }
-}
-
-/* Apply default padding for larger screens (web/tablets) */
-@media (min-width: 769px) {
-  .main-padding-mobile {
   }
 }
 
-.main-padding-tablet{
-    padding-left: 1.5rem;
-    padding-right: 1.5rem;
+@media (min-width: 769px) {
+  .main-padding-mobile {}
 }
+
+.main-padding-tablet {
+  padding-left: 1.5rem;
+  padding-right: 1.5rem;
+}
+
 .font-poppins {
-    font-family: 'Poppins', sans-serif;
+  font-family: 'Poppins', sans-serif;
 }
 
 .font-lato {
-    font-family: 'Lato', sans-serif;
+  font-family: 'Lato', sans-serif;
 }
+
 .font-libre {
   font-family: 'Libre Baskerville', serif;
 }
 
 .font-prata {
-    font-family: 'Prata', serif;
+  font-family: 'Prata', serif;
 }
 
 .font-barlow {
-    font-family: 'Barlow', sans-serif;
+  font-family: 'Barlow', sans-serif;
 }
+
 .font-roboto {
   font-family: 'Roboto', sans-serif;
 }
+
 .fade {
-    opacity: 0;
-    transition: opacity 1s ease-in-out;
+  opacity: 0;
+  transition: opacity 1s ease-in-out;
 }
 
 .fade-enter-active,
 .fade-leave-active {
-    opacity: 1;
+  opacity: 1;
 }
 
 .carousel-image {
-    transition: opacity 1s ease-in-out;
+  transition: opacity 1s ease-in-out;
+}
+
+.br-10 {
+  border-radius: 1rem;
+}
+
+.br-tr-10 {
+  border-top-right-radius: 1rem;
+}
+
+.br-br-10 {
+  border-bottom-right-radius: 1rem;
+}
+
+.pl-15 {
+  padding-left: 1.5rem;
+}
+
+.py-4 {
+  padding-top: 1rem;
+  padding-bottom: 1rem;
+}
+
+.pt-80 {
+  padding-top: 4rem !important;
+}
+
+.pb-80 {
+  padding-bottom: 4rem !important;
+}
+
+.text-h2 {
+  font-size: 1.5rem;
+}
+
+.text-p {
+  font-size: 1.3rem;
+}
+
+.background-image {
+  background-image: url('../../assets/images/personalizesapproach.png'); 
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover; 
+  position: relative;
+}
+@media (max-width: 767px) {
+.background-image {
+  background-color: #569522;
+  background-image: none;
+}
+}
+@media (max-width: 767px) {
+  .text-h2 {
+    font-size: 1.2rem;
+    text-align: left;
+  }
+
+  .text-p {
+    font-size: 1rem;
+    text-align: left;
+  }
+  .text-h2-center{
+    font-size: 1.2rem;
+    text-align: center;
+  }
+  .text-p-center{
+    font-size: 1rem;
+    text-align: center;
+  }
+}
+
+@media (min-width: 768px) and (max-width: 1080px) {
+  .text-h2 {
+    font-size: 1.3rem;
+  }
+  .text-p {
+    font-size: 1.0rem;
+  }
+  .text-h2-center{
+    font-size: 1.3rem;
+    text-align: center;
+  }
+  .text-p-center{
+    font-size: 1rem;
+    text-align: center;
+  }
+}
+
+@media (min-width: 1081px) and (max-width: 1279px) {
+  .text-h2 {
+    font-size: 1.5rem;
+  }
+
+  .text-p {
+    font-size: 1.3rem;
+  }
+}
+
+@media (min-width: 1280px) and (max-width: 1380px) {
+  .text-h2 {
+    font-size: 1.3rem;
+  }
+
+  .text-p {
+    font-size: 1.1rem;
+    
+  }
+}
+
+@media (min-width: 1441px) and (max-width: 1920px) {
+  .text-h2 {
+    font-size: 1.5rem;
+  }
+
+  .text-p {
+    font-size: 1.3rem;
+  }
 }
 
 .custom-padding {
-    padding-top: 0.25rem;  
-    padding-bottom: 0.25rem;  
-    padding-left: 0rem; 
-    padding-right: 0rem; 
-  }
-  
- /* Custom Padding for Smaller Screens */
+  padding-top: 0.25rem;
+  padding-bottom: 0.25rem;
+  padding-left: 0rem;
+  padding-right: 0rem;
+}
+
+
+.mini-card {
+  padding-left: 1.5rem;
+  padding-right: 1.5rem;
+}
+
+/* Custom Padding for Smaller Screens */
 .custom-padding {
-  padding-left: 5%; 
-  padding-right: 5%; 
+  padding-left: 5%;
+  padding-right: 5%;
 }
 
 /* Mobile (up to 767px) */
 @media (max-width: 767px) {
   .custom-padding {
-    padding-left: 8%; 
+    padding-left: 8%;
     padding-right: 8%;
   }
 
@@ -148,36 +278,36 @@
 /* Tablet (768px to 1080px) */
 @media (min-width: 768px) and (max-width: 1080px) {
   .custom-padding {
-    padding-left: 6%; 
+    padding-left: 6%;
     padding-right: 6%;
   }
 
   .custom-padding-bottom {
-    padding-bottom: 1rem; 
+    padding-bottom: 1rem;
   }
 }
 
 /* Laptop Mini (1081px to 1279px) */
 @media (min-width: 1081px) and (max-width: 1279px) {
   .custom-padding {
-    padding-left: 4%; 
+    padding-left: 4%;
     padding-right: 4%;
   }
 
   .custom-padding-bottom {
-    padding-bottom: 1.5rem; 
+    padding-bottom: 1.5rem;
   }
 }
 
 /* Laptop Large (1280px to 1380px) */
 @media (min-width: 1280px) and (max-width: 1380px) {
   .custom-padding {
-    padding-left: 3%; 
+    padding-left: 3%;
     padding-right: 3%;
   }
 
   .custom-padding-bottom {
-    padding-bottom: 2rem; 
+    padding-bottom: 2rem;
   }
 }
 
@@ -189,7 +319,7 @@
   }
 
   .custom-padding-bottom {
-    padding-bottom: 2.5rem; 
+    padding-bottom: 2.5rem;
   }
 }
 
@@ -200,8 +330,13 @@
     padding-right: 2%;
   }
 
+  .custom-padding-xlscreen {
+    padding-left: 15%;
+    padding-right: 15%;
+  }
+
   .custom-padding-bottom {
-    padding-bottom: 3rem;
+    padding-bottom: 4rem;
   }
 }
 
@@ -212,47 +347,52 @@
 
 /* Common Padding for Top */
 .custom-padding-top {
-  padding-top: 0.25rem; 
+  padding-top: 0.25rem;
 }
 
 /* Mobile (up to 767px) */
 @media (max-width: 767px) {
   .custom-padding-top {
-    padding-top: 1rem;  
+    padding-top: 1rem;
   }
 }
 
 /* Tablet (768px to 1080px) */
 @media (min-width: 768px) and (max-width: 1080px) {
   .custom-padding-top {
-    padding-top: 1.5rem;  
+    padding-top: 1.5rem;
   }
 }
 
 /* Laptop Mini (1081px to 1279px) */
 @media (min-width: 1081px) and (max-width: 1279px) {
   .custom-padding-top {
-    padding-top: 2rem;  
+    padding-top: 2rem;
   }
 }
 
 /* Laptop Large (1280px to 1380px) */
 @media (min-width: 1280px) and (max-width: 1380px) {
   .custom-padding-top {
-    padding-top: 2.5rem;  
+    padding-top: 2.5rem;
   }
 }
 
 /* Desktop (1381px to 1440px) */
 @media (min-width: 1381px) and (max-width: 1440px) {
   .custom-padding-top {
-    padding-top: 3rem;  
+    padding-top: 3rem;
   }
 }
 
 /* Large Desktop (1441px to 1920px) */
 @media (min-width: 1441px) and (max-width: 1920px) {
   .custom-padding-top {
-    padding-top: 3.5rem;  
+    padding-top: 4rem;
+  }
+
+  .xl-screen-padding {
+    padding-left: 20%;
+    padding-right: 20%;
   }
 }

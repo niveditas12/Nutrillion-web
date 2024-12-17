@@ -3,10 +3,10 @@ import LazyLoader from './LazyLoader';
 
 const AppointmentForm = () => {
   return (
-    <section className="custom-padding custom-padding-top flex flex-col md:flex-row items-center bg-white mx-auto px-4 sm:px-8">
+    <section className="custom-padding xl-screen-padding pt-80 pb-80 flex flex-col md:flex-row items-center bg-white mx-auto">
       <div className="flex-grow w-full md:w-5/12">
         <LazyLoader
-          src={require('../../src/assets/images/Appointment.png')}
+          src={require('../../src/assets/images/appoinment.png')}
           alt="Appointment"
           placeholder="#f0f0f0"
           className="w-full md:w-full"
@@ -106,7 +106,7 @@ const AppointmentForm = () => {
             <textarea
               id="comments"
               placeholder="Enter your comments"
-              className="w-full p-2 border border-gray-300 rounded h-20 focus:border-[#1E88E5] focus:outline-none font-lato"
+              className="w-full p-2 border border-gray-300 rounded focus:border-[#1E88E5] focus:outline-none font-lato"
             />
           </div>
           <button type="submit" className="w-full bg-gradient-to-r from-[#1E88E5] to-[#1565C0] text-white py-2 rounded mt-4 font-roboto transform transition-all duration-300 ease-in-out hover:scale-105 hover:shadow-lg hover:opacity-95 active:scale-98">

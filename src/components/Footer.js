@@ -10,29 +10,27 @@ const Footer = () => {
     return (
         <>
 
-            <div className="relative custom-padding-top ">
+            <div className="relative custom-padding-top">
                 <img
-                    src={require('../../src/assets/images/Last Banner copy.png')}
+                    src={require('../../src/assets/images/lastbanner.png')}
                     alt="Background Image"
-                    className="w-full h-[180px] sm:h-[250px] md:h-[380px]"
+                    className="w-full"
                 />
-                <div className=" custom-padding absolute inset-0 flex items-center ">
+                <div className="custom-padding xl-screen-padding absolute inset-0 flex items-center">
                     <div className="text-left text-[#2B343B] max-w-lg">
-                        <h2 className="text-xl sm:text-lg md:text-3xl font-bold font-roboto custom-text-space">
+                        <h2 className="text-h2 sm:text-lg md:text-3xl font-bold font-roboto custom-text-space">
                             We don’t just
                             <span className="block sm:inline"> address the problem</span>
                         </h2>
-                        <p className="text-lg sm:text-sm md:text-lg font-lato">
+                        <p className="text-p font-lato hidden sm:block">
                             We uncover its
                             <span className="text-[#8b668d]"> root cause</span>
-                            <span className="block sm:inline text-[#8b668d]"> and deliver personalized </span>
-                            <span className="block sm:inline text-[#8b668d]">solutions.</span>
+                            <span className="block sm:inline text-[#8b668d]"> and deliver personalized solutions.</span>
                         </p>
-
                     </div>
                 </div>
             </div>
-            <footer className="custom-padding custom-padding-top custom-container-text-top bg-gray-100">
+            <footer className="custom-padding xl-screen-padding custom-padding-top custom-container-text-top bg-gray-100">
                 <div className="custom-space mx-auto grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-6 sm:gap-8 w-full">
                     <div>
                         <h5 className="font-bold text-lg mb-4 font-lato">Know Us</h5>
@@ -67,31 +65,31 @@ const Footer = () => {
                     <div>
                         <h5 className="font-bold text-lg mb-4 font-lato">Social Links</h5>
                         <ul className="space-y-2 text-gray-600 text-sm font-roboto">
-                            <li className="flex space-x-4 md:p-2 pb-3 lg:bg-white">
+                            <li className="flex space-x-4  pb-3 ">
                                 <a href="#" className="text-blue-600 hover:text-blue-800">
                                     <GrFacebookOption className="text-lg" />
                                 </a>
                                 <a href="#" className="text-pink-600 hover:text-pink-800">
                                     <FaInstagram className="text-lg" />
                                 </a>
-                                <a href="#" className="text-blue-400 hover:text-blue-600">
+                                {/* <a href="#" className="text-blue-400 hover:text-blue-600">
                                     <IoLogoTwitter className="text-lg" />
-                                </a>
+                                </a> */}
                                 <a href="#" className="text-blue-700 hover:text-blue-900">
                                     <FaLinkedinIn className="text-lg" />
                                 </a>
                                 <a href="#" className="text-red-600 hover:text-red-800">
                                     <FaYoutube className="text-lg" />
                                 </a>
-                                <a href="#" className="text-blue-700 hover:text-blue-900">
+                                {/* <a href="#" className="text-blue-700 hover:text-blue-900">
                                     <TiSocialPinterest className="text-lg" />
-                                </a>
+                                </a> */}
                             </li>
                             <p className="text-[#969696] mb-4 text-lg sm:text-sm font-roboto">Want Daily dose of health??</p>
                         </ul>
                     </div>
                     <div>
-                        <h5 className="font-bold text-lg mb-4 ml-2 font-lato">Download All</h5>
+                        <h5 className="font-bold text-lg mb-4  font-lato">Download All</h5>
                         <div className="flex flex-row md:flex-col space-y-0 md:space-y-3">
                             <a href="#" target="_blank" rel="noopener noreferrer">
                                 <img
@@ -153,7 +151,7 @@ const Footer = () => {
                 </div>
 
                 <hr className="border-gray-300" />
-                <div className="bg-gray-100 text-center py-8">
+                <div className="bg-gray-100 text-center py-4">
                     <p className="text-[#2B343B] text-lg sm:text-sm font-lato">
                         India’s only LegitScript and ISO/IEC 27001:2022 certified online healthcare platform
                     </p>

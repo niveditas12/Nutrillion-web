@@ -11,7 +11,7 @@ import '../../src/assets/css/style.css';
 const HeaderSection = () => {
     return (
         <>
-            <header className="custom-padding bg-[#1e2a38] text-white flex justify-between items-center  hidden md:flex sm:flex">
+            <header className="custom-padding xl-screen-padding bg-[#1e2a38] text-white flex justify-between items-center  hidden md:flex sm:flex">
                 <div className="flex flex-wrap md:flex-nowrap items-center space-x-4 justify-center md:justify-start w-full md:w-auto">
                     <div className="flex items-center space-x-1">
                         <span className="text-[#6DBE45]"><ImLocation /></span>

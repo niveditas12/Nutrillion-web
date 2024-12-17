@@ -1,9 +1,9 @@
 import React, { useState, useEffect } from 'react';
 import { FaHeadphonesSimple } from "react-icons/fa6";
-import MainBannerImage1 from '../../src/assets/images/imagess.png';
-import MainBannerImage2 from '../../src/assets/images/Main Banner 1.webp';
-import MainBannerImage3 from '../../src/assets/images/image (1).png';
-import MainBannerImage4 from '../../src/assets/images/image (2).png';
+import MainBannerImage1 from '../../src/assets/images/banner1.png';
+import MainBannerImage2 from '../../src/assets/images/banner2.webp';
+import MainBannerImage3 from '../../src/assets/images/banner3.png';
+import MainBannerImage4 from '../../src/assets/images/banner4.png';
 import '../../src/assets/css/style.css';
 import CustomLine from './CustomLine';
 
@@ -19,22 +19,22 @@ const HomeBanner = () => {
     const [carouselFade, setCarouselFade] = useState(false);
     const carouselItems = [
         {
-            image: require('../../src/assets/images/Main Banner 1.webp'),
+            image: require('../../src/assets/images/banner1.png'),
             title: "Personalized Nutrition Plans",
             description: "Nutrition plans customized for your health needs.",
         },
         {
-            image: require('../../src/assets/images/Main Banner 2.webp'),
+            image: require('../../src/assets/images/banner2.webp'),
             title: "Advanced Supplements",
             description: "High-quality supplements tailored to your body.",
         },
         {
-            image: require('../../src/assets/images/Main Banner 3.webp'),
+            image: require('../../src/assets/images/banner3.png'),
             title: "Expert Health Advice",
             description: "Get expert guidance on your health journey.",
         },
         {
-            image: require('../../src/assets/images/Main Banner 2.webp'),
+            image: require('../../src/assets/images/banner4.png'),
             title: "Nutrition Counseling",
             description: "Tailored advice to achieve your health goals.",
         },
@@ -79,7 +79,7 @@ const HomeBanner = () => {
                         src={images[currentIndex]}
                         alt="Slide"
                     />
-                    <div className="custom-padding absolute inset-0 flex flex-col justify-center text-left text-white">
+                    <div className="custom-padding xl-screen-padding absolute inset-0 flex flex-col justify-center text-left text-white">
                         {currentIndex === 0 ? (
                             <>
                                 <p className="custom-padding-bottom text-[#7C517E] text-xs sm:text-sm font-lato block sm:flex items-center">
@@ -144,12 +144,12 @@ const HomeBanner = () => {
                     </div>
                 </div>
             </section>
-            <section className="main-padding-mobile custom-padding-bottom md:px-10 grid grid-cols-1 md:grid-cols-12 gap-4 mx-auto z-10 relative mt-6 lg:mt-[-14vh]">
-                <div className="md:col-span-4 bg-purple-900 text-white rounded-t-lg rounded-b-none relative overflow-hidden p-4">
+            <section className="main-padding-mobile 2xl:custom-padding-xlscreen xl-screen-padding  custom-padding-bottom md:px-10 grid grid-cols-1 md:grid-cols-12 gap-4 mx-auto z-10 relative mt-6 lg:mt-[-14vh]">
+                <div className="md:col-span-4 bg-purple-900 text-white rounded-t-lg rounded-b-none relative overflow-hidden p-4 br-10 ">
                     <img
                         src={require('../../src/assets/images/image_Purple.png')}
                         alt="Call Background"
-                        className="absolute inset-0 w-full h-full object-cover"
+                        className="absolute inset-0 w-full h-full object-cover "
                     />
                     <div className="relative z-10 flex flex-col items-center justify-center h-full text-center">
                         <div className="flex items-center mt-0 justify-center">
@@ -163,27 +163,25 @@ const HomeBanner = () => {
                         </button>
                     </div>
                 </div>
-                <div className="custom-padding md:col-span-8 bg-white rounded-lg shadow-lg flex flex-col md:flex-row items-center relative p-4 sm:p-0 md:p-0 lg:p-0 xl:p-0 2xl:p-0">
-                    <div className="flex-1 text-left md:text-left">
-                        <h3 className={`custom-padding-bottom text-xl font-semibold text-gray-800 font-lato ${expertFade ? 'fade' : ''}`}>
+                <div className="md:col-span-8 pl-15 bg-white rounded-lg shadow-lg flex flex-col md:flex-row relative p-4 sm:p-0 md:p-0 lg:p-0 xl:p-0 2xl:p-0">
+                    <div className="flex-1 pt-80 pb-80">
+                        <h3 className={`custom-padding-bottom text-h2 font-semibold text-gray-800 font-lato ${expertFade ? 'fade' : ''}`}>
                             Meet our <span className="text-purple-500">passionate experts</span>
                         </h3>
-                        <p className="custom-padding-bottom text-md font-barlow">
-                            <span className="text-[#555555] ">We strive to build a healthy you</span><br />
-                            <span className="text-[#8c678e]">Qualified Nutrigenomic experts & Dietician.</span>
+                        <p className="custom-padding-bottom font-barlow">
+                            <span className="text-[#555555] text-p">We strive to build a healthy you</span><br />
+                            <span className="text-[#8c678e] text-p">Qualified Nutrigenomic experts & Dietician.</span>
                         </p>
                         <button className="bg-gradient-to-r from-[#1E88E5] to-[#1565C0] text-white font-semibold text-sm px-4 py-2 rounded transform transition-all duration-300 ease-in-out hover:scale-110 hover:shadow-2xl hover:opacity-90 active:scale-95 mb-4 sm:mb-0">
                             Talk to Now
                         </button>
-
                     </div>
-
-                    <div className="flex-1 md:mt-0 md:ml-0  relative hidden md:block">
-                        <div className="relative w-full max-w-[85%] mx-auto">
+                    <div className="flex-1 md:mt-0 md:ml-0 relative mt-4 md:mt-0">
+                        <div className="relative">
                             <img
-                                src={require('../../src/assets/images/Experts.webp')}
+                                src={require('../../src/assets/images/expert.webp')}
                                 alt="Appointment"
-                                className="h-64 w-full object-cover md:max-w-full"
+                                className="h-72 w-full object-cover rounded-none md:rounded-lg"
                             />
                         </div>
                     </div>

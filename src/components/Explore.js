@@ -3,7 +3,7 @@ import { FaArrowUp, FaArrowDown } from "react-icons/fa";
 import LazyLoader from "./LazyLoader";
 
 function Explore() {
-    const [activeIndex, setActiveIndex] = useState(0);
+    const [activeIndex, setActiveIndex] = useState(1);
 
     const toggleAccordion = (index) => {
         setActiveIndex(index === activeIndex ? null : index);
@@ -17,8 +17,8 @@ function Explore() {
     };
 
     return (
-        <div className="custom-padding-top custom-padding-bottom">
-            <div className="custom-padding grid grid-cols-1 md:grid-cols-2 md:gap-16 gap-8 items-center">
+        <div className="pt-80 pb-80">
+            <div className="custom-padding xl-screen-padding grid grid-cols-1 md:grid-cols-2 md:gap-16 gap-8 items-center">
                 <div className="flex justify-center">
                     <LazyLoader
                         src={require('../../src/assets/images/Infographic.webp')}
@@ -28,7 +28,7 @@ function Explore() {
                     />
                 </div>
                 <div>
-                    <h2 className="text-2xl md:text-3xl font-bold mb-5 text-[#2b343b]">How It Works</h2>
+                    <h2 className="text-h2 font-bold mb-5 text-[#2b343b]">How It Works</h2>
                     <div className="space-y-4">
                         <div
                             className="border rounded-lg overflow-hidden"
@@ -42,7 +42,7 @@ function Explore() {
                                 {activeIndex === 1 ? <FaArrowUp /> : <FaArrowDown />}
                             </div>
                             {activeIndex === 1 && (
-                                <div className="bg-[#f1f1f1] px-4 py-3 text-[#000000]">
+                                <div className="bg-[#f1f1f1] px-4 py-3 text-[#000000] text-p">
                                     Your journey begins with understanding who you are. With a few simple steps, we gather insights about your health, lifestyle, and preferences to paint a complete picture of you.
                                 </div>
                             )}
@@ -59,7 +59,7 @@ function Explore() {
                                 {activeIndex === 2 ? <FaArrowUp /> : <FaArrowDown />}
                             </div>
                             {activeIndex === 2 && (
-                                <div className="bg-gray-100 px-4 py-3 text-gray-700">
+                                <div className="bg-gray-100 px-4 py-3 text-[#000000] text-p">
                                     We provide personalized recommendations based on your unique data.
                                 </div>
                             )}
@@ -76,7 +76,7 @@ function Explore() {
                                 {activeIndex === 3 ? <FaArrowUp /> : <FaArrowDown />}
                             </div>
                             {activeIndex === 3 && (
-                                <div className="bg-gray-100 px-4 py-3 text-gray-700">
+                                <div className="bg-gray-100 px-4 py-3 text-[#000000] text-p">
                                     Nourish your body with scientifically-backed insights.
                                 </div>
                             )}
@@ -93,7 +93,7 @@ function Explore() {
                                 {activeIndex === 4 ? <FaArrowUp /> : <FaArrowDown />}
                             </div>
                             {activeIndex === 4 && (
-                                <div className="bg-gray-100 px-4 py-3 text-gray-700">
+                                <div className="bg-gray-100 px-4 py-3 text-[#000000] text-p">
                                     Thrive with sustainable changes that improve your well-being.
                                 </div>
                             )}

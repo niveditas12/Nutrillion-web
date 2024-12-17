@@ -3,7 +3,7 @@ import LazyLoader from "./LazyLoader";
 
 function Certification() {
   return (
-    <div className="custom-padding-top bg-[#f8f9fa] w-full">
+    <div className="pt-80 pb-80 bg-[#f8f9fa] w-full">
       <div className="text-center max-w-full mb-8 px-5">
         <p className="text-[#f3875b] text-sm font-semibold uppercase font-lato">
           Loved by 200,000+ Students
@@ -17,9 +17,9 @@ function Certification() {
         </p>
       </div>
 
-      <div className="custom-padding grid grid-cols-1 md:grid-cols-3 gap-6 w-full mb-10 px-0">
+      <div className="custom-padding xl-screen-padding grid grid-cols-1 md:grid-cols-3 gap-6 w-full mb-10 px-0">
         <div className="shadow-lg rounded-lg p-5 flex flex-col items-center">
-          <div className="w-45 h-45 rounded-lg mb-4">
+          <div className="w-45 rounded-lg mb-4">
             <LazyLoader
               src={require('../../src/assets/images/newCertificate.webp')}
               alt="Certificate"
@@ -31,7 +31,7 @@ function Certification() {
         </div>
 
         <div className=" shadow-lg rounded-lg p-5 flex flex-col items-center">
-          <div className="w-45 h-45  rounded-lg mb-4">
+          <div className="  rounded-lg mb-4">
             <LazyLoader
               src={require('../../src/assets/images/newCertificate.webp')}
               alt="Certificate"
@@ -43,7 +43,7 @@ function Certification() {
         </div>
 
         <div className=" shadow-lg rounded-lg p-5 flex flex-col items-center">
-          <div className="w-45 h-45  rounded-lg mb-4">
+          <div className="  rounded-lg mb-4">
             <LazyLoader
               src={require('../../src/assets/images/newCertificate.webp')}
               alt="Certificate"
