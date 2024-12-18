@@ -1,43 +1,39 @@
-import React from 'react';
+import React from "react";
+import { FaPersonRunning } from "react-icons/fa6";
 
-const Loader = ({
-  size = 12,  
-  margin = 2,
-  color = "#6dbe45",  
-  loading = true,
-  cssOverride = {},
-  speedMultiplier = 1,
-  width = "auto",
-}) => {
-
-  const delay = (i) => `${(i * 100) / speedMultiplier}ms`;
-
+const Loader = ({ size = 500, color = "#6dbe45", loading = true, cssOverride = {} }) => {
   if (!loading) {
     return null;
   }
+
+  const iconSize = size * 5; 
 
   return (
     <div
       className="flex justify-center items-center min-h-screen bg-gray-100"
       style={cssOverride}
     >
-      <div className="grid grid-cols-3 gap-4" style={{ margin }}>
-        {[...Array(9)].map((_, i) => (
-          <div
-            key={i}
-            className="rounded-full"
-            style={{
-              width: typeof size === 'number' ? `${size}px` : size,
-              height: typeof size === 'number' ? `${size}px` : size,
-              backgroundColor: color,
-              animationDelay: delay(i),
-              animationName: 'bounceScale',  
-              animationDuration: '1.2s', 
-              animationIterationCount: 'infinite',
-            }}
-          ></div>
-        ))}
+      <div className="relative" style={{ width: size, height: size }}>
+        <FaPersonRunning
+          style={{
+            color: color,
+            position: "absolute",
+            animation: "run 1s linear infinite",  
+            fontSize: `${iconSize}px`,
+          }}
+        />
       </div>
+
+      <style>{`
+        @keyframes run {
+          0%, 100% { 
+            transform: translateY(0); 
+          }
+          50% { 
+            transform: translateY(-30px); 
+          }
+        }
+      `}</style>
     </div>
   );
 };

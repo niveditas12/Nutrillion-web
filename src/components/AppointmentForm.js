@@ -76,7 +76,7 @@ const AppointmentForm = () => {
               <input
                 id="time"
                 type="time"
-                className="w-full p-2 border border-gray-300 rounded focus:border-[#1E88E5] focus:outline-none text-sm font-lato"
+                className="w-full p-2 mb-4 border border-gray-300 rounded focus:border-[#1E88E5] focus:outline-none text-sm font-lato"
               />
             </div>
           </div>
@@ -88,7 +88,7 @@ const AppointmentForm = () => {
                 id="email"
                 type="email"
                 placeholder="Enter your email"
-                className="w-full p-2 border border-gray-300 rounded focus:border-[#1E88E5] focus:outline-none text-sm font-lato"
+                className="w-full p-2 border border-gray-300 mb-4 sm:mb-0 rounded focus:border-[#1E88E5] focus:outline-none text-sm font-lato"
               />
             </div>
             <div className="w-full sm:w-1/2">
@@ -109,7 +109,7 @@ const AppointmentForm = () => {
               className="w-full p-2 border border-gray-300 rounded focus:border-[#1E88E5] focus:outline-none font-lato"
             />
           </div>
-          <button type="submit" className="w-full bg-gradient-to-r from-[#1E88E5] to-[#1565C0] text-white py-2 rounded mt-4 font-roboto transform transition-all duration-300 ease-in-out hover:scale-105 hover:shadow-lg hover:opacity-95 active:scale-98">
+          <button type="submit" className="w-full bg-[#bf9b30] text-white py-2 rounded mt-4 font-roboto transform transition-all duration-300 ease-in-out hover:scale-105 hover:shadow-lg hover:opacity-95 active:scale-98">
             Submit
           </button>
         </form>

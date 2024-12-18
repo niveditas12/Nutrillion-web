@@ -34,32 +34,32 @@ const Footer = () => {
                 <div className="custom-space mx-auto grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-6 sm:gap-8 w-full">
                     <div>
                         <h5 className="font-bold text-lg mb-4 font-lato">Know Us</h5>
-                        <ul className="text-[#969696] text-lg sm:text-sm font-roboto grid grid-cols-2 sm:grid-cols-1 gap-2">
-                            <li className="mb-1 inline-block w-fit border-b border-[#969696] sm:border-none">About Us</li>
-                            <li className="mb-1 inline-block w-fit border-b border-[#969696] sm:border-none">Contact Us</li>
-                            <li className="mb-1 inline-block w-fit border-b border-[#969696] sm:border-none">Our Team</li>
-                            <li className="mb-1 inline-block w-fit border-b border-[#969696] sm:border-none">Careers</li>
-                            <li className="mb-1 inline-block w-fit border-b border-[#969696] sm:border-none">Privacy Policy</li>
+                        <ul className="text-[#000000] text-lg sm:text-sm font-roboto grid grid-cols-2 sm:grid-cols-1 gap-2">
+                            <li className="mb-1 inline-block w-fit border-b border-[#000000] sm:border-none">About Us</li>
+                            <li className="mb-1 inline-block w-fit border-b border-[#000000] sm:border-none">Contact Us</li>
+                            <li className="mb-1 inline-block w-fit border-b border-[#000000] sm:border-none">Our Team</li>
+                            <li className="mb-1 inline-block w-fit border-b border-[#000000] sm:border-none">Careers</li>
+                            <li className="mb-1 inline-block w-fit border-b border-[#000000] sm:border-none">Privacy Policy</li>
                         </ul>
                     </div>
                     <div>
                         <h5 className="font-bold text-lg mb-4 font-lato">Know Us</h5>
-                        <ul className="text-[#969696] text-lg sm:text-sm font-roboto grid grid-cols-2 sm:grid-cols-1 gap-2">
-                            <li className="mb-1 inline-block w-fit border-b border-[#969696] sm:border-none">About Us</li>
-                            <li className="mb-1 inline-block w-fit border-b border-[#969696] sm:border-none">Contact Us</li>
-                            <li className="mb-1 inline-block w-fit border-b border-[#969696] sm:border-none">Our Team</li>
-                            <li className="mb-1 inline-block w-fit border-b border-[#969696] sm:border-none">Careers</li>
-                            <li className="mb-1 inline-block w-fit border-b border-[#969696] sm:border-none">Privacy Policy</li>
+                        <ul className="text-[#000000] text-lg sm:text-sm font-roboto grid grid-cols-2 sm:grid-cols-1 gap-2">
+                            <li className="mb-1 inline-block w-fit border-b border-[#000000] sm:border-none">About Us</li>
+                            <li className="mb-1 inline-block w-fit border-b border-[#000000] sm:border-none">Contact Us</li>
+                            <li className="mb-1 inline-block w-fit border-b border-[#000000] sm:border-none">Our Team</li>
+                            <li className="mb-1 inline-block w-fit border-b border-[#000000] sm:border-none">Careers</li>
+                            <li className="mb-1 inline-block w-fit border-b border-[#000000] sm:border-none">Privacy Policy</li>
                         </ul>
                     </div>
                     <div>
                         <h5 className="font-bold text-lg mb-4 font-lato">Know Us</h5>
-                        <ul className="text-[#969696] text-lg sm:text-sm font-roboto grid grid-cols-2 sm:grid-cols-1 gap-2">
-                            <li className="mb-1 inline-block w-fit border-b border-[#969696] sm:border-none">About Us</li>
-                            <li className="mb-1 inline-block w-fit border-b border-[#969696] sm:border-none">Contact Us</li>
-                            <li className="mb-1 inline-block w-fit border-b border-[#969696] sm:border-none">Our Team</li>
-                            <li className="mb-1 inline-block w-fit border-b border-[#969696] sm:border-none">Careers</li>
-                            <li className="mb-1 inline-block w-fit border-b border-[#969696] sm:border-none">Privacy Policy</li>
+                        <ul className="text-[#000000] text-lg sm:text-sm font-roboto grid grid-cols-2 sm:grid-cols-1 gap-2">
+                            <li className="mb-1 inline-block w-fit border-b border-[#000000] sm:border-none">About Us</li>
+                            <li className="mb-1 inline-block w-fit border-b border-[#000000] sm:border-none">Contact Us</li>
+                            <li className="mb-1 inline-block w-fit border-b border-[#000000] sm:border-none">Our Team</li>
+                            <li className="mb-1 inline-block w-fit border-b border-[#000000] sm:border-none">Careers</li>
+                            <li className="mb-1 inline-block w-fit border-b border-[#000000] sm:border-none">Privacy Policy</li>
                         </ul>
                     </div>
                     <div>
@@ -85,7 +85,7 @@ const Footer = () => {
                                     <TiSocialPinterest className="text-lg" />
                                 </a> */}
                             </li>
-                            <p className="text-[#969696] mb-4 text-lg sm:text-sm font-roboto">Want Daily dose of health??</p>
+                            <p className="text-[#000000] mb-4 text-lg sm:text-sm font-roboto">Want Daily dose of health??</p>
                         </ul>
                     </div>
                     <div>
@@ -117,7 +117,7 @@ const Footer = () => {
                         />
                         <div className="text-left mt-2 md:mt-0">
                             <h5 className="font-bold text-lg font-roboto">Amity Innovation Incubator</h5>
-                            <p className="text-[#969696] text-sm sm:text-xs font-lato">
+                            <p className="text-[#000000] text-sm sm:text-xs font-lato">
                                 All products displayed on are procured from verified and licensed pharmacies. All labs listed on the platform are accredited.
                             </p>
                         </div>
@@ -130,7 +130,7 @@ const Footer = () => {
                         />
                         <div className="text-left mt-2 md:mt-0">
                             <h5 className="font-bold text-lg font-roboto">FSSAI</h5>
-                            <p className="text-[#969696] text-sm sm:text-xs font-lato">
+                            <p className="text-[#000000] text-sm sm:text-xs font-lato">
                                 Nutrivison Wellness and Genetics Pvt. Ltd is licensed under the FSS Act, 2006, ensuring that all food business operations adhere to stringent safety and quality standards.
                             </p>
                         </div>
@@ -143,7 +143,7 @@ const Footer = () => {
                         />
                         <div className="text-left mt-2 md:mt-0">
                             <h5 className="font-bold text-lg font-roboto">MSME</h5>
-                            <p className="text-[#969696] text-sm sm:text-xs font-lato">
+                            <p className="text-[#000000] text-sm sm:text-xs font-lato">
                                 All products displayed on are procured from verified and licensed pharmacies. All labs listed on the platform are accredited.
                             </p>
                         </div>

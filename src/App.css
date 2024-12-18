@@ -32,22 +32,115 @@
   from {
     transform: rotate(0deg);
   }
+
   to {
     transform: rotate(360deg);
   }
 }
 
-
-@keyframes bounceScale {
-  0%, 100% {
-    transform: scale(1); 
-    opacity: 1; 
+@keyframes slideInFromLeft {
+  from {
+    transform: translateX(-100%);
+    opacity: 0;
   }
-  50% {
-    transform: scale(1.5); 
-    opacity: 0.5; 
+
+  to {
+    transform: translateX(0);
+    opacity: 1;
   }
 }
+
+.slide-in-left {
+  animation: slideInFromLeft 0.9s ease-in-out forwards;
+}
+
+@keyframes slideInFromLeft {
+  0% {
+    transform: translateX(-100%) translateY(20px);
+    opacity: 0;
+  }
+
+  100% {
+    transform: translateX(0) translateY(0);
+    opacity: 1;
+  }
+}
+
+@keyframes slideInFromRight {
+  0% {
+    transform: translateX(100%) translateY(20px);
+    opacity: 0;
+  }
+
+  100% {
+    transform: translateX(0) translateY(0);
+    opacity: 1;
+  }
+}
+
+.slide-left {
+  animation: slideInFromLeft 0.8s ease-out forwards;
+}
+
+.slide-right {
+  animation: slideInFromRight 0.8s ease-out forwards;
+}
+
+@keyframes zoomInOutAnimation {
+  0% {
+    transform: scale(0.8);
+  }
+
+  50% {
+    transform: scale(1.2);
+  }
+
+  100% {
+    transform: scale(1);
+  }
+}
+
+@keyframes typing {
+  0% {
+    width: 0;
+  }
+  100% {
+    width: 100%;
+  }
+}
+
+@keyframes erase {
+  0% {
+    width: 100%;
+  }
+  100% {
+    width: 0;
+  }
+}
+
+.typewriter-effect {
+  display: inline-block;
+  font-size: 1.5rem; 
+  font-family: 'Roboto', sans-serif; 
+  white-space: nowrap;
+  overflow: hidden;
+  animation: typing 2s steps(30, end) 1, erase 1s steps(30, end) 2s 1 normal forwards, typing 2s steps(30, end) 3s infinite;
+}
+
+@keyframes bounceScale {
+
+  0%,
+  100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+
+  50% {
+    transform: scale(1.5);
+    opacity: 0.5;
+  }
+}
+
 
 .loader {
   display: grid;
@@ -58,8 +151,9 @@
 }
 
 .loader div {
-  animation: bounceScale 1.2s ease-in-out infinite; 
+  animation: bounceScale 1.2s ease-in-out infinite;
 }
+
 .lazy-load-wrapper {
   position: relative;
 }
@@ -70,11 +164,10 @@
   left: 0;
   right: 0;
   bottom: 0;
-  background: #f0f0f0; 
+  background: #f0f0f0;
   transition: opacity 0.5s ease-in-out;
 }
 
 img {
   transition: opacity 0.5s ease-in-out;
 }
-

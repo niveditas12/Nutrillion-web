@@ -163,18 +163,29 @@
 }
 
 .background-image {
-  background-image: url('../../assets/images/personalizesapproach.png'); 
+  background-image: url('../../assets/images/personalizesapproach.png');
   background-repeat: no-repeat;
   background-position: center;
-  background-size: cover; 
+  background-size: cover;
   position: relative;
+  transform: scale(0.5);
+  opacity: 0;
+  transition: transform 1s ease-out, opacity 1s ease-out;
 }
+
+.background-image.zoom-in-out {
+  opacity: 1;
+  animation: zoomInOutAnimation 1s ease-out forwards;
+}
+
+
 @media (max-width: 767px) {
-.background-image {
-  background-color: #569522;
-  background-image: none;
+  .background-image {
+    background-color: #7c517e;
+    background-image: none;
+  }
 }
-}
+
 @media (max-width: 767px) {
   .text-h2 {
     font-size: 1.2rem;
@@ -185,11 +196,13 @@
     font-size: 1rem;
     text-align: left;
   }
-  .text-h2-center{
+
+  .text-h2-center {
     font-size: 1.2rem;
     text-align: center;
   }
-  .text-p-center{
+
+  .text-p-center {
     font-size: 1rem;
     text-align: center;
   }
@@ -199,14 +212,17 @@
   .text-h2 {
     font-size: 1.3rem;
   }
+
   .text-p {
     font-size: 1.0rem;
   }
-  .text-h2-center{
+
+  .text-h2-center {
     font-size: 1.3rem;
     text-align: center;
   }
-  .text-p-center{
+
+  .text-p-center {
     font-size: 1rem;
     text-align: center;
   }
@@ -229,7 +245,7 @@
 
   .text-p {
     font-size: 1.1rem;
-    
+
   }
 }
 

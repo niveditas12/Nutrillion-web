@@ -1,9 +1,12 @@
-import React, { useState } from "react";
+import React, { useState, useRef, useEffect } from "react";
 import { FaArrowUp, FaArrowDown } from "react-icons/fa";
 import LazyLoader from "./LazyLoader";
 
 function Explore() {
     const [activeIndex, setActiveIndex] = useState(1);
+    const [isVisible, setIsVisible] = useState(false);
+
+    const sectionRef = useRef(null);
 
     const toggleAccordion = (index) => {
         setActiveIndex(index === activeIndex ? null : index);
@@ -11,24 +14,58 @@ function Explore() {
 
     const getAccordionStyle = (index) => {
         if (activeIndex === index) {
-            return { backgroundColor: "#7c517e", color: "white" };
+            return { backgroundColor: "#bf9b30", color: "white" };
         }
         return {};
     };
 
+    useEffect(() => {
+        const observer = new IntersectionObserver(
+            (entries) => {
+                entries.forEach((entry) => {
+                    if (entry.isIntersecting) {
+                        setIsVisible(true);
+                    }
+                });
+            },
+            { threshold: 0.5 }
+        );
+
+        if (sectionRef.current) {
+            observer.observe(sectionRef.current);
+        }
+
+        return () => {
+            if (sectionRef.current) {
+                observer.unobserve(sectionRef.current);
+            }
+        };
+    }, []);
+
     return (
         <div className="pt-80 pb-80">
-            <div className="custom-padding xl-screen-padding grid grid-cols-1 md:grid-cols-2 md:gap-16 gap-8 items-center">
-                <div className="flex justify-center">
+            <div
+                ref={sectionRef}
+                className={`custom-padding xl-screen-padding grid grid-cols-1 md:grid-cols-2 md:gap-16 gap-8 items-center ${
+                    isVisible ? "animate-slide-in" : ""
+                }`}
+            >
+                <div
+                    className={`flex justify-center ${
+                        isVisible ? "slide-left" : ""
+                    }`}
+                >
                     <LazyLoader
-                        src={require('../../src/assets/images/Infographic.webp')}
+                        src={require("../../src/assets/images/Infographic.webp")}
                         alt="Gut-brain Axis"
                         placeholder="#f0f0f0"
                         className="rounded-lg"
                     />
                 </div>
-                <div>
-                    <h2 className="text-h2 font-bold mb-5 text-[#2b343b]">How It Works</h2>
+                <div className={`${isVisible ? "slide-right" : ""}`}>
+                    <h2 className="text-h2 font-bold mb-5 text-[#2b343b]">
+                        How It Works
+                    </h2>
                     <div className="space-y-4">
                         <div
                             className="border rounded-lg overflow-hidden"
@@ -36,9 +73,11 @@ function Explore() {
                         >
                             <div
                                 style={getAccordionStyle(1)}
-                                className="bg-[#f1f1f1] text-[#191919] font-roboto font-semibold px-4 py-3 flex justify-between items-center cursor-pointer"
+                                className="bg-[#bf9b30] text-[#191919] font-roboto font-semibold px-4 py-3 flex justify-between items-center cursor-pointer"
                             >
-                                <span style={{ color: activeIndex === 1 ? "white" : "#191919" }}>Explore</span>
+                                <span style={{ color: activeIndex === 1 ? "white" : "#191919" }}>
+                                    Explore
+                                </span>
                                 {activeIndex === 1 ? <FaArrowUp /> : <FaArrowDown />}
                             </div>
                             {activeIndex === 1 && (
@@ -47,6 +86,7 @@ function Explore() {
                                 </div>
                             )}
                         </div>
+
                         <div
                             className="border rounded-lg overflow-hidden"
                             onClick={() => toggleAccordion(2)}
@@ -55,7 +95,9 @@ function Explore() {
                                 style={getAccordionStyle(2)}
                                 className="bg-[#f1f1f1] text-[#191919] font-roboto font-semibold px-4 py-3 flex justify-between items-center cursor-pointer"
                             >
-                                <span style={{ color: activeIndex === 2 ? "white" : "#191919" }}>Personalize</span>
+                                <span style={{ color: activeIndex === 2 ? "white" : "#191919" }}>
+                                    Personalize
+                                </span>
                                 {activeIndex === 2 ? <FaArrowUp /> : <FaArrowDown />}
                             </div>
                             {activeIndex === 2 && (
@@ -64,6 +106,7 @@ function Explore() {
                                 </div>
                             )}
                         </div>
+
                         <div
                             className="border rounded-lg overflow-hidden"
                             onClick={() => toggleAccordion(3)}
@@ -72,7 +115,9 @@ function Explore() {
                                 style={getAccordionStyle(3)}
                                 className="bg-gray-200 text-[#191919] font-roboto font-semibold px-4 py-3 flex justify-between items-center cursor-pointer"
                             >
-                                <span style={{ color: activeIndex === 3 ? "white" : "#191919" }}>Nourish</span>
+                                <span style={{ color: activeIndex === 3 ? "white" : "#191919" }}>
+                                    Nourish
+                                </span>
                                 {activeIndex === 3 ? <FaArrowUp /> : <FaArrowDown />}
                             </div>
                             {activeIndex === 3 && (
@@ -81,6 +126,7 @@ function Explore() {
                                 </div>
                             )}
                         </div>
+
                         <div
                             className="border rounded-lg overflow-hidden"
                             onClick={() => toggleAccordion(4)}
@@ -89,7 +135,9 @@ function Explore() {
                                 style={getAccordionStyle(4)}
                                 className="bg-gray-200 text-[#191919] font-roboto font-semibold px-4 py-3 flex justify-between items-center cursor-pointer"
                             >
-                                <span style={{ color: activeIndex === 4 ? "white" : "#191919" }}>Thrive</span>
+                                <span style={{ color: activeIndex === 4 ? "white" : "#191919" }}>
+                                    Thrive
+                                </span>
                                 {activeIndex === 4 ? <FaArrowUp /> : <FaArrowDown />}
                             </div>
                             {activeIndex === 4 && (

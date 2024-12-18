@@ -12,48 +12,11 @@ const HomeBanner = () => {
     const [fade, setFade] = useState(false);
     const images = [MainBannerImage1, MainBannerImage2, MainBannerImage3, MainBannerImage4];
 
-    const [expertIndex, setExpertIndex] = useState(0);
-    const [expertFade, setExpertFade] = useState(false);
-
-    const [carouselIndex, setCarouselIndex] = useState(0);
-    const [carouselFade, setCarouselFade] = useState(false);
-    const carouselItems = [
-        {
-            image: require('../../src/assets/images/banner1.png'),
-            title: "Personalized Nutrition Plans",
-            description: "Nutrition plans customized for your health needs.",
-        },
-        {
-            image: require('../../src/assets/images/banner2.webp'),
-            title: "Advanced Supplements",
-            description: "High-quality supplements tailored to your body.",
-        },
-        {
-            image: require('../../src/assets/images/banner3.png'),
-            title: "Expert Health Advice",
-            description: "Get expert guidance on your health journey.",
-        },
-        {
-            image: require('../../src/assets/images/banner4.png'),
-            title: "Nutrition Counseling",
-            description: "Tailored advice to achieve your health goals.",
-        },
-    ];
-
     const nextSlide = () => {
         setFade(true);
         setTimeout(() => {
             setCurrentIndex((prevIndex) => (prevIndex === images.length - 1 ? 0 : prevIndex + 1));
-            setFade(false);
-        }, 500);
-    };
-
-    const nextCarouselItem = () => {
-        setCarouselFade(true);
-        setTimeout(() => {
-            setCarouselIndex((prevIndex) => (prevIndex + 1) % carouselItems.length);
-            setCarouselFade(false);
-        }, 1000);
+        }, 600);
     };
 
     useEffect(() => {
@@ -61,32 +24,36 @@ const HomeBanner = () => {
         return () => clearInterval(imageInterval);
     }, []);
 
-    useEffect(() => {
-        const carouselInterval = setInterval(nextCarouselItem, 3000);
-        return () => clearInterval(carouselInterval);
-    }, []);
-
     const handleIndicatorClick = (index) => {
         setCurrentIndex(index);
     };
+
+    useEffect(() => {
+        setFade(true);
+        const timeout = setTimeout(() => setFade(false), 400);
+        return () => clearTimeout(timeout);
+    }, [currentIndex]);
 
     return (
         <>
             <section className="relative w-full slideIn main-padding-mobile pt-4 sm:pt-0 sm:px-0">
                 <div className="relative w-full overflow-hidden">
                     <img
-                        className={`w-full h-[28vh] sm:h-auto object-cover transition-all duration-500 ease-in-out transform ${fade ? 'fade' : ''}`}
+                        className={`w-full h-[28vh] sm:h-auto object-cover transition-all duration-500 ease-in-out transform `}
                         src={images[currentIndex]}
                         alt="Slide"
                     />
-                    <div className="custom-padding xl-screen-padding absolute inset-0 flex flex-col justify-center text-left text-white">
-                        {currentIndex === 0 ? (
+
+                    <div
+                        className={`custom-padding xl-screen-padding absolute inset-0 flex flex-col justify-center text-left text-white ${fade ? 'slide-in-left' : ''}`}
+                    >
+                        {currentIndex === 0 && (
                             <>
                                 <p className="custom-padding-bottom text-[#7C517E] text-xs sm:text-sm font-lato block sm:flex items-center">
                                     <CustomLine />
                                     <span className="ml-0 sm:ml-2">Welcome to Nutrillion</span>
                                 </p>
-                                <h1 className={`custom-padding-bottom text-lg sm:text-xl md:text-xl lg:text-3xl font-semibold text-black leading-tight font-prata ${fade ? 'fade' : ''}`}>
+                                <h1 className="custom-padding-bottom text-lg sm:text-xl md:text-xl lg:text-3xl font-semibold text-black leading-tight font-prata">
                                     Your Journey Begins<br /> with Understanding Who You Are
                                 </h1>
                                 <hr className="custom-padding-bottom border-t-2 border-[#6DBE45] w-3/5 sm:w-2/3 md:w-2/5 lg:w-1/3 xl:w-1/4 2xl:w-1/5 hidden sm:block" />
@@ -94,12 +61,11 @@ const HomeBanner = () => {
                                     A Personalized Nutrition Revolution
                                 </p>
                             </>
-                        ) : currentIndex === 1 ? (
+                        )}
+
+                        {currentIndex === 1 && (
                             <>
-                                <p className="custom-padding-bottom text-[#7C517E] text-xs sm:text-sm font-lato block sm:flex items-center">
-                                    <span className="ml-2"></span>
-                                </p>
-                                <h1 className={`mb-4 custom-padding-bottom text-lg sm:text-xl md:text-xl lg:text-3xl font-semibold text-black leading-tight font-prata ${fade ? 'fade' : ''}`}>
+                                <h1 className="mb-4 custom-padding-bottom text-lg sm:text-xl md:text-xl lg:text-3xl font-semibold text-black leading-tight font-prata">
                                     Your Body, Your Plan
                                 </h1>
                                 <hr className="custom-padding-bottom border-t-2 border-[#6DBE45] w-3/5 sm:w-2/3 md:w-2/5 lg:w-1/3 xl:w-1/4 2xl:w-1/5 hidden sm:block" />
@@ -107,27 +73,31 @@ const HomeBanner = () => {
                                     Personalized Nutrition for You.
                                 </p>
                             </>
-                        ) : currentIndex === 2 ? (
+                        )}
+
+                        {currentIndex === 2 && (
                             <>
-                                <h1 className={`custom-padding-bottom text-lg sm:text-xl md:text-xl lg:text-3xl font-semibold text-black leading-tight font-prata ${fade ? 'fade' : ''}`}>
+                                <h1 className="custom-padding-bottom text-lg sm:text-xl md:text-xl lg:text-3xl font-semibold text-black leading-tight font-prata">
                                     No More Guessing<br />Nutrition Tailored to Your Needs
                                 </h1>
                                 <hr className="custom-padding-bottom border-t-2 border-[#6DBE45] w-3/5 sm:w-2/3 md:w-2/5 lg:w-1/3 xl:w-1/4 2xl:w-1/5 hidden sm:block" />
                             </>
-                        ) : currentIndex === 3 ? (
+                        )}
+
+                        {currentIndex === 3 && (
                             <>
-                                <h1 className={`custom-padding-bottom text-lg sm:text-xl  md:text-xl lg:text-3xl  font-semibold text-black leading-tight font-prata ${fade ? 'fade' : ''}`}>
+                                <h1 className="custom-padding-bottom text-lg sm:text-xl md:text-xl lg:text-3xl font-semibold text-black leading-tight font-prata">
                                     Start Your Journey<br />with Nutrition That Fits You
                                 </h1>
                                 <hr className="custom-padding-bottom border-t-2 border-[#6DBE45] w-3/5 sm:w-2/3 md:w-2/5 lg:w-1/3 xl:w-1/4 2xl:w-1/5 hidden sm:block" />
                             </>
-                        ) : null}
+                        )}
 
                         <div className="flex flex-col md:flex-row space-y-3 sm:space-y-0 sm:space-x-3">
                             <button className="bg-gray-800 text-white font-lato text-[10px] sm:text-sm px-1 py-0.5 sm:px-6 sm:py-2 rounded-full w-[80px] sm:w-auto">
                                 Read More
                             </button>
-                            <button className="bg-[#6DBE45] text-white font-lato text-[10px] sm:text-sm px-1 py-0.5 sm:px-6 sm:py-2 rounded-full w-[80px] sm:w-auto">
+                            <button className="bg-[#bf9b30] text-white font-lato text-[10px] sm:text-sm px-1 py-0.5 sm:px-6 sm:py-2 rounded-full w-[80px] sm:w-auto">
                                 Contact Us
                             </button>
                         </div>
@@ -144,12 +114,12 @@ const HomeBanner = () => {
                     </div>
                 </div>
             </section>
-            <section className="main-padding-mobile 2xl:custom-padding-xlscreen xl-screen-padding  custom-padding-bottom md:px-10 grid grid-cols-1 md:grid-cols-12 gap-4 mx-auto z-10 relative mt-6 lg:mt-[-14vh]">
-                <div className="md:col-span-4 bg-purple-900 text-white rounded-t-lg rounded-b-none relative overflow-hidden p-4 br-10 ">
+            <section className="main-padding-mobile 2xl:custom-padding-xlscreen xl-screen-padding custom-padding-bottom md:px-10 grid grid-cols-1 md:grid-cols-12 gap-4 mx-auto z-10 relative mt-6 lg:mt-[-14vh]">
+                <div className="md:col-span-4 bg-purple-900 text-white rounded-t-lg rounded-b-none relative overflow-hidden p-4 br-10 slide-left">
                     <img
                         src={require('../../src/assets/images/image_Purple.png')}
                         alt="Call Background"
-                        className="absolute inset-0 w-full h-full object-cover "
+                        className="absolute inset-0 w-full h-full object-cover"
                     />
                     <div className="relative z-10 flex flex-col items-center justify-center h-full text-center">
                         <div className="flex items-center mt-0 justify-center">
@@ -158,21 +128,22 @@ const HomeBanner = () => {
                         </div>
                         <p className="custom-padding-bottom text-lg font-lato custom-">+91 955 743 9399</p>
                         <p className="custom-padding-bottom text-center font-lato">Take the first step towards a healthy life</p>
-                        <button className="bg-[#6DBE45] px-5 py-2 font-semibold rounded-full text-white text-xs transform transition-all duration-300 ease-in-out hover:scale-110 hover:shadow-2xl hover:opacity-90 active:scale-95">
+                        <button className="bg-[] px-5 py-2 font-semibold rounded-full text-white text-xs transform transition-all duration-300 ease-in-out hover:scale-110 hover:shadow-2xl hover:opacity-90 active:scale-95 border-[1px] border-white">
                             ENQUIRE TODAY
                         </button>
                     </div>
                 </div>
-                <div className="md:col-span-8 pl-15 bg-white rounded-lg shadow-lg flex flex-col md:flex-row relative p-4 sm:p-0 md:p-0 lg:p-0 xl:p-0 2xl:p-0">
+
+                <div className="md:col-span-8 pl-15 bg-white rounded-lg shadow-lg flex flex-col md:flex-row relative p-4 sm:p-0 md:p-0 lg:p-0 xl:p-0 2xl:p-0 slide-right">
                     <div className="flex-1 pt-80 pb-80">
-                        <h3 className={`custom-padding-bottom text-h2 font-semibold text-gray-800 font-lato ${expertFade ? 'fade' : ''}`}>
+                        <h3 className={`custom-padding-bottom text-h2 font-semibold text-gray-800 font-lato ? 'fade' : ''}`}>
                             Meet our <span className="text-purple-500">passionate experts</span>
                         </h3>
                         <p className="custom-padding-bottom font-barlow">
                             <span className="text-[#555555] text-p">We strive to build a healthy you</span><br />
                             <span className="text-[#8c678e] text-p">Qualified Nutrigenomic experts & Dietician.</span>
                         </p>
-                        <button className="bg-gradient-to-r from-[#1E88E5] to-[#1565C0] text-white font-semibold text-sm px-4 py-2 rounded transform transition-all duration-300 ease-in-out hover:scale-110 hover:shadow-2xl hover:opacity-90 active:scale-95 mb-4 sm:mb-0">
+                        <button className="bg-[#bf9b30] text-white font-semibold text-sm px-4 py-2 rounded transform transition-all duration-300 ease-in-out hover:scale-110 hover:shadow-2xl hover:opacity-90 active:scale-95 mb-4 sm:mb-0">
                             Talk to Now
                         </button>
                     </div>
@@ -187,6 +158,7 @@ const HomeBanner = () => {
                     </div>
                 </div>
             </section>
+
         </>
     );
 };
