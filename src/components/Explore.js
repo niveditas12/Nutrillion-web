@@ -1,5 +1,5 @@
 import React, { useState, useRef, useEffect } from "react";
-import { FaArrowUp, FaArrowDown } from "react-icons/fa";
+import { FaChevronUp, FaChevronDown } from "react-icons/fa";
 import LazyLoader from "./LazyLoader";
 
 function Explore() {
@@ -9,14 +9,7 @@ function Explore() {
     const sectionRef = useRef(null);
 
     const toggleAccordion = (index) => {
-        setActiveIndex(index === activeIndex ? null : index);
-    };
-
-    const getAccordionStyle = (index) => {
-        if (activeIndex === index) {
-            return { backgroundColor: "#bf9b30", color: "white" };
-        }
-        return {};
+        setActiveIndex(index === activeIndex ? activeIndex : index);
     };
 
     useEffect(() => {
@@ -46,106 +39,56 @@ function Explore() {
         <div className="pt-80 pb-80">
             <div
                 ref={sectionRef}
-                className={`custom-padding xl-screen-padding grid grid-cols-1 md:grid-cols-2 md:gap-16 gap-8 items-center ${
-                    isVisible ? "animate-slide-in" : ""
-                }`}
+                className={`custom-padding xl-screen-padding explore-screen ${isVisible ? "animate-slide-in" : ""}`}
             >
-                <div
-                    className={`flex justify-center ${
-                        isVisible ? "slide-left" : ""
-                    }`}
-                >
+                <div className={`image flex justify-center ${isVisible ? "slide-left" : ""}`}>
                     <LazyLoader
-                        src={require("../../src/assets/images/Infographic.webp")}
+                        src={require("../../src/assets/images/infographic.png")}
                         alt="Gut-brain Axis"
                         placeholder="#f0f0f0"
-                        className="rounded-lg"
+                        className="rounded-sm"
                     />
                 </div>
-                <div className={`${isVisible ? "slide-right" : ""}`}>
-                    <h2 className="text-h2 font-bold mb-5 text-[#2b343b]">
+
+                <div className={`text ${isVisible ? "slide-right" : ""}`}>
+                    <h2 className="text-h2 font-merriweather font-bold mb-5 text-[#2b343b]">
                         How It Works
                     </h2>
                     <div className="space-y-4">
-                        <div
-                            className="border rounded-lg overflow-hidden"
-                            onClick={() => toggleAccordion(1)}
-                        >
+                        {[1, 2, 3, 4].map((index) => (
                             <div
-                                style={getAccordionStyle(1)}
-                                className="bg-[#bf9b30] text-[#191919] font-roboto font-semibold px-4 py-3 flex justify-between items-center cursor-pointer"
+                                key={index}
+                                className="border border-gray-300 rounded-lg overflow-hidden cs_accordians transform transition-all duration-300 hover:shadow-md hover:border-gray-400"
+                                onClick={() => toggleAccordion(index)}
                             >
-                                <span style={{ color: activeIndex === 1 ? "white" : "#191919" }}>
-                                    Explore
-                                </span>
-                                {activeIndex === 1 ? <FaArrowUp /> : <FaArrowDown />}
-                            </div>
-                            {activeIndex === 1 && (
-                                <div className="bg-[#f1f1f1] px-4 py-3 text-[#000000] text-p">
-                                    Your journey begins with understanding who you are. With a few simple steps, we gather insights about your health, lifestyle, and preferences to paint a complete picture of you.
+                                <div
+                                    style={{
+                                        background: activeIndex === index
+                                            ? "linear-gradient(119deg,#bd992e 17.16%, #9a7710 89.78%)"
+                                            : "white",
+                                        color: activeIndex === index ? "white" : "#191919"
+                                    }}
+                                    className="cs_accordians font-merriweather font-semibold px-4 py-3 flex justify-between items-center cursor-pointer"
+                                >
+                                    <span
+                                        style={{
+                                            color: activeIndex === index ? "white" : "#191919"
+                                        }}
+                                    >
+                                        {index === 1 ? "Explore" : index === 2 ? "Personalize" : index === 3 ? "Nourish" : "Thrive"}
+                                    </span>
+                                    {activeIndex === index ? <FaChevronUp /> : <FaChevronDown />}
                                 </div>
-                            )}
-                        </div>
-
-                        <div
-                            className="border rounded-lg overflow-hidden"
-                            onClick={() => toggleAccordion(2)}
-                        >
-                            <div
-                                style={getAccordionStyle(2)}
-                                className="bg-[#f1f1f1] text-[#191919] font-roboto font-semibold px-4 py-3 flex justify-between items-center cursor-pointer"
-                            >
-                                <span style={{ color: activeIndex === 2 ? "white" : "#191919" }}>
-                                    Personalize
-                                </span>
-                                {activeIndex === 2 ? <FaArrowUp /> : <FaArrowDown />}
+                                {activeIndex === index && (
+                                    <div className="bg-gray-100 px-4 py-3 text-[#000000] text-p">
+                                        {index === 1 && "Your journey begins with understanding who you are. With a few simple steps, we gather insights about your health, lifestyle, and preferences to paint a complete picture of you."}
+                                        {index === 2 && "We provide personalized recommendations based on your unique data."}
+                                        {index === 3 && "We provide Nourish recommendations based on your unique data."}
+                                        {index === 4 && "We provide Thrive recommendations based on your unique data."}
+                                    </div>
+                                )}
                             </div>
-                            {activeIndex === 2 && (
-                                <div className="bg-gray-100 px-4 py-3 text-[#000000] text-p">
-                                    We provide personalized recommendations based on your unique data.
-                                </div>
-                            )}
-                        </div>
-
-                        <div
-                            className="border rounded-lg overflow-hidden"
-                            onClick={() => toggleAccordion(3)}
-                        >
-                            <div
-                                style={getAccordionStyle(3)}
-                                className="bg-gray-200 text-[#191919] font-roboto font-semibold px-4 py-3 flex justify-between items-center cursor-pointer"
-                            >
-                                <span style={{ color: activeIndex === 3 ? "white" : "#191919" }}>
-                                    Nourish
-                                </span>
-                                {activeIndex === 3 ? <FaArrowUp /> : <FaArrowDown />}
-                            </div>
-                            {activeIndex === 3 && (
-                                <div className="bg-gray-100 px-4 py-3 text-[#000000] text-p">
-                                    Nourish your body with scientifically-backed insights.
-                                </div>
-                            )}
-                        </div>
-
-                        <div
-                            className="border rounded-lg overflow-hidden"
-                            onClick={() => toggleAccordion(4)}
-                        >
-                            <div
-                                style={getAccordionStyle(4)}
-                                className="bg-gray-200 text-[#191919] font-roboto font-semibold px-4 py-3 flex justify-between items-center cursor-pointer"
-                            >
-                                <span style={{ color: activeIndex === 4 ? "white" : "#191919" }}>
-                                    Thrive
-                                </span>
-                                {activeIndex === 4 ? <FaArrowUp /> : <FaArrowDown />}
-                            </div>
-                            {activeIndex === 4 && (
-                                <div className="bg-gray-100 px-4 py-3 text-[#000000] text-p">
-                                    Thrive with sustainable changes that improve your well-being.
-                                </div>
-                            )}
-                        </div>
+                        ))}
                     </div>
                 </div>
             </div>

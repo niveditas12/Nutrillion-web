@@ -30,10 +30,9 @@ const LazyLoader = ({ src, alt, placeholder, className, ...props }) => {
   return (
     <div
       className={`lazy-load-wrapper relative ${className}`}
-      style={{ position: 'relative', width: '100%', height: 'auto', overflow: 'hidden' }}
+      style={{ position: 'relative', height: 'auto', overflow: 'hidden' }}
       {...props}
     >
-      {/* Placeholder Box */}
       <div
         className={`placeholder-box ${isInView ? 'opacity-0' : 'opacity-100'} transition-opacity duration-300 ease-in-out`} // Faster transition for placeholder
         style={{

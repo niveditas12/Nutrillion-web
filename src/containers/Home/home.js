@@ -1,4 +1,4 @@
-import React from 'react';
+import React, { useRef } from 'react';
 import Navbar from '../../components/Navbar';
 import AppointmentForm from '../../components/AppointmentForm';
 import HeaderSection from '../../components/HeaderSection';
@@ -12,18 +12,28 @@ import PersonalizedNutrition from '../../components/PersonalizedNutrition';
 import Explore from '../../components/Explore';
 
 const Home = () => {
+  const appointmentRef = useRef(null);
+
+  const scrollToAppointment = () => {
+    if (appointmentRef.current) {
+      appointmentRef.current.scrollIntoView({ behavior: 'smooth' });
+    }
+  };
+
   return (
     <>
-      <HeaderSection />
+      <HeaderSection onAppointmentClick={scrollToAppointment} />
       <Navbar />
-      <HomeBanner />
+      <HomeBanner onAppointmentClick={scrollToAppointment} />
       <PersonalizedSection />
       <PersonalizedCarausel />
       <PersonalizedNutrition />
       <Explore />
       <Certification />
       <ClientReview />
-      <AppointmentForm />
+      <div ref={appointmentRef}>
+        <AppointmentForm />
+      </div>
       <Footer />
     </>
   );

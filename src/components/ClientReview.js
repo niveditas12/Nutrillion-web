@@ -9,7 +9,7 @@ const ClientReview = () => {
     const observer = new IntersectionObserver(
       ([entry]) => {
         if (entry.isIntersecting) {
-          setIsVisible(true); 
+          setIsVisible(true);
         }
       },
       { threshold: 0.2 }
@@ -39,7 +39,7 @@ const ClientReview = () => {
               Client Testimonial
             </h3>
           </div>
-          <h2 className="text-h2 font-bold font-prata">
+          <h2 className="text-h2 font-semibold font-merriweather">
             What Our Clients Say!
           </h2>
         </div>
@@ -54,16 +54,17 @@ const ClientReview = () => {
       </div>
       <div className="grid grid-cols-1 md:grid-cols-2 gap-6 w-full mb-6">
         <div
-          className={`bg-[#436c21] text-white p-6 rounded-lg shadow-lg ${
-            isVisible ? "slide-left" : "opacity-0"
-          }`}
+          className={`bg-[#436c21] text-white p-6 rounded-lg shadow-lg ${isVisible ? "slide-left" : "opacity-0"
+            }`}
         >
           <div className="flex items-center mb-4">
-            <img
-              src={require('../../src/assets/images/01.jpg.png')}
-              alt="Client"
-              className="w-12 rounded-full mr-4"
-            />
+            <div className="">
+              <img
+                src={require('../../src/assets/images/01.jpg.png')}
+                alt="Client"
+                className="w-12 rounded-full mr-4"
+              />
+            </div>
             <div>
               <h4 className="font-semibold text-h2 font-libre">Arabella Joe</h4>
               <p className="text-p font-lato">Ceo Of Nutrition</p>
@@ -78,16 +79,17 @@ const ClientReview = () => {
         </div>
 
         <div
-          className={`bg-[#436c21] text-white p-6 rounded-lg shadow-lg ${
-            isVisible ? "slide-right" : "opacity-0"
-          }`}
+          className={`bg-[#436c21] text-white p-6 rounded-lg shadow-lg ${isVisible ? "slide-right" : "opacity-0"
+            }`}
         >
           <div className="flex items-center mb-4">
-            <img
-              src={require('../../src/assets/images/02.jpg.png')}
-              alt="Client"
-              className="w-12 rounded-full mr-4"
-            />
+            <div className="">
+              <img
+                src={require('../../src/assets/images/02.jpg.png')}
+                alt="Client"
+                className="w-12 rounded-full mr-4"
+              />
+            </div>
             <div>
               <h4 className="font-semibold text-h2 font-libre">Elizabeth Thea</h4>
               <p className="text-p font-lato">Ceo Of Nutrition</p>

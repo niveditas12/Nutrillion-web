@@ -18,7 +18,7 @@ const Footer = () => {
                 />
                 <div className="custom-padding xl-screen-padding absolute inset-0 flex items-center">
                     <div className="text-left text-[#2B343B] max-w-lg">
-                        <h2 className="text-h2 sm:text-lg md:text-3xl font-bold font-roboto custom-text-space">
+                        <h2 className="text-h2 typewriter-effect sm:text-lg md:text-3xl font-bold font-merriweather custom-text-space">
                             We don’t just
                             <span className="block sm:inline"> address the problem</span>
                         </h2>

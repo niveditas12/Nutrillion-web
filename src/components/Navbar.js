@@ -128,7 +128,8 @@ const Navbar = () => {
               className={`font-lato text-sm hover:text-[#6DBE45] ${activeLink === 'pages' ? 'text-[#6DBE45]' : 'text-gray-700'} font-semibold flex items-center`}
               onClick={() => handleLinkClick('pages')}
             >
-              Pages <RiArrowDropDownLine className="inline" />
+              About Us 
+              {/* <RiArrowDropDownLine className="inline" /> */}
             </Link>
           </div>
 
@@ -138,7 +139,8 @@ const Navbar = () => {
               className={`font-lato text-sm hover:text-[#6DBE45] ${activeLink === 'services' ? 'text-[#6DBE45]' : 'text-gray-700'} font-semibold flex items-center`}
               onClick={() => handleLinkClick('services')}
             >
-              Services <RiArrowDropDownLine className="inline" />
+              Services
+               {/* <RiArrowDropDownLine className="inline" /> */}
             </Link>
           </div>
           <div className="relative">
@@ -147,7 +149,8 @@ const Navbar = () => {
               className={`font-lato text-sm hover:text-[#6DBE45] ${activeLink === 'portfolio' ? 'text-[#6DBE45]' : 'text-gray-700'} font-semibold flex items-center`}
               onClick={() => handleLinkClick('portfolio')}
             >
-              Portfolio <RiArrowDropDownLine className="inline" />
+              Consult 
+              {/* <RiArrowDropDownLine className="inline" /> */}
             </Link>
           </div>
 
@@ -157,7 +160,8 @@ const Navbar = () => {
               className={`font-lato text-sm hover:text-[#6DBE45] ${activeLink === 'blog' ? 'text-[#6DBE45]' : 'text-gray-700'} font-semibold flex items-center`}
               onClick={() => handleLinkClick('blog')}
             >
-              Blog <RiArrowDropDownLine className="inline" />
+              Blogs 
+              {/* <RiArrowDropDownLine className="inline" /> */}
             </Link>
           </div>
 

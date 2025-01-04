@@ -8,7 +8,7 @@ function Certification() {
         <p className="text-[#f3875b] text-sm font-semibold uppercase font-lato">
           Loved by 200,000+ Students
         </p>
-        <h2 className="text-2xl md:text-3xl font-roboto mb-2">
+        <h2 className="text-2xl md:text-3xl font-merriweather mb-2">
           <span className="font-semibold">Community</span> <span className="font-bold text-black">Feedback</span>
         </h2>
 
