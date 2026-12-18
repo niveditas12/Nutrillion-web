@@ -21,7 +21,7 @@ const PersonalizedNutrition = () => {
 
             <div className="relative z-10">
                 <div className="w-full text-center mb-8 relative z-10">
-                    <h2 className="text-xl typewriter-effect md:text-2xl lg:text-3xl font-bold font-merriweather mb-1 mt-4 text-white">
+                    <h2 className="text-xl typewriter-effect md:text-2xl lg:text-3xl font-bold client-text mb-1 mt-4 text-white">
                         Why Personalized Nutrition?
                     </h2>
                     <p className="text-sm md:text-base text-white font-lato">
@@ -31,18 +31,18 @@ const PersonalizedNutrition = () => {
 
                 <div className="w-full mb-6 relative z-10">
                     <div className="bg-[rgba(225,232,235,0.7)] text-white p-6 shadow-lg">
-                        <CustomLine />
-                        <div className="grid grid-cols-1 md:grid-cols-2 gap-6 container-tab">
+                    <hr className="border-t-2 border-[#8f762c] w-full sm:w-4/5 md:w-full lg:w-2/3 xl:w-1/2 2xl:w-1/3 hidden sm:block" />
+                    <div className="grid grid-cols-1 md:grid-cols-2 gap-6 container-tab">
                             <div className="flex flex-col">
                                 <p className="text-md">
                                     <span className="text-[#7c517e] font-bold text-h2">
                                         Each body is different
                                     </span>
                                     <span className="text-[#000000] text-p">
-                                        —your metabolism, your sensitivities, your activity levels. So why would a generic diet plan work for you? Instead of following trends, we focus on what truly matters: your body, your goals, your life.
+                                        —your metabolism, your sensitivities, your activity levels. So why would a generic nutrition plan work for you? Instead of following trends, we focus on what truly matters: your body, your health goals, your lifestyle.
                                     </span>
                                 </p>
-                                <p className="custom-padding-bottom text-[#000000] mt-4 text-p">
+                                <p className=" text-[#000000] mt-4 text-p">
                                     Whether you're aiming to lose weight, boost your energy, manage a chronic condition, or simply feel better every day, we believe that personalized nutrition is the key to achieving lasting results.
                                 </p>
                                 <p className="custom-padding-bottom text-[#000000] mt-4 text-p">

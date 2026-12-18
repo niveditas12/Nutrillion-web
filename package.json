@@ -3,15 +3,32 @@
   "version": "0.1.0",
   "private": true,
   "dependencies": {
+    "@mobiscroll/react-lite": "^4.10.9",
     "@testing-library/jest-dom": "^5.17.0",
     "@testing-library/react": "^13.4.0",
     "@testing-library/user-event": "^13.5.0",
+    "axios": "^1.7.9",
+    "jspdf": "^4.2.1",
+    "jspdf-autotable": "^5.0.8",
+    "lucide-react": "^0.577.0",
+    "mammoth": "^1.12.0",
+    "plyr": "^3.8.4",
+    "razorpay": "^2.9.6",
     "react": "^18.3.1",
     "react-bootstrap": "^2.10.5",
+    "react-datepicker": "^7.5.0",
     "react-dom": "^18.3.1",
+    "react-helmet": "^6.1.0",
+    "react-helmet-async": "^3.0.0",
     "react-icons": "^5.3.0",
     "react-loader-spinner": "^6.1.6",
+    "react-pdf": "^8.0.0",
     "react-scripts": "5.0.1",
+    "react-slick": "^0.30.3",
+    "react-toastify": "^11.0.2",
+    "react-video-thumbnail": "^0.1.3",
+    "slick-carousel": "^1.8.1",
+    "swiper": "^12.2.0",
     "web-vitals": "^2.1.4"
   },
   "scripts": {
@@ -39,7 +56,9 @@
     ]
   },
   "devDependencies": {
+    "css-loader": "^7.1.2",
     "react-router-dom": "^6.28.0",
+    "style-loader": "^4.0.0",
     "tailwindcss": "^3.4.14"
   }
 }

@@ -1,6 +1,7 @@
 import React, { useEffect, useRef, useState } from "react";
 import { MdOutlinePhoneInTalk } from "react-icons/md";
 import LazyLoader from "./LazyLoader";
+import { Link } from 'react-router-dom';
 
 const PersonalizedSection = () => {
     const [isFirstSectionVisible, setIsFirstSectionVisible] = useState(false);
@@ -141,16 +142,16 @@ const PersonalizedSection = () => {
                     </div>
 
                     <div className={`w-full md:w-8/12 space-left-extra content-container-tab md:pl-6 pt-4 md:pt-0 ${isFirstSectionVisible ? "animate-slide-up" : ""}`}>
-                        <h2 className="custom-padding-bottom text-[#2b343b] text-h2 font-bold font-merriweather">
+                        <h2 className="custom-padding-bottom text-[#2b343b] text-h2 font-bold ">
                             <h2
                                 ref={firstElementRef}
-                                className={`custom-padding-bottom text-[#2b343b] text-h2 font-semibold text-gray-800 font-merriweather ${isInViewFirst ? 'typewriter-effect' : ''}`}
+                                className={`custom-padding-bottom text-[#2b343b] text-h2 font-semibold text-gray-800 client-text ${isInViewFirst ? 'typewriter-effect' : ''}`}
                             >
                                 <span>Your Personalized Path to Wellness</span>
                             </h2>
                         </h2>
-                        <p className="custom-padding-bottom text-p font-lato text-[#000000]">
-                            Welcome to Nutrition—where your health journey becomes personal. At the
+                        <p className="custom-padding-bottom text-p font-lato text-[#000000] ">
+                            Welcome to Nutrillion—where your health journey becomes personal. At the
                             heart of every journey toward a healthier life is a story—<span className="text-[#7c517e] font-bold">YOUR STORY</span>.
                         </p>
                         <p className="custom-padding-bottom text-p font-lato text-[#000000]">
@@ -163,8 +164,10 @@ const PersonalizedSection = () => {
                             approach. That’s why we’re here—to help you write the next chapter of your
                             health journey with personalized nutrition that speaks directly to you.
                         </p>
-                        <button className=" common-btn-all text-white rounded ">
-                            Read more
+                        <button className="common-btn-all text-white rounded">
+                            <Link to="/about-us" style={{ textDecoration: 'none', color: 'white' }}>
+                                Read More
+                            </Link>
                         </button>
                     </div>
                 </div>
@@ -203,14 +206,12 @@ const PersonalizedSection = () => {
                                 <div className={`${isSecondSectionVisible ? "animate-slide-up" : ""}`}>
                                     <h2
                                         ref={secondElementRef}
-                                        className={`custom-padding-bottom text-[#2b343b] text-h2 font-semibold text-gray-800 font-merriweather ${isInViewSecond ? 'typewriter-effect' : ''}`}
+                                        className={`custom-padding-bottom text-[#2b343b] text-h2 font-semibold text-gray-800 client-text ${isInViewSecond ? 'typewriter-effect' : ''}`}
                                     >
                                         <span>Your Story Starts Here</span>
                                     </h2>
                                     <p className="custom-padding-bottom font-lato text-[#000000] text-p">
-                                        We understand that change can feel challenging, but we also know
-                                        that when you have the right support and guidance, every step feels
-                                        easier
+                                        We understand that change can feel challenging, but we also know that when you have the right support and direction, every step feels easier
                                     </p>
                                     <p className="custom-padding-bottom font-lato text-[#000000] text-p">
                                         <span className="text-[#7c517e] font-bold">
@@ -235,7 +236,7 @@ const PersonalizedSection = () => {
                                                     className="w-12 h-auto"
                                                 />
                                                 <div>
-                                                    <p className="text-[#2B343B] font-prata text-3xl font-semibold ">
+                                                    <p className="text-[#2B343B] font-prata text-3xl font-semibold cursor-default">
                                                         3000+
                                                     </p>
                                                     <p className="text-[#2B343B] font-lato text-p font-semibold md:font-normal">
@@ -253,7 +254,7 @@ const PersonalizedSection = () => {
                                                     className="w-12 h-auto"
                                                 />
                                                 <div>
-                                                    <p className="text-[#2B343B] font-prata text-3xl font-semibold ">
+                                                    <p className="text-[#2B343B] font-prata text-3xl font-semibold cursor-default">
                                                         10+
                                                     </p>
                                                     <p className="text-[#2B343B] font-lato text-p font-semibold md:font-normal">
@@ -267,18 +268,14 @@ const PersonalizedSection = () => {
                                     </div>
                                     <div className="flex items-center space-x-4 mt-8">
                                         <div className="relative group inline-flex items-center">
-                                            <div className="bg-[#bf9b30] p-3 rounded-full text-white">
+                                            <a href="tel:+91-9557439399" className="bg-[#bf9b30] p-3 rounded-full text-white">
                                                 <MdOutlinePhoneInTalk className="w-5 h-5" />
-                                            </div>
-                                            <div className="opacity-0 group-hover:opacity-100 transition-opacity duration-300 text-white bg-[#bf9b30] px-4 py-1 rounded-md absolute left-full top-[-30px] transform -translate-x-2 whitespace-nowrap">
-                                                +91 955 743 9399
-                                            </div>
+                                            </a>
                                         </div>
                                         <div>
-                                            <p className="text-p text-[#434343] font-medium">We grow with love</p>
+                                            <p className="text-p text-[#434343] font-medium">We would love to hear from you</p>
                                             <h3 className="text-h1 font-semibold text-[#303030]">
-                                                Our experts give best health tips
-                                            </h3>
+                                                Connect with us today to discover how we can help you achieve your health goals!                                            </h3>
                                         </div>
                                     </div>
 
